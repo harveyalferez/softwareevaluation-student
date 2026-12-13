@@ -44,3 +44,9 @@ stand-in for the instructor-provided application (same architecture: retrieval +
   * `m3_src/` holds the Milestone 3 test suite and k6 script embedded in notebook 03;
   * `run_notebooks.sh 00 01 …` executes notebooks in place; `run_all_clean.sh` resets the midterm app and evidence
     and runs notebooks 00–04 from scratch; `run_final_clean.sh` does the same for notebooks 05–08.
+
+## Author and license
+Harvey Alférez, PhD, School of Computing, Southern Adventist University (harveya@southern.edu).
+
+Released under the [MIT License](LICENSE). Third-party software and data used or downloaded by the notebooks
+(for example Memos, Langfuse, and the AI models) keep their own licenses.
