@@ -1,0 +1,19 @@
+- main:
+  - text: Memos
+  - heading "Sign in" [level=1]
+  - text: Username
+  - textbox "Username"
+  - text: Password
+  - textbox "Password"
+  - button "Show password"
+  - button "Sign in"
+  - paragraph:
+    - text: Don't have an account yet?
+    - link "Sign up":
+      - /url: /auth/signup
+  - button "Language": English
+  - group "Theme":
+    - button "System" [pressed]
+    - button "Light"
+    - button "Dark"
+- region "Notifications"

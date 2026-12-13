@@ -1,0 +1,122 @@
+{
+  "FL-1": {
+    "value": 2.19,
+    "source": "docker run -> first HTTP 200, median of 3 (Milestone 1)",
+    "note": "",
+    "measured_at": "2026-12-10T16:37:46"
+  },
+  "IC-2": {
+    "value": 3,
+    "source": "Heuristic evaluation (human), severity >= 3 [PLACEHOLDER DATA]",
+    "note": "",
+    "measured_at": "2026-12-10T16:38:18"
+  },
+  "IC-1": {
+    "value": 67.0,
+    "source": "SUS, n=5 participants [PLACEHOLDER DATA]",
+    "note": "",
+    "measured_at": "2026-12-10T16:40:29"
+  },
+  "IC-3": {
+    "value": 89.0,
+    "source": "Lighthouse accessibility, mean of 4 pages",
+    "note": "",
+    "measured_at": "2026-12-10T16:41:13"
+  },
+  "IC-4": {
+    "value": 5,
+    "source": "axe-core, distinct serious/critical rules over 6 screens",
+    "note": "",
+    "measured_at": "2026-12-10T16:41:28"
+  },
+  "FS-1": {
+    "value": 100.0,
+    "source": "Playwright E2E tests, 8/8 key tasks",
+    "note": "",
+    "measured_at": "2026-12-10T16:41:42"
+  },
+  "FS-2": {
+    "value": 94.1,
+    "source": "pytest UI+API, 16/17 test cases passed",
+    "note": "",
+    "measured_at": "2026-12-10T16:41:42"
+  },
+  "PE-1": {
+    "value": 60.1,
+    "source": "k6 load profile (20 VUs), p95 of all requests, rate limiter off",
+    "note": "",
+    "measured_at": "2026-12-10T16:47:12"
+  },
+  "PE-2": {
+    "value": 0,
+    "source": "k6 stress profile (100 VUs), % failed requests, rate limiter off",
+    "note": "",
+    "measured_at": "2026-12-10T16:47:12"
+  },
+  "PE-3": {
+    "value": 115.9,
+    "source": "docker stats, peak memory during smoke/load/stress",
+    "note": "",
+    "measured_at": "2026-12-10T16:47:12"
+  },
+  "RE-2": {
+    "value": 100,
+    "source": "k6 load profile, % of checks passed, rate limiter off",
+    "note": "",
+    "measured_at": "2026-12-10T16:47:12"
+  },
+  "RE-1": {
+    "value": 4.0,
+    "source": "SonarQube reliability rating D",
+    "note": "",
+    "measured_at": "2026-12-10T16:47:43"
+  },
+  "MA-1": {
+    "value": 0.0,
+    "source": "SonarQube technical debt ratio (%)",
+    "note": "",
+    "measured_at": "2026-12-10T16:47:43"
+  },
+  "MA-2": {
+    "value": 6.6,
+    "source": "SonarQube duplicated lines density (%)",
+    "note": "",
+    "measured_at": "2026-12-10T16:47:43"
+  },
+  "MA-3": {
+    "value": 85.8,
+    "source": "Go test LOC / Go production LOC (Milestone 1 line count)",
+    "note": "",
+    "measured_at": "2026-12-10T16:47:43"
+  },
+  "SE-1": {
+    "value": 2,
+    "source": "OWASP ZAP baseline + authenticated API scan, distinct Medium/High alert types",
+    "note": "",
+    "measured_at": "2026-12-10T16:54:16"
+  },
+  "SE-2": {
+    "value": 1,
+    "source": "Trivy image + repository, distinct HIGH/CRITICAL CVEs",
+    "note": "",
+    "measured_at": "2026-12-10T16:54:19"
+  },
+  "SE-3": {
+    "value": 9,
+    "source": "Semgrep ERROR (6) + SonarQube vulnerabilities (3), before triage",
+    "note": "",
+    "measured_at": "2026-12-10T16:54:31"
+  },
+  "LG-2": {
+    "value": 80,
+    "source": "ScanCode license clarity score of the source tree",
+    "note": "",
+    "measured_at": "2026-12-10T16:56:04"
+  },
+  "LG-1": {
+    "value": 8,
+    "source": "ScanCode: dependencies with copyleft, restricted, unstated or unknown licenses",
+    "note": "",
+    "measured_at": "2026-12-10T16:56:11"
+  }
+}

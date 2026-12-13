@@ -1,0 +1,565 @@
+{
+  "application": {
+    "name": "Memos",
+    "version": "26.11.3",
+    "repo": "https://github.com/usememos/memos"
+  },
+  "personas": [
+    {
+      "id": "P1",
+      "name": "Student note-taker",
+      "description": "University student, uses the web app on a laptop several times a day to capture class notes and to-dos; average digital skills; no time to read documentation."
+    },
+    {
+      "id": "P2",
+      "name": "Developer / self-hoster",
+      "description": "Software developer who installs Memos on a home server, writes Markdown and code snippets, cares about speed, keyboard use and the API."
+    },
+    {
+      "id": "P3",
+      "name": "Older occasional user",
+      "description": "Retired teacher, 68 years old, uses the app weekly to keep a reading journal; low vision (uses browser zoom) and little patience for hidden menus."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "task": "Sign in to the application",
+      "success": "The timeline with the user's memos is shown"
+    },
+    {
+      "id": "T2",
+      "task": "Create a memo with a #tag",
+      "success": "The new memo appears at the top of the timeline with its tag"
+    },
+    {
+      "id": "T3",
+      "task": "Find all memos with a given tag",
+      "success": "Only memos with that tag are listed"
+    },
+    {
+      "id": "T4",
+      "task": "Search memos by a word in the text",
+      "success": "Matching memos are listed"
+    },
+    {
+      "id": "T5",
+      "task": "Edit an existing memo",
+      "success": "The memo shows the new content"
+    },
+    {
+      "id": "T6",
+      "task": "Delete a memo",
+      "success": "The memo disappears from the timeline"
+    },
+    {
+      "id": "T7",
+      "task": "Pin a memo and archive another",
+      "success": "The pinned memo is shown first; the archived one moves to Archived"
+    },
+    {
+      "id": "T8",
+      "task": "Sign out",
+      "success": "The sign-in page is shown"
+    }
+  ],
+  "groups": [
+    "Functional suitability",
+    "Interaction capability",
+    "Security",
+    "Reliability",
+    "Performance efficiency",
+    "Maintainability",
+    "Licensing (non-ISO)",
+    "Flexibility"
+  ],
+  "ahp": {
+    "matrix": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        2.0,
+        2.0,
+        3.0,
+        4.0,
+        4.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        2.0,
+        2.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        2.0,
+        2.0,
+        3.0,
+        3.0
+      ],
+      [
+        0.5,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        2.0,
+        2.0,
+        3.0
+      ],
+      [
+        0.5,
+        0.5,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        2.0,
+        2.0
+      ],
+      [
+        0.3333,
+        0.3333,
+        0.5,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        2.0
+      ],
+      [
+        0.25,
+        0.3333,
+        0.3333,
+        0.5,
+        0.5,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.25,
+        0.25,
+        0.3333,
+        0.3333,
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ]
+    ],
+    "lambda_max": 8.09451161073355,
+    "CI": 0.013501658676221393,
+    "CR": 0.009575644451220847
+  },
+  "criteria": [
+    {
+      "id": "FS-1",
+      "char": "Functional suitability",
+      "sub": "Functional completeness",
+      "criterion": "Key user tasks can be completed",
+      "metric": "% of key tasks (T1\u2013T8) completed by automated end-to-end UI tests",
+      "unit": "%",
+      "tool": "Playwright",
+      "milestone": "M3",
+      "direction": "higher",
+      "thresholds": [
+        50,
+        70,
+        85,
+        100
+      ],
+      "local_weight": 0.5,
+      "char_weight": 0.2109046621061987,
+      "weight": 0.10545233105309935
+    },
+    {
+      "id": "FS-2",
+      "char": "Functional suitability",
+      "sub": "Functional correctness",
+      "criterion": "Functions give correct results",
+      "metric": "% of functional test cases (UI + API) that pass",
+      "unit": "%",
+      "tool": "Playwright + pytest",
+      "milestone": "M3",
+      "direction": "higher",
+      "thresholds": [
+        70,
+        80,
+        90,
+        98
+      ],
+      "local_weight": 0.5,
+      "char_weight": 0.2109046621061987,
+      "weight": 0.10545233105309935
+    },
+    {
+      "id": "IC-1",
+      "char": "Interaction capability",
+      "sub": "Operability / User engagement",
+      "criterion": "Perceived usability",
+      "metric": "Mean SUS score of human participants",
+      "unit": "0\u2013100",
+      "tool": "SUS questionnaire",
+      "milestone": "M2",
+      "direction": "higher",
+      "thresholds": [
+        51.7,
+        62.7,
+        71.1,
+        80.8
+      ],
+      "local_weight": 0.35,
+      "char_weight": 0.20361881666883486,
+      "weight": 0.07126658583409219
+    },
+    {
+      "id": "IC-2",
+      "char": "Interaction capability",
+      "sub": "Appropriateness recognizability / Learnability / User error protection",
+      "criterion": "Conformance to usability heuristics",
+      "metric": "Distinct heuristic problems with severity \u2265 3 (major or catastrophic)",
+      "unit": "count",
+      "tool": "Nielsen heuristic evaluation",
+      "milestone": "M2",
+      "direction": "lower",
+      "thresholds": [
+        8,
+        5,
+        3,
+        1
+      ],
+      "local_weight": 0.25,
+      "char_weight": 0.20361881666883486,
+      "weight": 0.050904704167208714
+    },
+    {
+      "id": "IC-3",
+      "char": "Interaction capability",
+      "sub": "Inclusivity",
+      "criterion": "Automated accessibility audit",
+      "metric": "Mean Lighthouse accessibility score of the key pages",
+      "unit": "0\u2013100",
+      "tool": "Lighthouse",
+      "milestone": "M2",
+      "direction": "higher",
+      "thresholds": [
+        50,
+        70,
+        90,
+        98
+      ],
+      "local_weight": 0.2,
+      "char_weight": 0.20361881666883486,
+      "weight": 0.040723763333766975
+    },
+    {
+      "id": "IC-4",
+      "char": "Interaction capability",
+      "sub": "Inclusivity",
+      "criterion": "WCAG violations",
+      "metric": "Distinct axe rules violated with impact serious or critical",
+      "unit": "count",
+      "tool": "axe-core",
+      "milestone": "M2",
+      "direction": "lower",
+      "thresholds": [
+        10,
+        6,
+        3,
+        0
+      ],
+      "local_weight": 0.2,
+      "char_weight": 0.20361881666883486,
+      "weight": 0.040723763333766975
+    },
+    {
+      "id": "PE-1",
+      "char": "Performance efficiency",
+      "sub": "Time behaviour",
+      "criterion": "API response time under nominal load",
+      "metric": "p95 HTTP response time with 20 virtual users",
+      "unit": "ms",
+      "tool": "k6",
+      "milestone": "M3",
+      "direction": "lower",
+      "thresholds": [
+        1000,
+        500,
+        250,
+        100
+      ],
+      "local_weight": 0.4,
+      "char_weight": 0.10069415100700815,
+      "weight": 0.04027766040280326
+    },
+    {
+      "id": "PE-2",
+      "char": "Performance efficiency",
+      "sub": "Capacity",
+      "criterion": "Behaviour under stress",
+      "metric": "% of failed HTTP requests with 100 virtual users",
+      "unit": "%",
+      "tool": "k6",
+      "milestone": "M3",
+      "direction": "lower",
+      "thresholds": [
+        5,
+        2,
+        1,
+        0.1
+      ],
+      "local_weight": 0.3,
+      "char_weight": 0.10069415100700815,
+      "weight": 0.030208245302102445
+    },
+    {
+      "id": "PE-3",
+      "char": "Performance efficiency",
+      "sub": "Resource utilization",
+      "criterion": "Memory used under load",
+      "metric": "Peak memory of the application container during the load tests",
+      "unit": "MiB",
+      "tool": "docker stats",
+      "milestone": "M3",
+      "direction": "lower",
+      "thresholds": [
+        2048,
+        1024,
+        512,
+        256
+      ],
+      "local_weight": 0.3,
+      "char_weight": 0.10069415100700815,
+      "weight": 0.030208245302102445
+    },
+    {
+      "id": "RE-1",
+      "char": "Reliability",
+      "sub": "Faultlessness",
+      "criterion": "Reliability issues in the code",
+      "metric": "SonarQube reliability rating (1 = A \u2026 5 = E)",
+      "unit": "rating",
+      "tool": "SonarQube",
+      "milestone": "M3",
+      "direction": "lower",
+      "thresholds": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "local_weight": 0.6,
+      "char_weight": 0.12696962584231655,
+      "weight": 0.07618177550538993
+    },
+    {
+      "id": "RE-2",
+      "char": "Reliability",
+      "sub": "Availability / Fault tolerance",
+      "criterion": "Correct responses under load",
+      "metric": "% of k6 checks passed during the load test",
+      "unit": "%",
+      "tool": "k6",
+      "milestone": "M3",
+      "direction": "higher",
+      "thresholds": [
+        90,
+        95,
+        99,
+        99.9
+      ],
+      "local_weight": 0.4,
+      "char_weight": 0.12696962584231655,
+      "weight": 0.05078785033692662
+    },
+    {
+      "id": "SE-1",
+      "char": "Security",
+      "sub": "Resistance",
+      "criterion": "Dynamic scan alerts",
+      "metric": "Distinct ZAP alert types with risk High or Medium",
+      "unit": "count",
+      "tool": "OWASP ZAP",
+      "milestone": "M4",
+      "direction": "lower",
+      "thresholds": [
+        6,
+        3,
+        1,
+        0
+      ],
+      "local_weight": 0.35,
+      "char_weight": 0.1723004955138992,
+      "weight": 0.06030517342986472
+    },
+    {
+      "id": "SE-2",
+      "char": "Security",
+      "sub": "Integrity (supply chain)",
+      "criterion": "Known vulnerable components",
+      "metric": "HIGH + CRITICAL CVEs in the image and dependencies",
+      "unit": "count",
+      "tool": "Trivy",
+      "milestone": "M4",
+      "direction": "lower",
+      "thresholds": [
+        20,
+        10,
+        3,
+        0
+      ],
+      "local_weight": 0.35,
+      "char_weight": 0.1723004955138992,
+      "weight": 0.06030517342986472
+    },
+    {
+      "id": "SE-3",
+      "char": "Security",
+      "sub": "Confidentiality / Integrity",
+      "criterion": "Static security findings",
+      "metric": "Semgrep ERROR findings + SonarQube vulnerabilities",
+      "unit": "count",
+      "tool": "Semgrep + SonarQube",
+      "milestone": "M4",
+      "direction": "lower",
+      "thresholds": [
+        10,
+        5,
+        2,
+        0
+      ],
+      "local_weight": 0.3,
+      "char_weight": 0.1723004955138992,
+      "weight": 0.05169014865416976
+    },
+    {
+      "id": "MA-1",
+      "char": "Maintainability",
+      "sub": "Analysability / Modifiability",
+      "criterion": "Technical debt",
+      "metric": "SonarQube technical debt ratio",
+      "unit": "%",
+      "tool": "SonarQube",
+      "milestone": "M3",
+      "direction": "lower",
+      "thresholds": [
+        50,
+        20,
+        10,
+        5
+      ],
+      "local_weight": 0.4,
+      "char_weight": 0.07703028725809237,
+      "weight": 0.03081211490323695
+    },
+    {
+      "id": "MA-2",
+      "char": "Maintainability",
+      "sub": "Modularity / Reusability",
+      "criterion": "Duplicated code",
+      "metric": "Duplicated lines density",
+      "unit": "%",
+      "tool": "SonarQube",
+      "milestone": "M3",
+      "direction": "lower",
+      "thresholds": [
+        20,
+        10,
+        5,
+        3
+      ],
+      "local_weight": 0.3,
+      "char_weight": 0.07703028725809237,
+      "weight": 0.02310908617742771
+    },
+    {
+      "id": "MA-3",
+      "char": "Maintainability",
+      "sub": "Testability",
+      "criterion": "Automated tests in the code base",
+      "metric": "Test LOC / production LOC of the back end",
+      "unit": "%",
+      "tool": "line count",
+      "milestone": "M3",
+      "direction": "higher",
+      "thresholds": [
+        5,
+        10,
+        20,
+        40
+      ],
+      "local_weight": 0.3,
+      "char_weight": 0.07703028725809237,
+      "weight": 0.02310908617742771
+    },
+    {
+      "id": "FL-1",
+      "char": "Flexibility",
+      "sub": "Installability",
+      "criterion": "Ease of installation",
+      "metric": "Seconds from docker run to the first HTTP answer (median of 3)",
+      "unit": "s",
+      "tool": "timer",
+      "milestone": "M1",
+      "direction": "lower",
+      "thresholds": [
+        120,
+        60,
+        20,
+        5
+      ],
+      "local_weight": 1.0,
+      "char_weight": 0.049506601116899515,
+      "weight": 0.049506601116899515
+    },
+    {
+      "id": "LG-1",
+      "char": "Licensing (non-ISO)",
+      "sub": "License compliance",
+      "criterion": "Dependency licenses",
+      "metric": "Dependencies with copyleft, restricted, or unknown licenses that need legal review",
+      "unit": "count",
+      "tool": "ScanCode",
+      "milestone": "M4",
+      "direction": "lower",
+      "thresholds": [
+        10,
+        5,
+        2,
+        0
+      ],
+      "local_weight": 0.6,
+      "char_weight": 0.05897536048675064,
+      "weight": 0.03538521629205038
+    },
+    {
+      "id": "LG-2",
+      "char": "Licensing (non-ISO)",
+      "sub": "License clarity",
+      "criterion": "Clarity of the project's own licensing",
+      "metric": "ScanCode license clarity score",
+      "unit": "0\u2013100",
+      "tool": "ScanCode",
+      "milestone": "M4",
+      "direction": "higher",
+      "thresholds": [
+        40,
+        60,
+        80,
+        95
+      ],
+      "local_weight": 0.4,
+      "char_weight": 0.05897536048675064,
+      "weight": 0.023590144194700256
+    }
+  ]
+}

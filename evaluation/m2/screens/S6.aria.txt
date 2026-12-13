@@ -1,0 +1,32 @@
+- complementary:
+  - 'button "Switch space: Memos"': Memos
+  - button "New memo"
+  - navigation "Primary":
+    - link "Timeline":
+      - /url: /
+    - link "Calendar":
+      - /url: /calendar?creator=admin
+    - link "Map":
+      - /url: /map?creator=admin
+    - link "Attachments":
+      - /url: /attachments?creator=admin
+    - button "Search"
+  - heading "Actions" [level=2]
+  - button "Edit"
+  - button "Write a comment"
+  - button "Share"
+  - 'button "Account: admin"'
+- separator "Resize sidebar"
+- main:
+  - article:
+    - link "admin":
+      - /url: /?creator=admin
+    - text: 47 seconds ago
+    - button "More"
+    - textbox:
+      - paragraph:
+        - text: "Quote: \"Quality is never an accident.\" - John Ruskin"
+        - button "#quotes"
+  - heading "Comments" [level=2]
+  - button "Write a comment"
+- region "Notifications"

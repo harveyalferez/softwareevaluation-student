@@ -1,0 +1,169 @@
+- complementary:
+  - 'button "Switch space: Home"': Home
+  - button "New memo"
+  - navigation "Primary":
+    - link "Timeline":
+      - /url: /
+    - button "Timeline · View options"
+    - link "Calendar":
+      - /url: /calendar?creator=admin
+    - link "Map":
+      - /url: /map?creator=admin
+    - link "Attachments":
+      - /url: /attachments?creator=admin
+    - button "Search"
+  - region "Statistics":
+    - heading "December 2026" [level=2]
+    - navigation "Month navigation":
+      - button "Previous month"
+      - button "Next month"
+    - group "Calendar for 2026-12":
+      - text: 29 30
+      - button "2026-12-01": "1"
+      - button "2026-12-02": "2"
+      - button "2026-12-03": "3"
+      - button "2026-12-04": "4"
+      - button "2026-12-05": "5"
+      - button "2026-12-06": "6"
+      - button "2026-12-07": "7"
+      - button "2026-12-08": "8"
+      - button "2026-12-09": "9"
+      - button "10 memos in 2026-12-10": "10"
+      - button "2026-12-11": "11"
+      - button "2026-12-12": "12"
+      - button "2026-12-13": "13"
+      - button "2026-12-14": "14"
+      - button "2026-12-15": "15"
+      - button "2026-12-16": "16"
+      - button "2026-12-17": "17"
+      - button "2026-12-18": "18"
+      - button "2026-12-19": "19"
+      - button "2026-12-20": "20"
+      - button "2026-12-21": "21"
+      - button "2026-12-22": "22"
+      - button "2026-12-23": "23"
+      - button "2026-12-24": "24"
+      - button "2026-12-25": "25"
+      - button "2026-12-26": "26"
+      - button "2026-12-27": "27"
+      - button "2026-12-28": "28"
+      - button "2026-12-29": "29"
+      - button "2026-12-30": "30"
+      - button "2026-12-31": "31"
+      - text: 1 2
+  - heading "Views" [level=2]
+  - button "Create view"
+  - heading "Tags" [level=2]
+  - 'button "Tags: More"'
+  - button "#school, 2 memos": school 2
+  - button "#ux, 2 memos": ux 2
+  - button "#work, 2 memos": work 2
+  - button "#dev, 1 memos": dev 1
+  - button "#groceries, 1 memos": groceries 1
+  - button "#ops, 1 memos": ops 1
+  - button "#personal, 1 memos": personal 1
+  - button "#quotes, 1 memos": quotes 1
+  - button "#reading, 1 memos": reading 1
+  - 'button "Account: admin"'
+- separator "Resize sidebar"
+- main:
+  - textbox:
+    - paragraph: Any thoughts...
+  - button "Add"
+  - button "Only me"
+  - button "Save" [disabled]
+  - text: Content, attachment, or file required
+  - article:
+    - link "38 seconds ago":
+      - /url: /memos/XVenRCPQUXCLrMMYYcsyNW
+    - button "More"
+    - textbox:
+      - paragraph:
+        - text: "Quote: \"Quality is never an accident.\" - John Ruskin"
+        - button "#quotes"
+  - article:
+    - link "38 seconds ago":
+      - /url: /memos/KZZgtSrrMRjVMrJPrpMQyQ
+    - button "More"
+    - textbox:
+      - paragraph:
+        - text: Remember to back up the database every Friday
+        - button "#work"
+        - button "#ops"
+  - article:
+    - link "38 seconds ago":
+      - /url: /memos/MgXmqreQ3QyK85rWb9CiJt
+    - button "More"
+    - textbox:
+      - paragraph:
+        - text: "Ideas for the midterm presentation: start with the scoring matrix"
+        - button "#school"
+  - article:
+    - link "38 seconds ago":
+      - /url: /memos/AZrL4wRfrAbmqVqX9sBuEC
+    - button "More"
+    - textbox:
+      - textbox "Language" [disabled]:
+        - /placeholder: text
+        - text: python
+      - button "Copy"
+      - code: print('hello, memos')
+      - paragraph:
+        - text: A code snippet
+        - button "#dev"
+  - article:
+    - link "38 seconds ago":
+      - /url: /memos/6fgy6jzSMzsmD6aS2vhNQU
+    - button "More"
+    - textbox:
+      - paragraph:
+        - text: "Useful link:"
+        - link "https://www.nngroup.com/articles/ten-usability-heuristics/":
+          - /url: https://www.nngroup.com/articles/ten-usability-heuristics/
+        - button "#ux"
+  - article:
+    - link "38 seconds ago":
+      - /url: /memos/KWjbiQWBQ8AzpFhxp3MX2P
+    - button "More"
+    - textbox:
+      - paragraph:
+        - text: Meeting with the advisor on Thursday at 10:00
+        - button "#school"
+  - article:
+    - link "38 seconds ago":
+      - /url: /memos/FradACrR6EPCEiSg4Cu979
+    - button "More"
+    - textbox:
+      - paragraph:
+        - text: Read
+        - emphasis: Don't Make Me Think
+        - text: by Steve Krug
+        - button "#reading"
+        - button "#ux"
+  - article:
+    - link "38 seconds ago":
+      - /url: /memos/4qhx8eXP5JoUjKoZQyz5vp
+    - button "More"
+    - textbox:
+      - heading "Sprint planning" [level=2]
+      - checkbox "Review backlog" [checked]
+      - checkbox "Estimate stories"
+      - 'checkbox "Assign owners #work"'
+      - button "#work"
+  - article:
+    - link "38 seconds ago":
+      - /url: /memos/6GGmTvEkg5aW46Xv7oomTo
+    - button "More"
+    - textbox:
+      - paragraph:
+        - text: Buy milk, eggs and coffee
+        - button "#groceries"
+  - article:
+    - link "38 seconds ago":
+      - /url: /memos/HaWRKMCtRHrf4wzFRbUJaE
+    - button "More"
+    - textbox:
+      - paragraph:
+        - text: Welcome to my notes!
+        - button "#personal"
+- region "Notifications"

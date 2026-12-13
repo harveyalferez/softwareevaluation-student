@@ -1,0 +1,3165 @@
+{
+	"@programName": "ZAP",
+	"@version": "2.17.1",
+	"@generated": "Thu, 10 Dec 2026 21:54:14",
+	"created": "2026-12-10T21:54:14.198819104Z",
+	"insights":[
+		{
+			"level": "Medium",
+			"reason": "Exceeded High",
+			"site": "http://memos-scan:5230",
+			"key": "insight.code.4xx",
+			"description": "Percentage of responses with status code 4xx",
+			"statistic": "99"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://memos-scan:5230",
+			"key": "insight.endpoint.ctype.application/json",
+			"description": "Percentage of endpoints with content type application/json",
+			"statistic": "96"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://memos-scan:5230",
+			"key": "insight.endpoint.ctype.text/html",
+			"description": "Percentage of endpoints with content type text/html",
+			"statistic": "3"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://memos-scan:5230",
+			"key": "insight.endpoint.method.DELETE",
+			"description": "Percentage of endpoints with method DELETE",
+			"statistic": "10"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://memos-scan:5230",
+			"key": "insight.endpoint.method.GET",
+			"description": "Percentage of endpoints with method GET",
+			"statistic": "55"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://memos-scan:5230",
+			"key": "insight.endpoint.method.PATCH",
+			"description": "Percentage of endpoints with method PATCH",
+			"statistic": "10"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://memos-scan:5230",
+			"key": "insight.endpoint.method.POST",
+			"description": "Percentage of endpoints with method POST",
+			"statistic": "23"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://memos-scan:5230",
+			"key": "insight.endpoint.total",
+			"description": "Count of total endpoints",
+			"statistic": "260"
+		}
+	],
+	"site":[ 
+		{
+			"@name": "http://memos-scan:5230",
+			"@host": "memos-scan",
+			"@port": "5230",
+			"@ssl": "false",
+			"alerts": [ 
+				{
+					"pluginid": "100000",
+					"alertRef": "100000-2",
+					"alert": "A Server Error response code was returned by the server",
+					"name": "A Server Error response code was returned by the server",
+					"riskcode": "1",
+					"confidence": "3",
+					"riskdesc": "Low (High)",
+					"desc": "<p>A response code of 501 was returned by the server.</p><p>This may indicate that the application is failing to handle unexpected input correctly.</p><p>Raised by the 'Alert on HTTP Response Code Error' script</p>",
+					"instances":[ 
+						{
+							"id": "55959",
+							"uri": "http://memos-scan:5230/api/memos/memo/reactions/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/reactions\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "106",
+							"uri": "http://memos-scan:5230/api/memos/memo/reactions/3687543748586427229",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/reactions\/3687543748586427229",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55957",
+							"uri": "http://memos-scan:5230/api/memos/memo/shares/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/shares\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "107",
+							"uri": "http://memos-scan:5230/api/memos/memo/shares/6170621172111974545",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/shares\/6170621172111974545",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55985",
+							"uri": "http://memos-scan:5230/api/users/user/notifications/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/notifications\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "117",
+							"uri": "http://memos-scan:5230/api/users/user/notifications/3200596510972370487",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/notifications\/3200596510972370487",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55988",
+							"uri": "http://memos-scan:5230/api/users/user/personalAccessTokens/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/personalAccessTokens\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "118",
+							"uri": "http://memos-scan:5230/api/users/user/personalAccessTokens/5222863209246176899",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/personalAccessTokens\/5222863209246176899",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55998",
+							"uri": "http://memos-scan:5230/api/users/user/webhooks/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/webhooks\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "121",
+							"uri": "http://memos-scan:5230/api/users/user/webhooks/3234731614869552533",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/webhooks\/3234731614869552533",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55870",
+							"uri": "http://memos-scan:5230/api/attachments/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments\/ ()({name,creator,filename,type,content,externalLink,motionMedia:{family,role,groupId,presentationTimestampUs,hasEmbeddedVideo},mediaMetadata:{width,height,photo:{captureTime:{localDateTime,utcOffset},location:{latitude,longitude,altitudeMeters},sourceExifOrientation,cameraMake,cameraModel,lensModel,fNumber,exposureTimeSeconds,iso,focalLengthMm},video:{durationSeconds}},memo,size,createTime})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55871",
+							"uri": "http://memos-scan:5230/api/identity-providers/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/identity-providers\/ ()({name,type,title,identifierFilter,config:{oauth2Config:{clientId,clientSecret,authUrl,tokenUrl,userInfoUrl,scopes:[],fieldMapping:{identifier,displayName,email,avatarUrl}}}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55894",
+							"uri": "http://memos-scan:5230/api/memos/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/ ()({name,creator,space,content,location:{placeholder,latitude,longitude},visibility,state,pinned,attachments:[{name,creator,filename,type,content,externalLink,motionMedia:{family,role,groupId,presentationTimestampUs,hasEmbeddedVideo},mediaMetadata:{width,height,photo:{captureTime:{localDateTime,utcOffset},location:{latitude,longitude,altitudeMeters},sourceExifOrientation,cameraMake,cameraModel,lensModel,fNumber,exposureTimeSeconds,iso,focalLengthMm},video:{durationSeconds}},memo,size,createTime}],relations:...)",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55890",
+							"uri": "http://memos-scan:5230/api/memos/memo/reactions/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/reactions\/ ()({parent,reaction:{name,creator,reactionType,createTime}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55891",
+							"uri": "http://memos-scan:5230/api/memos/memo/shares/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/shares\/ ()({name,createTime,expireTime})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55904",
+							"uri": "http://memos-scan:5230/api/spaces/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/ ()({name,title,description,icon:{emoji,lucide},currentUserRole,memberCount})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55901",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations\/ ()({name,invitee,role,space:{name,title,description,icon:{emoji,lucide},currentUserRole,memberCount}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55916",
+							"uri": "http://memos-scan:5230/api/users/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/ ()({name,username,displayName,email,avatarUrl,description,password,role,state,createTime,updateTime})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55905",
+							"uri": "http://memos-scan:5230/api/users/user/linkedIdentities/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/linkedIdentities\/ ()({parent,identityProvider,code,redirectUri,codeVerifier})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55907",
+							"uri": "http://memos-scan:5230/api/users/user/personalAccessTokens/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/personalAccessTokens\/ ()({parent,description,expiresInDays})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55910",
+							"uri": "http://memos-scan:5230/api/users/user/views/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/views\/ ()({name,title,filter,icon:{emoji,lucide}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						},
+						{
+							"id": "55913",
+							"uri": "http://memos-scan:5230/api/users/user/webhooks/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/webhooks\/ ()({name,displayName,url,signingSecret,signingSecretSet,createTime,updateTime})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "501",
+							"otherinfo": ""
+						}
+					],
+					"count": "22",
+					"systemic": false,
+					"solution": "",
+					"otherinfo": "",
+					"reference": "",
+					"cweid": "388",
+					"wascid": "20",
+					"sourceid": "56080"
+				},
+				{
+					"pluginid": "90004",
+					"alertRef": "90004-1",
+					"alert": "Cross-Origin-Resource-Policy Header Missing or Invalid",
+					"name": "Cross-Origin-Resource-Policy Header Missing or Invalid",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Low (Medium)",
+					"desc": "<p>Cross-Origin-Resource-Policy header is an opt-in header designed to counter side-channels attacks like Spectre. Resource should be specifically set as shareable amongst different origins.</p>",
+					"instances":[ 
+						{
+							"id": "938",
+							"uri": "http://memos-scan:5230/api/auth/me",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/me",
+							"method": "GET",
+							"param": "Cross-Origin-Resource-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "987",
+							"uri": "http://memos-scan:5230/api/identity-providers",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/identity-providers",
+							"method": "GET",
+							"param": "Cross-Origin-Resource-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "999",
+							"uri": "http://memos-scan:5230/api/instance/profile",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/profile",
+							"method": "GET",
+							"param": "Cross-Origin-Resource-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "920",
+							"uri": "http://memos-scan:5230/api/auth/signout",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/signout",
+							"method": "POST",
+							"param": "Cross-Origin-Resource-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "4",
+					"systemic": false,
+					"solution": "<p>Ensure that the application/web server sets the Cross-Origin-Resource-Policy header appropriately, and that it sets the Cross-Origin-Resource-Policy header to 'same-origin' for all web pages.</p><p>'same-site' is considered as less secured and should be avoided.</p><p>If resources must be shared, set the header to 'cross-origin'.</p><p>If possible, ensure that the end user uses a standards-compliant and modern web browser that supports the Cross-Origin-Resource-Policy header (https://caniuse.com/mdn-http_headers_cross-origin-resource-policy).</p>",
+					"otherinfo": "",
+					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy</p>",
+					"cweid": "693",
+					"wascid": "14",
+					"sourceid": "18"
+				},
+				{
+					"pluginid": "100001",
+					"alertRef": "100001",
+					"alert": "Unexpected Content-Type was returned",
+					"name": "Unexpected Content-Type was returned",
+					"riskcode": "1",
+					"confidence": "3",
+					"riskdesc": "Low (High)",
+					"desc": "<p>A Content-Type of text/html was returned by the server.</p><p>This is not one of the types expected to be returned by an API.</p><p>Raised by the 'Alert on Unexpected Content Types' script</p>",
+					"instances":[ 
+						{
+							"id": "168",
+							"uri": "http://memos-scan:5230",
+							"nodeName": "http:\/\/memos-scan:5230",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "55922",
+							"uri": "http://memos-scan:5230/",
+							"nodeName": "http:\/\/memos-scan:5230\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "92",
+							"uri": "http://memos-scan:5230/1477715007882359006",
+							"nodeName": "http:\/\/memos-scan:5230\/1477715007882359006",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "91",
+							"uri": "http://memos-scan:5230/8516953688765881485",
+							"nodeName": "http:\/\/memos-scan:5230\/8516953688765881485",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "41567",
+							"uri": "http://memos-scan:5230/computeMetadata/v1/",
+							"nodeName": "http:\/\/memos-scan:5230\/computeMetadata\/v1\/ ()({content,candidateTags:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "41565",
+							"uri": "http://memos-scan:5230/latest/meta-data/",
+							"nodeName": "http:\/\/memos-scan:5230\/latest\/meta-data\/ ()({content,candidateTags:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "41758",
+							"uri": "http://memos-scan:5230/metadata/instance",
+							"nodeName": "http:\/\/memos-scan:5230\/metadata\/instance ()({content,candidateTags:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "41762",
+							"uri": "http://memos-scan:5230/metadata/v1",
+							"nodeName": "http:\/\/memos-scan:5230\/metadata\/v1 ()({content,candidateTags:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "41608",
+							"uri": "http://memos-scan:5230/opc/v1/instance/",
+							"nodeName": "http:\/\/memos-scan:5230\/opc\/v1\/instance\/ ()({content,candidateTags:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "41641",
+							"uri": "http://memos-scan:5230/opc/v2/instance/",
+							"nodeName": "http:\/\/memos-scan:5230\/opc\/v2\/instance\/ ()({content,candidateTags:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						}
+					],
+					"count": "10",
+					"systemic": false,
+					"solution": "",
+					"otherinfo": "",
+					"reference": "",
+					"cweid": "-1",
+					"wascid": "-1",
+					"sourceid": "233"
+				},
+				{
+					"pluginid": "10021",
+					"alertRef": "10021",
+					"alert": "X-Content-Type-Options Header Missing",
+					"name": "X-Content-Type-Options Header Missing",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Low (Medium)",
+					"desc": "<p>The Anti-MIME-Sniffing header X-Content-Type-Options was not set to 'nosniff'. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.</p>",
+					"instances":[ 
+						{
+							"id": "936",
+							"uri": "http://memos-scan:5230/api/auth/me",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/me",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						},
+						{
+							"id": "986",
+							"uri": "http://memos-scan:5230/api/identity-providers",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/identity-providers",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						},
+						{
+							"id": "998",
+							"uri": "http://memos-scan:5230/api/instance/profile",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/profile",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						},
+						{
+							"id": "917",
+							"uri": "http://memos-scan:5230/api/auth/signout",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/signout",
+							"method": "POST",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						}
+					],
+					"count": "4",
+					"systemic": false,
+					"solution": "<p>Ensure that the application/web server sets the Content-Type header appropriately, and that it sets the X-Content-Type-Options header to 'nosniff' for all web pages.</p><p>If possible, ensure that the end user uses a standards-compliant and modern web browser that does not perform MIME-sniffing at all, or that can be directed by the web application/web server to not perform MIME-sniffing.</p>",
+					"otherinfo": "<p>This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.</p><p>At \"High\" threshold this scan rule will not alert on client or server error responses.</p>",
+					"reference": "<p>https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</p><p>https://community.owasp.org/Security_Headers</p>",
+					"cweid": "693",
+					"wascid": "15",
+					"sourceid": "18"
+				},
+				{
+					"pluginid": "100000",
+					"alertRef": "100000-1",
+					"alert": "A Client Error response code was returned by the server",
+					"name": "A Client Error response code was returned by the server",
+					"riskcode": "0",
+					"confidence": "3",
+					"riskdesc": "Informational (High)",
+					"desc": "<p>A response code of 404 was returned by the server.</p><p>This may indicate that the application is failing to handle unexpected input correctly.</p><p>Raised by the 'Alert on HTTP Response Code Error' script</p>",
+					"instances":[ 
+						{
+							"id": "7",
+							"uri": "http://memos-scan:5230/api/attachments/attachment",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments\/attachment",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55868",
+							"uri": "http://memos-scan:5230/api/attachments/attachment/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments\/attachment\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "15",
+							"uri": "http://memos-scan:5230/api/identity-providers/identity-provider",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/identity-providers\/identity-provider",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "55876",
+							"uri": "http://memos-scan:5230/api/identity-providers/identity-provider/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/identity-providers\/identity-provider\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "138",
+							"uri": "http://memos-scan:5230/api/memos/memo?force=http%3A%2F%2Fwww.google.com%2F",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo (force)",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "28",
+							"uri": "http://memos-scan:5230/api/memos/memo?force=true",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo (force)",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55893",
+							"uri": "http://memos-scan:5230/api/memos/memo/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "34",
+							"uri": "http://memos-scan:5230/api/memos/memo/reactions/reaction",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/reactions\/reaction",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55889",
+							"uri": "http://memos-scan:5230/api/memos/memo/reactions/reaction/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/reactions\/reaction\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "39",
+							"uri": "http://memos-scan:5230/api/memos/memo/shares/share",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/shares\/share",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55882",
+							"uri": "http://memos-scan:5230/api/memos/memo/shares/share/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/shares\/share\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "44",
+							"uri": "http://memos-scan:5230/api/spaces/space",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55896",
+							"uri": "http://memos-scan:5230/api/spaces/space/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "49",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations/invitation",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations\/invitation",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55897",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations/invitation/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations\/invitation\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "54",
+							"uri": "http://memos-scan:5230/api/spaces/space/members/member",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/members\/member",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55879",
+							"uri": "http://memos-scan:5230/api/spaces/space/members/member/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/members\/member\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "165",
+							"uri": "http://memos-scan:5230/api/users/user?force=http%3A%2F%2Fwww.google.com%2F",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user (force)",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "59",
+							"uri": "http://memos-scan:5230/api/users/user?force=true",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user (force)",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55914",
+							"uri": "http://memos-scan:5230/api/users/user/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "64",
+							"uri": "http://memos-scan:5230/api/users/user/linkedIdentities/linkedIdentity",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/linkedIdentities\/linkedIdentity",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55921",
+							"uri": "http://memos-scan:5230/api/users/user/linkedIdentities/linkedIdentity/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/linkedIdentities\/linkedIdentity\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "66",
+							"uri": "http://memos-scan:5230/api/users/user/notifications/notification",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/notifications\/notification",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55898",
+							"uri": "http://memos-scan:5230/api/users/user/notifications/notification/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/notifications\/notification\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "70",
+							"uri": "http://memos-scan:5230/api/users/user/personalAccessTokens/personalAccessToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/personalAccessTokens\/personalAccessToken",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55906",
+							"uri": "http://memos-scan:5230/api/users/user/personalAccessTokens/personalAccessToken/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/personalAccessTokens\/personalAccessToken\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "80",
+							"uri": "http://memos-scan:5230/api/users/user/views/view",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/views\/view",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55908",
+							"uri": "http://memos-scan:5230/api/users/user/views/view/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/views\/view\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "85",
+							"uri": "http://memos-scan:5230/api/users/user/webhooks/webhook",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/webhooks\/webhook",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55888",
+							"uri": "http://memos-scan:5230/api/users/user/webhooks/webhook/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/webhooks\/webhook\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "749",
+							"uri": "http://memos-scan:5230/api",
+							"nodeName": "http:\/\/memos-scan:5230\/api",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55923",
+							"uri": "http://memos-scan:5230/api/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "93",
+							"uri": "http://memos-scan:5230/api/8996855163034003814",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/8996855163034003814",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "62660",
+							"uri": "http://memos-scan:5230/api/actuator/health",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/actuator\/health",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "785",
+							"uri": "http://memos-scan:5230/api/ai",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55925",
+							"uri": "http://memos-scan:5230/api/ai/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "94",
+							"uri": "http://memos-scan:5230/api/ai/198267707344258607",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai\/198267707344258607",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "0",
+							"uri": "http://memos-scan:5230/api/ai/providerTypes",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai\/providerTypes",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "55926",
+							"uri": "http://memos-scan:5230/api/ai/providerTypes/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai\/providerTypes\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "823",
+							"uri": "http://memos-scan:5230/api/ai/providers",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai\/providers",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55928",
+							"uri": "http://memos-scan:5230/api/ai/providers/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai\/providers\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "95",
+							"uri": "http://memos-scan:5230/api/ai/providers/4224286891525193049",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai\/providers\/4224286891525193049",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "858",
+							"uri": "http://memos-scan:5230/api/ai/providers/providerId",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai\/providers\/providerId",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55930",
+							"uri": "http://memos-scan:5230/api/ai/providers/providerId/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai\/providers\/providerId\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "96",
+							"uri": "http://memos-scan:5230/api/ai/providers/providerId/450226109022444942",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai\/providers\/providerId\/450226109022444942",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1",
+							"uri": "http://memos-scan:5230/api/ai/providers/providerId/models",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai\/providers\/providerId\/models",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "55931",
+							"uri": "http://memos-scan:5230/api/ai/providers/providerId/models/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai\/providers\/providerId\/models\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "4",
+							"uri": "http://memos-scan:5230/api/attachments?pageSize=10&pageToken=pageToken&filter=filter&orderBy=orderBy",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments (filter,orderBy,pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55933",
+							"uri": "http://memos-scan:5230/api/attachments/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "97",
+							"uri": "http://memos-scan:5230/api/attachments/6967451298597536306",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments\/6967451298597536306",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "6",
+							"uri": "http://memos-scan:5230/api/attachments/attachment",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments\/attachment",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55932",
+							"uri": "http://memos-scan:5230/api/attachments/attachment/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments\/attachment\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "953",
+							"uri": "http://memos-scan:5230/api/auth",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55936",
+							"uri": "http://memos-scan:5230/api/auth/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "98",
+							"uri": "http://memos-scan:5230/api/auth/8557940883450773996",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/8557940883450773996",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55940",
+							"uri": "http://memos-scan:5230/api/auth/me/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/me\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55938",
+							"uri": "http://memos-scan:5230/api/identity-providers/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/identity-providers\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "99",
+							"uri": "http://memos-scan:5230/api/identity-providers/3267553720476049556",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/identity-providers\/3267553720476049556",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "14",
+							"uri": "http://memos-scan:5230/api/identity-providers/identity-provider",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/identity-providers\/identity-provider",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55937",
+							"uri": "http://memos-scan:5230/api/identity-providers/identity-provider/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/identity-providers\/identity-provider\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "985",
+							"uri": "http://memos-scan:5230/api/instance",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55942",
+							"uri": "http://memos-scan:5230/api/instance/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "100",
+							"uri": "http://memos-scan:5230/api/instance/5110415135662293853",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/5110415135662293853",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "17",
+							"uri": "http://memos-scan:5230/api/instance/configuration",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/configuration",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "55941",
+							"uri": "http://memos-scan:5230/api/instance/configuration/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/configuration\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1030",
+							"uri": "http://memos-scan:5230/api/instance/instance",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/instance",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55944",
+							"uri": "http://memos-scan:5230/api/instance/instance/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/instance\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "21",
+							"uri": "http://memos-scan:5230/api/instance/instance/*",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/instance\/*",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55945",
+							"uri": "http://memos-scan:5230/api/instance/instance/*/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/instance\/*\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "101",
+							"uri": "http://memos-scan:5230/api/instance/instance/5815432131675185978",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/instance\/5815432131675185978",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55946",
+							"uri": "http://memos-scan:5230/api/instance/profile/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/profile\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1071",
+							"uri": "http://memos-scan:5230/api/instance/settings",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/settings",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55949",
+							"uri": "http://memos-scan:5230/api/instance/settings/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/settings\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "102",
+							"uri": "http://memos-scan:5230/api/instance/settings/6948308781320037093",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/settings\/6948308781320037093",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "20",
+							"uri": "http://memos-scan:5230/api/instance/stats",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/stats",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "55948",
+							"uri": "http://memos-scan:5230/api/instance/stats/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/stats\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "23",
+							"uri": "http://memos-scan:5230/api/memos?pageSize=10&pageToken=pageToken&filter=filter&orderBy=orderBy&showDeleted=true&state=STATE_UNSPECIFIED",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos (filter,orderBy,pageSize,pageToken,showDeleted,state)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55951",
+							"uri": "http://memos-scan:5230/api/memos/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "1156",
+							"uri": "http://memos-scan:5230/api/memos/-",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/-",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55956",
+							"uri": "http://memos-scan:5230/api/memos/-/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/-\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "104",
+							"uri": "http://memos-scan:5230/api/memos/-/615775329386663743",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/-\/615775329386663743",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "25",
+							"uri": "http://memos-scan:5230/api/memos/-/linkMetadata?url=https://zap.example.com",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/-\/linkMetadata (url)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55952",
+							"uri": "http://memos-scan:5230/api/memos/-/linkMetadata/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/-\/linkMetadata\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "103",
+							"uri": "http://memos-scan:5230/api/memos/2967190969009632321",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/2967190969009632321",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "27",
+							"uri": "http://memos-scan:5230/api/memos/memo",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55955",
+							"uri": "http://memos-scan:5230/api/memos/memo/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "105",
+							"uri": "http://memos-scan:5230/api/memos/memo/8590923868574107642",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/8590923868574107642",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1189",
+							"uri": "http://memos-scan:5230/api/memos/memo/attachments?pageSize=http%3A%2F%2Fwww.google.com%2F&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/attachments (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "30",
+							"uri": "http://memos-scan:5230/api/memos/memo/attachments?pageSize=10&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/attachments (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55954",
+							"uri": "http://memos-scan:5230/api/memos/memo/attachments/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/attachments\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1190",
+							"uri": "http://memos-scan:5230/api/memos/memo/reactions",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/reactions",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1232",
+							"uri": "http://memos-scan:5230/api/memos/memo/reactions?pageSize=http%3A%2F%2Fwww.google.com%2F&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/reactions (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "32",
+							"uri": "http://memos-scan:5230/api/memos/memo/reactions?pageSize=10&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/reactions (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1210",
+							"uri": "http://memos-scan:5230/api/memos/memo/relations?pageSize=http%3A%2F%2Fwww.google.com%2F&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/relations (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "35",
+							"uri": "http://memos-scan:5230/api/memos/memo/relations?pageSize=10&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/relations (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55960",
+							"uri": "http://memos-scan:5230/api/memos/memo/relations/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/relations\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "37",
+							"uri": "http://memos-scan:5230/api/memos/memo/shares",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/shares",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1237",
+							"uri": "http://memos-scan:5230/api/shares",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/shares",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55963",
+							"uri": "http://memos-scan:5230/api/shares/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/shares\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "108",
+							"uri": "http://memos-scan:5230/api/shares/5609369976820779918",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/shares\/5609369976820779918",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1280",
+							"uri": "http://memos-scan:5230/api/shares/shareToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/shares\/shareToken",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55965",
+							"uri": "http://memos-scan:5230/api/shares/shareToken/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/shares\/shareToken\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "109",
+							"uri": "http://memos-scan:5230/api/shares/shareToken/8721228631528877965",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/shares\/shareToken\/8721228631528877965",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "40",
+							"uri": "http://memos-scan:5230/api/shares/shareToken/memo",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/shares\/shareToken\/memo",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55966",
+							"uri": "http://memos-scan:5230/api/shares/shareToken/memo/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/shares\/shareToken\/memo\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "41",
+							"uri": "http://memos-scan:5230/api/spaces?pageSize=10&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55969",
+							"uri": "http://memos-scan:5230/api/spaces/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "110",
+							"uri": "http://memos-scan:5230/api/spaces/7961429431817578982",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/7961429431817578982",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "43",
+							"uri": "http://memos-scan:5230/api/spaces/space",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55967",
+							"uri": "http://memos-scan:5230/api/spaces/space/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "111",
+							"uri": "http://memos-scan:5230/api/spaces/space/3076198185672124486",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/3076198185672124486",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1399",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1448",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations?pageSize=http%3A%2F%2Fwww.google.com%2F&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "46",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations?pageSize=10&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55971",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "112",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations/7215793661258073418",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations\/7215793661258073418",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "48",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations/invitation",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations\/invitation",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55970",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations/invitation/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations\/invitation\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1404",
+							"uri": "http://memos-scan:5230/api/spaces/space/members",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/members",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1452",
+							"uri": "http://memos-scan:5230/api/spaces/space/members?pageSize=http%3A%2F%2Fwww.google.com%2F&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/members (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "52",
+							"uri": "http://memos-scan:5230/api/spaces/space/members?pageSize=10&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/members (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55975",
+							"uri": "http://memos-scan:5230/api/spaces/space/members/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/members\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "113",
+							"uri": "http://memos-scan:5230/api/spaces/space/members/1083237442870095396",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/members\/1083237442870095396",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "53",
+							"uri": "http://memos-scan:5230/api/spaces/space/members/member",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/members\/member",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55974",
+							"uri": "http://memos-scan:5230/api/spaces/space/members/member/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/members\/member\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1408",
+							"uri": "http://memos-scan:5230/api/users",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "1984",
+							"uri": "http://memos-scan:5230/api/users?pageSize=http%3A%2F%2Fwww.google.com%2F&pageToken=pageToken&filter=filter&showDeleted=true",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users (filter,pageSize,pageToken,showDeleted)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "56",
+							"uri": "http://memos-scan:5230/api/users?pageSize=10&pageToken=pageToken&filter=filter&showDeleted=true",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users (filter,pageSize,pageToken,showDeleted)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "55979",
+							"uri": "http://memos-scan:5230/api/users/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "114",
+							"uri": "http://memos-scan:5230/api/users/6735246324141668670",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/6735246324141668670",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1455",
+							"uri": "http://memos-scan:5230/api/users/user",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "58",
+							"uri": "http://memos-scan:5230/api/users/user?readMask=readMask",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user (readMask)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55981",
+							"uri": "http://memos-scan:5230/api/users/user/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "115",
+							"uri": "http://memos-scan:5230/api/users/user/4795413910124881609",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/4795413910124881609",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "61",
+							"uri": "http://memos-scan:5230/api/users/user/linkedIdentities",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/linkedIdentities",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55984",
+							"uri": "http://memos-scan:5230/api/users/user/linkedIdentities/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/linkedIdentities\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "116",
+							"uri": "http://memos-scan:5230/api/users/user/linkedIdentities/6139202976240705168",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/linkedIdentities\/6139202976240705168",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "63",
+							"uri": "http://memos-scan:5230/api/users/user/linkedIdentities/linkedIdentity",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/linkedIdentities\/linkedIdentity",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55982",
+							"uri": "http://memos-scan:5230/api/users/user/linkedIdentities/linkedIdentity/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/linkedIdentities\/linkedIdentity\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1479",
+							"uri": "http://memos-scan:5230/api/users/user/notifications",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/notifications",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "65",
+							"uri": "http://memos-scan:5230/api/users/user/notifications?pageSize=10&pageToken=pageToken&filter=filter",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/notifications (filter,pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "1522",
+							"uri": "http://memos-scan:5230/api/users/user/personalAccessTokens",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/personalAccessTokens",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "68",
+							"uri": "http://memos-scan:5230/api/users/user/personalAccessTokens?pageSize=10&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/personalAccessTokens (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "1536",
+							"uri": "http://memos-scan:5230/api/users/user/settings",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/settings",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "71",
+							"uri": "http://memos-scan:5230/api/users/user/settings?pageSize=10&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/settings (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55991",
+							"uri": "http://memos-scan:5230/api/users/user/settings/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/settings\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "119",
+							"uri": "http://memos-scan:5230/api/users/user/settings/1914822183272849360",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/settings\/1914822183272849360",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "72",
+							"uri": "http://memos-scan:5230/api/users/user/settings/setting",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/settings\/setting",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55995",
+							"uri": "http://memos-scan:5230/api/users/user/settings/setting/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/settings\/setting\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1582",
+							"uri": "http://memos-scan:5230/api/users/user/spaceInvitations?pageSize=http%3A%2F%2Fwww.google.com%2F&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/spaceInvitations (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "74",
+							"uri": "http://memos-scan:5230/api/users/user/spaceInvitations?pageSize=10&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/spaceInvitations (pageSize,pageToken)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "55994",
+							"uri": "http://memos-scan:5230/api/users/user/spaceInvitations/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/spaceInvitations\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1992",
+							"uri": "http://memos-scan:5230/api/users/user/stats?filter=filter&state=http%3A%2F%2Fwww.google.com%2F",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/stats (filter,state)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "75",
+							"uri": "http://memos-scan:5230/api/users/user/stats?filter=filter&state=STATE_UNSPECIFIED",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/stats (filter,state)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55992",
+							"uri": "http://memos-scan:5230/api/users/user/stats/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/stats\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "76",
+							"uri": "http://memos-scan:5230/api/users/user/usage",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/usage",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "55997",
+							"uri": "http://memos-scan:5230/api/users/user/usage/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/usage\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "77",
+							"uri": "http://memos-scan:5230/api/users/user/views",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/views",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55996",
+							"uri": "http://memos-scan:5230/api/users/user/views/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/views\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "120",
+							"uri": "http://memos-scan:5230/api/users/user/views/8466259948715947404",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/views\/8466259948715947404",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "79",
+							"uri": "http://memos-scan:5230/api/users/user/views/view",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/views\/view",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55999",
+							"uri": "http://memos-scan:5230/api/users/user/views/view/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/views\/view\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "83",
+							"uri": "http://memos-scan:5230/api/users/user/webhooks",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/webhooks",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "87",
+							"uri": "http://memos-scan:5230/api/users/user/webhooks/webhook:getSigningSecret",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/webhooks\/webhook:getSigningSecret",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "56001",
+							"uri": "http://memos-scan:5230/api/users/user/webhooks/webhook:getSigningSecret/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/webhooks\/webhook:getSigningSecret\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "88",
+							"uri": "http://memos-scan:5230/api/users/user:getStats?filter=filter",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user:getStats (filter)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "56003",
+							"uri": "http://memos-scan:5230/api/users/user:getStats/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user:getStats\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8",
+							"uri": "http://memos-scan:5230/api/attachments/attachment?updateMask=updateMask",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments\/attachment (updateMask)({name,creator,filename,type,content,externalLink,motionMedia:{family,role,groupId,presentationTimestampUs,hasEmbeddedVideo},mediaMetadata:{width,height,photo:{captureTime:{localDateTime,utcOffset},location:{latitude,longitude,altitudeMeters},sourceExifOrientation,cameraMake,cameraModel,lensModel,fNumber,exposureTimeSeconds,iso,focalLengthMm},video:{durationSeconds}},memo,size,createTime})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55869",
+							"uri": "http://memos-scan:5230/api/attachments/attachment/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments\/attachment\/ ()({name,creator,filename,type,content,externalLink,motionMedia:{family,role,groupId,presentationTimestampUs,hasEmbeddedVideo},mediaMetadata:{width,height,photo:{captureTime:{localDateTime,utcOffset},location:{latitude,longitude,altitudeMeters},sourceExifOrientation,cameraMake,cameraModel,lensModel,fNumber,exposureTimeSeconds,iso,focalLengthMm},video:{durationSeconds}},memo,size,createTime})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "16",
+							"uri": "http://memos-scan:5230/api/identity-providers/identity-provider?updateMask=updateMask",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/identity-providers\/identity-provider (updateMask)({name,type,title,identifierFilter,config:{oauth2Config:{clientId,clientSecret,authUrl,tokenUrl,userInfoUrl,scopes:[],fieldMapping:{identifier,displayName,email,avatarUrl}}}})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "55874",
+							"uri": "http://memos-scan:5230/api/identity-providers/identity-provider/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/identity-providers\/identity-provider\/ ()({name,type,title,identifierFilter,config:{oauth2Config:{clientId,clientSecret,authUrl,tokenUrl,userInfoUrl,scopes:[],fieldMapping:{identifier,displayName,email,avatarUrl}}}})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "22",
+							"uri": "http://memos-scan:5230/api/instance/instance/*?updateMask=updateMask",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/instance\/* (updateMask)({name,generalSetting:{customProfile:{title,description,logoUrl},disallowUserRegistration,disallowPasswordAuth,disallowChangeUsername,disallowChangeNickname,weekStartDayOffset,additionalStyle,additionalScript},storageSetting:{storages:[{id,name,type,s3Config:{endpoint,region,bucket,accessKeyId,accessKeySecret,usePathStyle,insecureSkipTlsVerify}}],defaultStorageId,filepathTemplate,storageType,s3Config:{endpoint,region,bucket,accessKeyId,accessKeySecret,usePathStyle,insecureSkipTlsVerify}},tagsSetting:{tags...)",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55873",
+							"uri": "http://memos-scan:5230/api/instance/instance/*/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/instance\/*\/ ()({name,generalSetting:{customProfile:{title,description,logoUrl},disallowUserRegistration,disallowPasswordAuth,disallowChangeUsername,disallowChangeNickname,weekStartDayOffset,additionalStyle,additionalScript},storageSetting:{storages:[{id,name,type,s3Config:{endpoint,region,bucket,accessKeyId,accessKeySecret,usePathStyle,insecureSkipTlsVerify}}],defaultStorageId,filepathTemplate,storageType,s3Config:{endpoint,region,bucket,accessKeyId,accessKeySecret,usePathStyle,insecureSkipTlsVerify}},tagsSetting:{tags...)",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "29",
+							"uri": "http://memos-scan:5230/api/memos/memo?updateMask=updateMask",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo (updateMask)({name,creator,space,content,location:{placeholder,latitude,longitude},visibility,state,pinned,attachments:[{name,creator,filename,type,content,externalLink,motionMedia:{family,role,groupId,presentationTimestampUs,hasEmbeddedVideo},mediaMetadata:{width,height,photo:{captureTime:{localDateTime,utcOffset},location:{latitude,longitude,altitudeMeters},sourceExifOrientation,cameraMake,cameraModel,lensModel,fNumber,exposureTimeSeconds,iso,focalLengthMm},video:{durationSeconds}},memo,size,createTime}],relations:...)",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55895",
+							"uri": "http://memos-scan:5230/api/memos/memo/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/ ()({name,creator,space,content,location:{placeholder,latitude,longitude},visibility,state,pinned,attachments:[{name,creator,filename,type,content,externalLink,motionMedia:{family,role,groupId,presentationTimestampUs,hasEmbeddedVideo},mediaMetadata:{width,height,photo:{captureTime:{localDateTime,utcOffset},location:{latitude,longitude,altitudeMeters},sourceExifOrientation,cameraMake,cameraModel,lensModel,fNumber,exposureTimeSeconds,iso,focalLengthMm},video:{durationSeconds}},memo,size,createTime}],relations:...)",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "31",
+							"uri": "http://memos-scan:5230/api/memos/memo/attachments",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/attachments ()({name,attachments:[{name,creator,filename,type,content,externalLink,motionMedia:{family,role,groupId,presentationTimestampUs,hasEmbeddedVideo},mediaMetadata:{width,height,photo:{captureTime:{localDateTime,utcOffset},location:{latitude,longitude,altitudeMeters},sourceExifOrientation,cameraMake,cameraModel,lensModel,fNumber,exposureTimeSeconds,iso,focalLengthMm},video:{durationSeconds}},memo,size,createTime}]})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55885",
+							"uri": "http://memos-scan:5230/api/memos/memo/attachments/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/attachments\/ ()({name,attachments:[{name,creator,filename,type,content,externalLink,motionMedia:{family,role,groupId,presentationTimestampUs,hasEmbeddedVideo},mediaMetadata:{width,height,photo:{captureTime:{localDateTime,utcOffset},location:{latitude,longitude,altitudeMeters},sourceExifOrientation,cameraMake,cameraModel,lensModel,fNumber,exposureTimeSeconds,iso,focalLengthMm},video:{durationSeconds}},memo,size,createTime}]})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "36",
+							"uri": "http://memos-scan:5230/api/memos/memo/relations",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/relations ()({name,relations:[{memo:{name,snippet},relatedMemo:{name,snippet},type}]})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55881",
+							"uri": "http://memos-scan:5230/api/memos/memo/relations/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/relations\/ ()({name,relations:[{memo:{name,snippet},relatedMemo:{name,snippet},type}]})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "45",
+							"uri": "http://memos-scan:5230/api/spaces/space?updateMask=updateMask",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space (updateMask)({name,title,description,icon:{emoji,lucide},currentUserRole,memberCount})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55880",
+							"uri": "http://memos-scan:5230/api/spaces/space/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/ ()({name,title,description,icon:{emoji,lucide},currentUserRole,memberCount})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55",
+							"uri": "http://memos-scan:5230/api/spaces/space/members/member?updateMask=updateMask",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/members\/member (updateMask)({name,user,role})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55903",
+							"uri": "http://memos-scan:5230/api/spaces/space/members/member/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/members\/member\/ ()({name,user,role})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "584",
+							"uri": "http://memos-scan:5230/api/users/user?updateMask=updateMask&allowMissing=http%3A%2F%2Fwww.google.com%2F",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user (allowMissing,updateMask)({name,username,displayName,email,avatarUrl,description,password,role,state,createTime,updateTime})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "60",
+							"uri": "http://memos-scan:5230/api/users/user?updateMask=updateMask&allowMissing=true",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user (allowMissing,updateMask)({name,username,displayName,email,avatarUrl,description,password,role,state,createTime,updateTime})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55886",
+							"uri": "http://memos-scan:5230/api/users/user/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/ ()({name,username,displayName,email,avatarUrl,description,password,role,state,createTime,updateTime})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "67",
+							"uri": "http://memos-scan:5230/api/users/user/notifications/notification?updateMask=updateMask",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/notifications\/notification (updateMask)({name,sender,senderUser:{name,username,displayName,email,avatarUrl,description,password,role,state,createTime,updateTime},type,memoComment:{memo,relatedMemo,memoSnippet,relatedMemoSnippet},memoMention:{memo,relatedMemo,memoSnippet,relatedMemoSnippet},spaceInvitation:{spaceInvitation,space:{name,title,description,icon:{emoji,lucide},currentUserRole,memberCount},role,state},status,createTime})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55902",
+							"uri": "http://memos-scan:5230/api/users/user/notifications/notification/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/notifications\/notification\/ ()({name,sender,senderUser:{name,username,displayName,email,avatarUrl,description,password,role,state,createTime,updateTime},type,memoComment:{memo,relatedMemo,memoSnippet,relatedMemoSnippet},memoMention:{memo,relatedMemo,memoSnippet,relatedMemoSnippet},spaceInvitation:{spaceInvitation,space:{name,title,description,icon:{emoji,lucide},currentUserRole,memberCount},role,state},status,createTime})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "73",
+							"uri": "http://memos-scan:5230/api/users/user/settings/setting?updateMask=updateMask",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/settings\/setting (updateMask)({name,generalSetting:{locale,memoVisibility,theme,saveMediaMetadata},webhooksSetting:{webhooks:[{name,displayName,url,signingSecret,signingSecretSet,createTime,updateTime}]},tagsSetting:{tags:{John Doe:{backgroundColor:{red,green,blue,alpha},blurContent}}},editorSetting:{sourceMode}})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55892",
+							"uri": "http://memos-scan:5230/api/users/user/settings/setting/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/settings\/setting\/ ()({name,generalSetting:{locale,memoVisibility,theme,saveMediaMetadata},webhooksSetting:{webhooks:[{name,displayName,url,signingSecret,signingSecretSet,createTime,updateTime}]},tagsSetting:{tags:{John Doe:{backgroundColor:{red,green,blue,alpha},blurContent}}},editorSetting:{sourceMode}})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "81",
+							"uri": "http://memos-scan:5230/api/users/user/views/view?updateMask=updateMask",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/views\/view (updateMask)({name,title,filter,icon:{emoji,lucide}})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55909",
+							"uri": "http://memos-scan:5230/api/users/user/views/view/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/views\/view\/ ()({name,title,filter,icon:{emoji,lucide}})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "86",
+							"uri": "http://memos-scan:5230/api/users/user/webhooks/webhook?updateMask=updateMask",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/webhooks\/webhook (updateMask)({name,displayName,url,signingSecret,signingSecretSet,createTime,updateTime})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55911",
+							"uri": "http://memos-scan:5230/api/users/user/webhooks/webhook/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/webhooks\/webhook\/ ()({name,displayName,url,signingSecret,signingSecretSet,createTime,updateTime})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "2",
+							"uri": "http://memos-scan:5230/api/ai:suggestTags",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai:suggestTags ()({content,candidateTags:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55866",
+							"uri": "http://memos-scan:5230/api/ai:suggestTags/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai:suggestTags\/ ()({content,candidateTags:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "3",
+							"uri": "http://memos-scan:5230/api/ai:transcribe",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai:transcribe ()({audio:{content,uri,filename,contentType}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55867",
+							"uri": "http://memos-scan:5230/api/ai:transcribe/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai:transcribe\/ ()({audio:{content,uri,filename,contentType}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "5",
+							"uri": "http://memos-scan:5230/api/attachments?attachmentId=attachmentId",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments (attachmentId)({name,creator,filename,type,content,externalLink,motionMedia:{family,role,groupId,presentationTimestampUs,hasEmbeddedVideo},mediaMetadata:{width,height,photo:{captureTime:{localDateTime,utcOffset},location:{latitude,longitude,altitudeMeters},sourceExifOrientation,cameraMake,cameraModel,lensModel,fNumber,exposureTimeSeconds,iso,focalLengthMm},video:{durationSeconds}},memo,size,createTime})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "9",
+							"uri": "http://memos-scan:5230/api/attachments:batchDelete",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments:batchDelete ()({names:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55878",
+							"uri": "http://memos-scan:5230/api/attachments:batchDelete/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments:batchDelete\/ ()({names:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "10",
+							"uri": "http://memos-scan:5230/api/attachments:upload",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments:upload ()({spec:{attachment:{name,creator,filename,type,content,externalLink,motionMedia:{family,role,groupId,presentationTimestampUs,hasEmbeddedVideo},mediaMetadata:{width,height,photo:{captureTime:{localDateTime,utcOffset},location:{latitude,longitude,altitudeMeters},sourceExifOrientation,cameraMake,cameraModel,lensModel,fNumber,exposureTimeSeconds,iso,focalLengthMm},video:{durationSeconds}},memo,size,createTime},attachmentId,totalSize,replaceAttachment},uploadId,writeOffset,data,finishWrite})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55884",
+							"uri": "http://memos-scan:5230/api/attachments:upload/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments:upload\/ ()({spec:{attachment:{name,creator,filename,type,content,externalLink,motionMedia:{family,role,groupId,presentationTimestampUs,hasEmbeddedVideo},mediaMetadata:{width,height,photo:{captureTime:{localDateTime,utcOffset},location:{latitude,longitude,altitudeMeters},sourceExifOrientation,cameraMake,cameraModel,lensModel,fNumber,exposureTimeSeconds,iso,focalLengthMm},video:{durationSeconds}},memo,size,createTime},attachmentId,totalSize,replaceAttachment},uploadId,writeOffset,data,finishWrite})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "11",
+							"uri": "http://memos-scan:5230/api/auth/refresh",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/refresh ()({})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "55875",
+							"uri": "http://memos-scan:5230/api/auth/refresh/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/refresh\/ ()({})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "12",
+							"uri": "http://memos-scan:5230/api/auth/signin",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/signin ()({passwordCredentials:{username,password},ssoCredentials:{identityProvider,code,redirectUri,codeVerifier}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55877",
+							"uri": "http://memos-scan:5230/api/auth/signin/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/signin\/ ()({passwordCredentials:{username,password},ssoCredentials:{identityProvider,code,redirectUri,codeVerifier}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55872",
+							"uri": "http://memos-scan:5230/api/auth/signout/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/signout\/",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "13",
+							"uri": "http://memos-scan:5230/api/identity-providers?identityProviderId=identityProviderId",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/identity-providers (identityProviderId)({name,type,title,identifierFilter,config:{oauth2Config:{clientId,clientSecret,authUrl,tokenUrl,userInfoUrl,scopes:[],fieldMapping:{identifier,displayName,email,avatarUrl}}}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "611",
+							"uri": "http://memos-scan:5230/api/instance/settings/notification:testEmail",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/settings\/notification:testEmail ()({email:{enabled,smtpHost,smtpPort,smtpUsername,smtpPassword,useTls,useSsl,fromEmail,fromName,replyTo},recipientEmail})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "18",
+							"uri": "http://memos-scan:5230/api/instance/settings/notification:testEmail",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/settings\/notification:testEmail ()({email:{enabled,smtpHost,smtpPort,smtpUsername,smtpPassword,useTls,useSsl,fromEmail,fromName,replyTo},recipientEmail})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "55883",
+							"uri": "http://memos-scan:5230/api/instance/settings/notification:testEmail/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/settings\/notification:testEmail\/ ()({email:{enabled,smtpHost,smtpPort,smtpUsername,smtpPassword,useTls,useSsl,fromEmail,fromName,replyTo},recipientEmail})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "19",
+							"uri": "http://memos-scan:5230/api/instance/settings:batchGet",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/settings:batchGet ()({names:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55919",
+							"uri": "http://memos-scan:5230/api/instance/settings:batchGet/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/settings:batchGet\/ ()({names:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "24",
+							"uri": "http://memos-scan:5230/api/memos?memoId=memoId",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos (memoId)({name,creator,space,content,location:{placeholder,latitude,longitude},visibility,state,pinned,attachments:[{name,creator,filename,type,content,externalLink,motionMedia:{family,role,groupId,presentationTimestampUs,hasEmbeddedVideo},mediaMetadata:{width,height,photo:{captureTime:{localDateTime,utcOffset},location:{latitude,longitude,altitudeMeters},sourceExifOrientation,cameraMake,cameraModel,lensModel,fNumber,exposureTimeSeconds,iso,focalLengthMm},video:{durationSeconds}},memo,size,createTime}],relations:...)",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "26",
+							"uri": "http://memos-scan:5230/api/memos/-/linkMetadata:batchGet",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/-\/linkMetadata:batchGet ()({urls:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55887",
+							"uri": "http://memos-scan:5230/api/memos/-/linkMetadata:batchGet/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/-\/linkMetadata:batchGet\/ ()({urls:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1486",
+							"uri": "http://memos-scan:5230/api/memos/memo/reactions",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/reactions ()({parent,reaction:{name,creator,reactionType,createTime}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "33",
+							"uri": "http://memos-scan:5230/api/memos/memo/reactions",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/reactions ()({parent,reaction:{name,creator,reactionType,createTime}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "516",
+							"uri": "http://memos-scan:5230/api/memos/memo/shares",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/shares ()({name,createTime,expireTime})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "38",
+							"uri": "http://memos-scan:5230/api/memos/memo/shares",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/shares ()({name,createTime,expireTime})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "42",
+							"uri": "http://memos-scan:5230/api/spaces?spaceId=spaceId",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces (spaceId)({name,title,description,icon:{emoji,lucide},currentUserRole,memberCount})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "47",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations ()({name,invitee,role,space:{name,title,description,icon:{emoji,lucide},currentUserRole,memberCount}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "50",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations/invitation:accept",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations\/invitation:accept ()({name})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55899",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations/invitation:accept/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations\/invitation:accept\/ ()({name})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "51",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations/invitation:decline",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations\/invitation:decline ()({name})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55900",
+							"uri": "http://memos-scan:5230/api/spaces/space/invitations/invitation:decline/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/spaces\/space\/invitations\/invitation:decline\/ ()({name})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "57",
+							"uri": "http://memos-scan:5230/api/users?userId=userId&validateOnly=true&requestId=requestId",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users (requestId,userId,validateOnly)({name,username,displayName,email,avatarUrl,description,password,role,state,createTime,updateTime})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "62",
+							"uri": "http://memos-scan:5230/api/users/user/linkedIdentities",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/linkedIdentities ()({parent,identityProvider,code,redirectUri,codeVerifier})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "69",
+							"uri": "http://memos-scan:5230/api/users/user/personalAccessTokens",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/personalAccessTokens ()({parent,description,expiresInDays})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "78",
+							"uri": "http://memos-scan:5230/api/users/user/views?validateOnly=true",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/views (validateOnly)({name,title,filter,icon:{emoji,lucide}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "82",
+							"uri": "http://memos-scan:5230/api/users/user/views:reorder",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/views:reorder ()({parent,names:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55912",
+							"uri": "http://memos-scan:5230/api/users/user/views:reorder/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/views:reorder\/ ()({parent,names:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "84",
+							"uri": "http://memos-scan:5230/api/users/user/webhooks",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user\/webhooks ()({name,displayName,url,signingSecret,signingSecretSet,createTime,updateTime})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "89",
+							"uri": "http://memos-scan:5230/api/users/user:importMemos",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user:importMemos ()({name,spec:{totalSize},uploadId,writeOffset,data,finishWrite,conflictPolicy,validateOnly})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55915",
+							"uri": "http://memos-scan:5230/api/users/user:importMemos/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users\/user:importMemos\/ ()({name,spec:{totalSize},uploadId,writeOffset,data,finishWrite,conflictPolicy,validateOnly})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "90",
+							"uri": "http://memos-scan:5230/api/users:batchGet",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users:batchGet ()({names:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "55918",
+							"uri": "http://memos-scan:5230/api/users:batchGet/",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users:batchGet\/ ()({names:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "41766",
+							"uri": "http://memos-scan:5230/openstack/latest/meta_data.json",
+							"nodeName": "http:\/\/memos-scan:5230\/openstack\/latest\/meta_data.json ()({content,candidateTags:[]})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						}
+					],
+					"count": "239",
+					"systemic": false,
+					"solution": "",
+					"otherinfo": "",
+					"reference": "",
+					"cweid": "388",
+					"wascid": "20",
+					"sourceid": "14"
+				},
+				{
+					"pluginid": "10111",
+					"alertRef": "10111",
+					"alert": "Authentication Request Identified",
+					"name": "Authentication Request Identified",
+					"riskcode": "0",
+					"confidence": "1",
+					"riskdesc": "Informational (Low)",
+					"desc": "<p>The given request has been identified as an authentication request. The 'Other Info' field contains a set of key=value lines which identify any relevant fields. If the request is in a context which has an Authentication Method set to \"Auto-Detect\" then this rule will change the authentication to match the request identified.</p>",
+					"instances":[ 
+						{
+							"id": "918",
+							"uri": "http://memos-scan:5230/api/instance/settings/notification:testEmail",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/instance\/settings\/notification:testEmail ()({email:{enabled,smtpHost,smtpPort,smtpUsername,smtpPassword,useTls,useSsl,fromEmail,fromName,replyTo},recipientEmail})",
+							"method": "POST",
+							"param": "email.fromEmail",
+							"attack": "",
+							"evidence": "email.smtpPassword",
+							"otherinfo": "userParam=email.fromEmail\nuserValue=John Doe\npasswordParam=email.smtpPassword"
+						},
+						{
+							"id": "1042",
+							"uri": "http://memos-scan:5230/api/users?userId=userId&validateOnly=true&requestId=requestId",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/users (requestId,userId,validateOnly)({name,username,displayName,email,avatarUrl,description,password,role,state,createTime,updateTime})",
+							"method": "POST",
+							"param": "email",
+							"attack": "",
+							"evidence": "password",
+							"otherinfo": "userParam=email\nuserValue=zaproxy@example.com\npasswordParam=password"
+						},
+						{
+							"id": "837",
+							"uri": "http://memos-scan:5230/api/auth/signin",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/signin ()({passwordCredentials:{username,password},ssoCredentials:{identityProvider,code,redirectUri,codeVerifier}})",
+							"method": "POST",
+							"param": "passwordCredentials.username",
+							"attack": "",
+							"evidence": "passwordCredentials.password",
+							"otherinfo": "userParam=passwordCredentials.username\nuserValue=John Doe\npasswordParam=passwordCredentials.password"
+						}
+					],
+					"count": "3",
+					"systemic": false,
+					"solution": "<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>",
+					"otherinfo": "<p>userParam=email.fromEmail</p><p>userValue=John Doe</p><p>passwordParam=email.smtpPassword</p>",
+					"reference": "<p>https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/</p>",
+					"cweid": "-1",
+					"wascid": "-1",
+					"sourceid": "32"
+				},
+				{
+					"pluginid": "10024",
+					"alertRef": "10024",
+					"alert": "Information Disclosure - Sensitive Information in URL",
+					"name": "Information Disclosure - Sensitive Information in URL",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>The request appeared to contain sensitive information leaked in the URL. This can violate PCI and most organizational compliance policies. You can configure the list of strings for this check to add or remove values specific to your environment.</p>",
+					"instances":[ 
+						{
+							"id": "944",
+							"uri": "http://memos-scan:5230/api/attachments?pageSize=10&pageToken=pageToken&filter=filter&orderBy=orderBy",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments (filter,orderBy,pageSize,pageToken)",
+							"method": "GET",
+							"param": "pageToken",
+							"attack": "",
+							"evidence": "pageToken",
+							"otherinfo": "The URL contains potentially sensitive information. The following string was found via the pattern: token\npageToken"
+						},
+						{
+							"id": "1010",
+							"uri": "http://memos-scan:5230/api/memos?pageSize=10&pageToken=pageToken&filter=filter&orderBy=orderBy&showDeleted=true&state=STATE_UNSPECIFIED",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos (filter,orderBy,pageSize,pageToken,showDeleted,state)",
+							"method": "GET",
+							"param": "pageToken",
+							"attack": "",
+							"evidence": "pageToken",
+							"otherinfo": "The URL contains potentially sensitive information. The following string was found via the pattern: token\npageToken"
+						},
+						{
+							"id": "1031",
+							"uri": "http://memos-scan:5230/api/memos/memo/attachments?pageSize=10&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/attachments (pageSize,pageToken)",
+							"method": "GET",
+							"param": "pageToken",
+							"attack": "",
+							"evidence": "pageToken",
+							"otherinfo": "The URL contains potentially sensitive information. The following string was found via the pattern: token\npageToken"
+						},
+						{
+							"id": "1014",
+							"uri": "http://memos-scan:5230/api/memos/memo/reactions?pageSize=10&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/reactions (pageSize,pageToken)",
+							"method": "GET",
+							"param": "pageToken",
+							"attack": "",
+							"evidence": "pageToken",
+							"otherinfo": "The URL contains potentially sensitive information. The following string was found via the pattern: token\npageToken"
+						},
+						{
+							"id": "1034",
+							"uri": "http://memos-scan:5230/api/memos/memo/relations?pageSize=10&pageToken=pageToken",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/memos\/memo\/relations (pageSize,pageToken)",
+							"method": "GET",
+							"param": "pageToken",
+							"attack": "",
+							"evidence": "pageToken",
+							"otherinfo": "The URL contains potentially sensitive information. The following string was found via the pattern: token\npageToken"
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>Do not pass sensitive information in URIs.</p>",
+					"otherinfo": "<p>The URL contains potentially sensitive information. The following string was found via the pattern: token</p><p>pageToken</p>",
+					"reference": "",
+					"cweid": "598",
+					"wascid": "13",
+					"sourceid": "10"
+				},
+				{
+					"pluginid": "10049",
+					"alertRef": "10049-1",
+					"alert": "Non-Storable Content",
+					"name": "Non-Storable Content",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>The response contents are not storable by caching components such as proxy servers. If the response does not contain sensitive, personal or user-specific information, it may benefit from being stored and cached, to improve performance.</p>",
+					"instances":[ 
+						{
+							"id": "848",
+							"uri": "http://memos-scan:5230/api/attachments/attachment",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments\/attachment",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "DELETE ",
+							"otherinfo": ""
+						},
+						{
+							"id": "915",
+							"uri": "http://memos-scan:5230/api/ai/providerTypes",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai\/providerTypes",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "no-store",
+							"otherinfo": ""
+						},
+						{
+							"id": "897",
+							"uri": "http://memos-scan:5230/api/attachments/attachment?updateMask=updateMask",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/attachments\/attachment (updateMask)({name,creator,filename,type,content,externalLink,motionMedia:{family,role,groupId,presentationTimestampUs,hasEmbeddedVideo},mediaMetadata:{width,height,photo:{captureTime:{localDateTime,utcOffset},location:{latitude,longitude,altitudeMeters},sourceExifOrientation,cameraMake,cameraModel,lensModel,fNumber,exposureTimeSeconds,iso,focalLengthMm},video:{durationSeconds}},memo,size,createTime})",
+							"method": "PATCH",
+							"param": "",
+							"attack": "",
+							"evidence": "PATCH ",
+							"otherinfo": ""
+						},
+						{
+							"id": "906",
+							"uri": "http://memos-scan:5230/api/ai:transcribe",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/ai:transcribe ()({audio:{content,uri,filename,contentType}})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "no-store",
+							"otherinfo": ""
+						},
+						{
+							"id": "919",
+							"uri": "http://memos-scan:5230/api/auth/signout",
+							"nodeName": "http:\/\/memos-scan:5230\/api\/auth\/signout",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "no-store",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>The content may be marked as storable by ensuring that the following conditions are satisfied:</p><p>The request method must be understood by the cache and defined as being cacheable (\"GET\", \"HEAD\", and \"POST\" are currently defined as cacheable)</p><p>The response status code must be understood by the cache (one of the 1XX, 2XX, 3XX, 4XX, or 5XX response classes are generally understood)</p><p>The \"no-store\" cache directive must not appear in the request or response header fields</p><p>For caching by \"shared\" caches such as \"proxy\" caches, the \"private\" response directive must not appear in the response</p><p>For caching by \"shared\" caches such as \"proxy\" caches, the \"Authorization\" header field must not appear in the request, unless the response explicitly allows it (using one of the \"must-revalidate\", \"public\", or \"s-maxage\" Cache-Control response directives)</p><p>In addition to the conditions above, at least one of the following conditions must also be satisfied by the response:</p><p>It must contain an \"Expires\" header field</p><p>It must contain a \"max-age\" response directive</p><p>For \"shared\" caches such as \"proxy\" caches, it must contain a \"s-maxage\" response directive</p><p>It must contain a \"Cache Control Extension\" that allows it to be cached</p><p>It must have a status code that is defined as cacheable by default (200, 203, 204, 206, 300, 301, 404, 405, 410, 414, 501).</p>",
+					"otherinfo": "",
+					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
+					"cweid": "524",
+					"wascid": "13",
+					"sourceid": "14"
+				}
+			]
+		}
+	],
+	"sequences":[
+	]
+
+}

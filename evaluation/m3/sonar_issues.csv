@@ -1,0 +1,54 @@
+rule,file,line,message,quality,impact severity,effort
+docker:S6471,scripts/Dockerfile,44,"Setting the default user as ""root"" might unnecessarily make the application unsafe. Make sure it is safe here.",SECURITY,LOW,15min
+javascript:S8786,web/scripts/generate-tag-unicode-data.mjs,66,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+javascript:S8786,web/scripts/generate-tag-unicode-data.mjs,125,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+typescript:S6848,web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx,25,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.","MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",5min
+typescript:S6848,web/src/components/CalendarView/MonthPicker.tsx,202,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.","MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",5min
+typescript:S8786,web/src/components/CreateIdentityProviderDialog.tsx,169,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+typescript:S7773,web/src/components/DateTimeInput.tsx,36,Prefer `Number.isNaN` over `isNaN`.,"MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",2min
+typescript:S6848,web/src/components/DrawingSheet/DrawingSheet.tsx,451,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.","MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",5min
+typescript:S8786,web/src/components/MemoDetailSidebar/MemoDetailSidebar.tsx,156,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+typescript:S6848,web/src/components/MemoEditor/edit/components/FocusModeOverlay.tsx,11,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.","MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",5min
+typescript:S7773,web/src/components/MemoEditor/edit/hooks/useLocation.ts,43,Prefer `Number.parseFloat` over `parseFloat`.,"MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",2min
+typescript:S7773,web/src/components/MemoEditor/edit/hooks/useLocation.ts,44,Prefer `Number.isNaN` over `isNaN`.,"MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",2min
+typescript:S7773,web/src/components/MemoEditor/edit/hooks/useLocation.ts,44,Prefer `Number.isNaN` over `isNaN`.,"MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",2min
+typescript:S8786,web/src/components/MemoEditor/edit/services/mediaMetadataService.ts,305,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+typescript:S2871,web/src/components/MemoEditor/useMemoDecorations.ts,92,Provide a compare function to avoid sorting elements alphabetically.,RELIABILITY,HIGH,10min
+typescript:S6848,web/src/components/MemoEditor/view/MemoContentView.tsx,117,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.","MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",5min
+typescript:S6848,web/src/components/MemoMetadata/Relation/LinkMemoDialog.tsx,57,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.","MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",5min
+typescript:S8786,web/src/components/MemoView/navigation.ts,19,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+typescript:S6848,web/src/components/PreviewImageDialog.tsx,385,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.","MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",5min
+typescript:S6848,web/src/components/PreviewImageDialog.tsx,404,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.","MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",5min
+typescript:S8786,web/src/components/Settings/AISection.tsx,94,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+typescript:S8786,web/src/components/Settings/AISection.tsx,1123,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+typescript:S9383,web/src/components/Settings/InstanceSection.tsx,58,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",RELIABILITY,MEDIUM,5min
+typescript:S7773,web/src/components/Settings/InstanceSection.tsx,143,Prefer `Number.parseInt` over `parseInt`.,"MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",2min
+typescript:S7773,web/src/components/Settings/NotificationSection.tsx,114,Prefer `Number.parseInt` over `parseInt`.,"MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",2min
+typescript:S8786,web/src/components/Settings/StorageSection.tsx,94,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+typescript:S7773,web/src/components/Settings/TagsSection.tsx,31,Prefer `Number.parseInt` over `parseInt`.,"MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",2min
+typescript:S7773,web/src/components/Settings/TagsSection.tsx,32,Prefer `Number.parseInt` over `parseInt`.,"MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",2min
+typescript:S7773,web/src/components/Settings/TagsSection.tsx,33,Prefer `Number.parseInt` over `parseInt`.,"MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",2min
+typescript:S2871,web/src/components/Settings/TagsSection.tsx,91,"Provide a compare function that depends on ""String.localeCompare"", to reliably sort elements alphabetically.",RELIABILITY,HIGH,10min
+typescript:S2871,web/src/components/Settings/TagsSection.tsx,96,"Provide a compare function that depends on ""String.localeCompare"", to reliably sort elements alphabetically.",RELIABILITY,HIGH,10min
+typescript:S9383,web/src/components/Settings/WebhookSection.tsx,32,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",RELIABILITY,MEDIUM,5min
+typescript:S8786,web/src/components/Settings/usageLimitValues.ts,39,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+typescript:S7767,web/src/components/UserAvatar.tsx,15,Use `Math.trunc` instead of `| 0`.,"MAINTAINABILITY, RELIABILITY","HIGH, HIGH",5min
+typescript:S6843,web/src/components/VideoPoster.tsx,109,Interactive elements should not be assigned non-interactive roles.,"MAINTAINABILITY, RELIABILITY","LOW, MEDIUM",5min
+typescript:S9383,web/src/contexts/GlobalMemoEditorContext.tsx,111,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",RELIABILITY,MEDIUM,5min
+typescript:S9383,web/src/hooks/useAsyncEffect.ts,5,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",RELIABILITY,MEDIUM,5min
+typescript:S2871,web/src/hooks/useUserQueries.ts,43,"Provide a compare function that depends on ""String.localeCompare"", to reliably sort elements alphabetically.",RELIABILITY,HIGH,10min
+typescript:S2871,web/src/hooks/useUserQueries.ts,44,"Provide a compare function that depends on ""String.localeCompare"", to reliably sort elements alphabetically.",RELIABILITY,HIGH,10min
+typescript:S6671,web/src/lib/browser.ts,20,Expected the Promise rejection reason to be an Error.,RELIABILITY,MEDIUM,5min
+typescript:S8786,web/src/lib/memo-views.ts,13,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+typescript:S8479,web/src/lib/sanitized-html.ts,87,"To prevent DOM-based attacks, set 'ALLOW_UNKNOWN_PROTOCOLS' to 'false'.",SECURITY,HIGH,20min
+typescript:S6351,web/src/lib/suggestion-expression.ts,19,Remove the 'g' flag from this regex as it is shadowed by the 'y' flag.,RELIABILITY,MEDIUM,5min
+typescript:S2871,web/src/lib/tag.ts,80,"Provide a compare function that depends on ""String.localeCompare"", to reliably sort elements alphabetically.",RELIABILITY,HIGH,10min
+typescript:S8786,web/src/lib/tag.ts,105,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+typescript:S9383,web/src/main.tsx,41,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",RELIABILITY,MEDIUM,5min
+typescript:S9383,web/src/pages/AuthCallback.tsx,85,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",RELIABILITY,MEDIUM,5min
+typescript:S8786,web/src/router/routes.ts,51,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+typescript:S5852,web/src/utils/markdown-task-actions.ts,20,"Fix this regular expression that is vulnerable to exponential backtracking, as it can lead to denial of service.",SECURITY,HIGH,30min
+typescript:S8786,web/src/utils/oauth.ts,43,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",RELIABILITY,MEDIUM,20min
+Web:PageWithoutTitleCheck,web/tests/browser/drawing.html,3,Add a <title> tag to this page.,RELIABILITY,MEDIUM,5min
+Web:PageWithoutTitleCheck,web/tests/browser/editor-style.html,3,Add a <title> tag to this page.,RELIABILITY,MEDIUM,5min
+Web:PageWithoutTitleCheck,web/tests/browser/icon-picker.html,3,Add a <title> tag to this page.,RELIABILITY,MEDIUM,5min

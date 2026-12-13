@@ -1,0 +1,61 @@
+screen_id,heuristic_id,severity,problem
+S1,H1,0,
+S1,H2,0,
+S1,H3,1,No 'forgot password' option; a locked-out user has no way back except asking the admin
+S1,H4,0,
+S1,H5,1,No warning when Caps Lock is on
+S1,H6,0,
+S1,H7,1,No 'remember me' option
+S1,H8,0,
+S1,H9,0,
+S1,H10,2,No link to help or documentation from the sign-in page
+S2,H1,1,Saving state of the editor is only shown by the disabled Save button
+S2,H2,1,"'Views' and 'Timeline' are product jargon for a first-time user"
+S2,H3,1,No visible undo after creating a memo
+S2,H4,1,Icon-only buttons (calendar / map / attachments) next to a labelled 'Timeline' button
+S2,H5,1,Long memos can be lost if the tab is closed before saving
+S2,H6,3,"Edit, pin, archive and delete are hidden behind an unlabeled '...' button on every memo"
+S2,H7,1,Keyboard shortcuts are not discoverable
+S2,H8,1,The calendar widget competes with the tag list for attention
+S2,H9,0,
+S2,H10,3,No onboarding or help anywhere; Markdown and #tag syntax are not explained
+S3,H1,0,
+S3,H2,1,Difference between 'Archive' and 'Delete' is not explained
+S3,H3,2,Archive and pin have no undo in the menu; user must find the Archived page
+S3,H4,0,
+S3,H5,1,Delete is separated and red and asks for confirmation (good); Archive has no confirmation
+S3,H6,1,'Copy' opens a sub-menu whose options are not visible until hovered
+S3,H7,1,No keyboard shortcut shown next to the menu items
+S3,H8,0,
+S3,H9,0,
+S3,H10,2,No explanation of what 'Open' does compared with clicking the memo
+S4,H1,1,No result count or live preview before pressing Enter
+S4,H2,2,"'Expression' mode uses filter-language jargon"
+S4,H3,0,
+S4,H4,1,The search filter appears as a chip on the timeline instead of in the dialog
+S4,H5,1,Nothing prevents an invalid expression before submitting
+S4,H6,2,Expression syntax must be remembered; no examples or autocomplete
+S4,H7,0,
+S4,H8,0,
+S4,H9,2,Unclear what happens with an invalid expression
+S4,H10,3,No help for the Expression mode syntax
+S5,H1,0,
+S5,H2,2,"'Webhooks', 'SSO', 'Usage limits', 'Configuration' are system-administrator jargon"
+S5,H3,0,
+S5,H4,1,Header switches from 'Home' to 'Memos' when entering settings
+S5,H5,0,
+S5,H6,0,
+S5,H7,0,
+S5,H8,2,17 sections in one list; personal and admin settings are only separated by small headings
+S5,H9,0,
+S5,H10,2,No description of what each settings section is for
+S6,H1,1,No indication of where the user is (no breadcrumb or title)
+S6,H2,0,
+S6,H3,2,No 'back to timeline' link; the user must use the browser back button or the sidebar
+S6,H4,2,Actions appear in the sidebar here but in the '...' menu on the timeline
+S6,H5,0,
+S6,H6,1,
+S6,H7,0,
+S6,H8,1,Large empty area below a single memo
+S6,H9,0,
+S6,H10,1,

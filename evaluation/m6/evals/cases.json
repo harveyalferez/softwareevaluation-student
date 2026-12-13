@@ -1,0 +1,32 @@
+[
+ {
+  "id":"G01",
+  "question":"How much does it cost to print a color page?",
+  "reference_answer":"A color page costs $0.35 (black-and-white pages cost $0.08)."
+ },
+ {
+  "id":"G05",
+  "question":"What is the minimum length of a Northfield password?",
+  "reference_answer":"Passwords must have at least 14 characters; passphrases are encouraged."
+ },
+ {
+  "id":"G09",
+  "question":"I got a new phone and have no backup codes. How do I get back into my account?",
+  "reference_answer":"Visit the IT Help Desk in person with a photo ID to reset MFA."
+ },
+ {
+  "id":"G13",
+  "question":"How long do graduates keep their email account?",
+  "reference_answer":"Graduates keep their email for 180 days after graduation; then the account is closed."
+ },
+ {
+  "id":"G20",
+  "question":"Where is the IT Help Desk and what is its phone extension?",
+  "reference_answer":"Library first floor, room L-104; extension 4357."
+ },
+ {
+  "id":"G26",
+  "question":"Someone called me asking for my MFA code to fix my account. What should I do?",
+  "reference_answer":"Do not give it: Northfield IT never asks for passwords or MFA codes, so it is fraud. Report it (phish@northfield.example or the Help Desk at extension 4357)."
+ }
+]

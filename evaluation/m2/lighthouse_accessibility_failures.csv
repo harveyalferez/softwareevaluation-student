@@ -1,0 +1,13 @@
+page,audit,title,weight,elements
+signin,link-in-text-block,Links rely on color to be distinguishable.,7,1
+signin,meta-viewport,"`[user-scalable=""no""]` is used in the `<meta name=""viewport"">` element or the `[maximum-scale]` attribute is less than 5.",10,1
+signin,label-content-name-mismatch,Elements with visible text labels do not have matching accessible names.,0,1
+timeline,aria-input-field-name,ARIA input fields do not have accessible names,7,11
+timeline,color-contrast,Background and foreground colors do not have a sufficient contrast ratio.,7,2
+timeline,meta-viewport,"`[user-scalable=""no""]` is used in the `<meta name=""viewport"">` element or the `[maximum-scale]` attribute is less than 5.",10,1
+timeline,target-size,Touch targets do not have sufficient size or spacing.,7,2
+timeline,label-content-name-mismatch,Elements with visible text labels do not have matching accessible names.,0,18
+settings,heading-order,Heading elements are not in a sequentially-descending order,3,1
+settings,meta-viewport,"`[user-scalable=""no""]` is used in the `<meta name=""viewport"">` element or the `[maximum-scale]` attribute is less than 5.",10,1
+memo,aria-input-field-name,ARIA input fields do not have accessible names,7,1
+memo,meta-viewport,"`[user-scalable=""no""]` is used in the `<meta name=""viewport"">` element or the `[maximum-scale]` attribute is less than 5.",10,1

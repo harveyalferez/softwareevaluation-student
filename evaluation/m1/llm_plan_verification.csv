@@ -1,0 +1,16 @@
+LLM characteristic,valid characteristic (2023),LLM sub-characteristic,valid sub-characteristic (2023),metric,tool
+Usability,False,Ease of use,False,Time to complete key tasks,Playwright
+Usability,False,Accessibility,False,Browser zoom compatibility,Lighthouse
+Usability,False,User interface,False,Satisfaction score,SUS questionnaire
+Performance,False,Load time,False,Time to first byte,Lighthouse
+Performance,False,Responsiveness,False,Time to complete key tasks,Playwright
+Performance,False,API performance,False,Latency,k6
+Security,True,Vulnerabilities,False,Number of security issues,Trivy
+Security,True,Authentication,False,Time to sign in,Playwright
+Security,True,Data protection,False,Compliance with data protection regulations,OWASP ZAP
+Reliability,True,Stability,False,Number of crashes,Playwright
+Reliability,True,Availability,True,Uptime,k6
+Reliability,True,Data integrity,False,Consistency of data,SonarQube
+Maintainability,True,Code quality,False,Code coverage,SonarQube
+Maintainability,True,Documentation,False,Completeness of documentation,Semgrep
+Maintainability,True,Community support,False,Number of contributors,GitHub

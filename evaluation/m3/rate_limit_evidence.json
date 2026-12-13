@@ -1,0 +1,9 @@
+{
+  "requests": 700,
+  "status_codes": {
+    "200": 361,
+    "429": 339
+  },
+  "seconds": 0.92,
+  "retry_after": "1"
+}

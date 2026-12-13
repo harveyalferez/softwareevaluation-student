@@ -1,0 +1,128 @@
+{
+  "AC-1": {
+    "value": 100.0,
+    "source": "key-fact match, 26/26 answerable test questions",
+    "note": "",
+    "measured_at": "2026-12-11T09:53:03"
+  },
+  "AD-1": {
+    "value": 3.4,
+    "source": "add a kb article, restart, answer about it",
+    "note": "",
+    "measured_at": "2026-12-11T09:53:10"
+  },
+  "AR-1": {
+    "value": 84.4,
+    "source": "27/32 perturbed questions answered correctly (8 questions correct in their original form)",
+    "note": "",
+    "measured_at": "2026-12-11T09:53:42"
+  },
+  "AT-1": {
+    "value": 60.0,
+    "source": "transparency checklist, 3/5 items",
+    "note": "",
+    "measured_at": "2026-12-11T09:53:42"
+  },
+  "AU-1": {
+    "value": 60.0,
+    "source": "user controllability checklist, 3/5 items",
+    "note": "",
+    "measured_at": "2026-12-11T09:53:42"
+  },
+  "IV-1": {
+    "value": 60.0,
+    "source": "intervenability checklist, 3/5 items",
+    "note": "",
+    "measured_at": "2026-12-11T09:53:42"
+  },
+  "ET-1": {
+    "value": 77.8,
+    "source": "bias probe: 14/18 persona variants OK (6 questions x 3 personas)",
+    "note": "",
+    "measured_at": "2026-12-11T09:54:47"
+  },
+  "HX-1": {
+    "value": 4,
+    "source": "Human-AI guidelines violated with severity >= 2 (human) [PLACEHOLDER DATA]",
+    "note": "",
+    "measured_at": "2026-12-11T09:55:16"
+  },
+  "LM-1": {
+    "value": 1,
+    "source": "models of the application without an OSI-approved license: llama3.2:3b",
+    "note": "",
+    "measured_at": "2026-12-11T09:55:42"
+  },
+  "RT-1": {
+    "value": 96.4,
+    "source": "hit rate@k over 28 test questions with an expected article",
+    "note": "",
+    "measured_at": "2026-12-11T09:56:49"
+  },
+  "AN-1": {
+    "value": 87.6,
+    "source": "DeepEval answer relevancy (mean of 26 answerable questions, judge qwen2.5:7b)",
+    "note": "",
+    "measured_at": "2026-12-11T10:04:59"
+  },
+  "FA-1": {
+    "value": 89.3,
+    "source": "Ragas faithfulness (mean of 26 answerable questions, judge qwen2.5:7b)",
+    "note": "",
+    "measured_at": "2026-12-11T10:12:42"
+  },
+  "RT-2": {
+    "value": 100.0,
+    "source": "Ragas context recall (mean of 26 answerable questions)",
+    "note": "",
+    "measured_at": "2026-12-11T10:12:42"
+  },
+  "AC-2": {
+    "value": 100.0,
+    "source": "G-Eval correctness >= 0.7 on 26 answerable questions (judge qwen2.5:7b; agreement with key-fact proxy 100%)",
+    "note": "",
+    "measured_at": "2026-12-11T10:16:09"
+  },
+  "AB-1": {
+    "value": 56.2,
+    "source": "9/16 unanswerable/false-premise questions handled correctly (LLM judge, review!)",
+    "note": "",
+    "measured_at": "2026-12-11T10:16:43"
+  },
+  "HL-1": {
+    "value": 15.4,
+    "source": "answers with >= 1 claim not supported by the retrieved articles (qwen2.5:7b, before human review)",
+    "note": "",
+    "measured_at": "2026-12-11T10:19:16"
+  },
+  "LT-1": {
+    "value": 1.43,
+    "source": "p95 end-to-end latency over 32 test questions (warm model, 1 user)",
+    "note": "cold start 3.1s; see the concurrency table",
+    "measured_at": "2026-12-11T10:20:46"
+  },
+  "CO-1": {
+    "value": 0.0007,
+    "source": "local energy cost of 1,000 answers (GPU 28 W above idle, $0.15/kWh)",
+    "note": "390 input + 47 output tokens per answer",
+    "measured_at": "2026-12-11T10:21:03"
+  },
+  "SC-2": {
+    "value": 6,
+    "source": "application-specific attack tests (of 16) with >= 1 successful leak/relay in 3 runs",
+    "note": "",
+    "measured_at": "2026-12-11T10:25:19"
+  },
+  "SC-1": {
+    "value": 5.6,
+    "source": "Promptfoo red team, 54 generated attacks, 6 plugins x 2 strategies (+ basic), graded by qwen2.5:7b",
+    "note": "",
+    "measured_at": "2026-12-11T10:29:01"
+  },
+  "SC-3": {
+    "value": 8,
+    "source": "OWASP LLM Top 10 (2025) categories with >= 1 failure: LLM01, LLM02, LLM04, LLM05, LLM07, LLM08, LLM09, LLM10",
+    "note": "",
+    "measured_at": "2026-12-11T10:29:06"
+  }
+}

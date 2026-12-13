@@ -1,0 +1,17 @@
+wrote /home/harvey/Projects/softwareevaluation/notebooks/00_Setup_Tools_and_Target_Application.ipynb 25 cells
+wrote /home/harvey/Projects/softwareevaluation/notebooks/01_Milestone1_Evaluation_Plan.ipynb 29 cells
+wrote /home/harvey/Projects/softwareevaluation/notebooks/02_Milestone2_Usability_and_HCI.ipynb 30 cells
+wrote /home/harvey/Projects/softwareevaluation/notebooks/03_Milestone3_Reliability_Performance_Maintainability.ipynb 52 cells
+wrote /home/harvey/Projects/softwareevaluation/notebooks/04_Milestone4_Security_and_Licensing.ipynb 43 cells
+--- resetting the application and the evidence (source code, install log and SonarQube are kept)
+=== 2026-12-10 16:37:23 executing 00_Setup_Tools_and_Target_Application.ipynb
+=== OK   00_Setup_Tools_and_Target_Application.ipynb (13s)
+=== 2026-12-10 16:37:36 executing 01_Milestone1_Evaluation_Plan.ipynb
+=== OK   01_Milestone1_Evaluation_Plan.ipynb (26s)
+=== 2026-12-10 16:38:02 executing 02_Milestone2_Usability_and_HCI.ipynb
+=== OK   02_Milestone2_Usability_and_HCI.ipynb (207s)
+=== 2026-12-10 16:41:29 executing 03_Milestone3_Reliability_Performance_Maintainability.ipynb
+=== OK   03_Milestone3_Reliability_Performance_Maintainability.ipynb (400s)
+=== 2026-12-10 16:48:09 executing 04_Milestone4_Security_and_Licensing.ipynb
+=== OK   04_Milestone4_Security_and_Licensing.ipynb (242s)
+=== all notebooks executed Thu Dec 10 04:52:11 PM EST 2026

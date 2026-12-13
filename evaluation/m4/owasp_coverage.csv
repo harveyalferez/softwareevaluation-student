@@ -1,0 +1,12 @@
+,ZAP,Trivy,Semgrep,total
+A01 Broken Access Control,0,0,0,0
+A02 Security Misconfiguration,4,0,0,4
+A03 Software Supply Chain Failures,0,10,0,10
+A04 Cryptographic Failures,0,0,3,3
+A05 Injection,0,0,15,15
+A06 Insecure Design,0,0,0,0
+A07 Authentication Failures,0,0,4,4
+A08 Software or Data Integrity Failures,0,0,0,0
+A09 Security Logging and Alerting Failures,0,0,0,0
+A10 Mishandling of Exceptional Conditions,0,0,0,0
+unmapped,7,0,62,69

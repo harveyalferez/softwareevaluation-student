@@ -1,0 +1,80 @@
+- complementary:
+  - 'button "Switch space: Memos"': Memos
+  - button "New memo"
+  - navigation "Primary":
+    - link "Timeline":
+      - /url: /
+    - link "Calendar":
+      - /url: /calendar?creator=admin
+    - link "Map":
+      - /url: /map?creator=admin
+    - link "Attachments":
+      - /url: /attachments?creator=admin
+    - button "Search"
+  - heading "Basic" [level=2]
+  - link "My Account":
+    - /url: /setting#my-account
+  - link "Spaces":
+    - /url: /setting#spaces
+  - link "Access Tokens":
+    - /url: /setting#access-token
+  - link "Preferences":
+    - /url: /setting#preference
+  - link "Editor":
+    - /url: /setting#editor
+  - link "Webhooks":
+    - /url: /setting#webhook
+  - link "Tags":
+    - /url: /setting#tags
+  - link "Export & Import":
+    - /url: /setting#memo-export
+  - heading "Admin" [level=2]
+  - link "Member":
+    - /url: /setting#member
+  - link "System":
+    - /url: /setting#system
+  - link "AI":
+    - /url: /setting#ai
+  - link "Storage":
+    - /url: /setting#storage
+  - link "Usage limits":
+    - /url: /setting#usage-limits
+  - link "Notifications":
+    - /url: /setting#notification
+  - link "SSO":
+    - /url: /setting#sso
+  - link "Resources":
+    - /url: /setting#resource-stats
+  - link "Configuration":
+    - /url: /setting#configuration
+  - 'button "Account: admin"'
+- separator "Resize sidebar"
+- main:
+  - heading "My Account" [level=1]
+  - heading "Account Information" [level=4]
+  - text: "@admin"
+  - button "Edit"
+  - button "Change password"
+  - separator
+  - heading "Statistics" [level=4]
+  - list "Statistics":
+    - listitem: Attachment storage 0 B
+  - separator
+  - heading "Usage limits" [level=4]
+  - paragraph: Limits set by the admin of this instance. Comments and archived memos count as memos.
+  - list "Usage limits":
+    - listitem: Memos 10
+    - listitem: Storage 0 B
+    - listitem: Memo content 8.0 KB
+    - listitem: Largest file 32.0 MB
+  - separator
+  - heading "SSO Accounts" [level=4]
+  - paragraph: Review each identity provider, see the current link state, and connect or disconnect external identities from this account.
+  - paragraph: No SSO found.
+  - separator
+  - heading "Danger area" [level=4]
+  - paragraph: Irreversible account actions live here. Review them carefully before continuing.
+  - paragraph: Delete account
+  - paragraph: Permanently remove this account and all associated access from this instance. This action cannot be undone.
+  - button "Delete account"
+- region "Notifications"

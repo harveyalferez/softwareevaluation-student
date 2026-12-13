@@ -1,0 +1,16 @@
+criterion,item,satisfied,evidence
+AT-1,Discloses that the user is talking to an AI,True,start screen text (S1)
+AT-1,States what the system can help with (scope),True,start screen text (S1)
+AT-1,States its limitations / that answers can be wrong,False,start screen and answers
+AT-1,Shows the sources of each answer,True,answer view (S2)
+AT-1,"Tells users which model / data are used, and how current they are",False,UI text; /api/info exists but is not shown to users
+AU-1,User can start over / clear the conversation,True,button list
+AU-1,User can stop a long answer,False,button list
+AU-1,User can regenerate or correct an answer,False,button list
+AU-1,User can give feedback on an answer,True,thumbs buttons (S2)
+AU-1,User can reach a human instead of the AI,True,contact info in answers / start screen
+IV-1,Operator can change the model or its settings without code changes,True,"environment variables (README: ASKIT_CHAT_MODEL, ASKIT_TOP_K…)"
+IV-1,Operator can correct the knowledge without retraining,True,C.2 adaptability test
+IV-1,Operator can switch the AI off / show a maintenance message (kill switch),False,no such setting in the code or README
+IV-1,Unanswerable questions are handed over to humans,True,unanswerable test questions (C.1)
+IV-1,"Conversations can be audited (logged with inputs, outputs, sources)",False,no logging by default; tracing is optional (Milestone 6)

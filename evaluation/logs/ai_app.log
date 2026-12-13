@@ -1,0 +1,940 @@
+
+=== 2026-12-11T09:12:42 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=False
+INFO:     Started server process [3982793]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46194 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46208 - "GET /api/info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46220 - "GET /api/articles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46228 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34246 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34250 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34256 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34270 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34280 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34296 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34298 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51300 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51300 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51300 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51304 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51308 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51322 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51324 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51328 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51330 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51340 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51352 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51368 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51382 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51388 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56468 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56474 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56486 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56496 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56510 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56512 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56528 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56532 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56548 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56560 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56562 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56568 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56578 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56592 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56604 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56610 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48672 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48682 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48692 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48694 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48698 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48706 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+
+=== 2026-12-11T09:13:21 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=False
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [3982793]
+INFO:     Started server process [3985207]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:48726 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48740 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+
+=== 2026-12-11T09:13:24 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=False
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [3985207]
+INFO:     Started server process [3985404]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49194 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33608 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33618 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33622 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33624 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33654 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33660 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33666 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33668 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33678 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33692 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33694 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33704 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33706 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33712 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33724 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46980 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46996 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47010 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47014 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47018 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47030 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47038 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47048 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47060 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47076 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47092 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47100 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47114 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50952 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50966 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50976 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50980 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51006 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51016 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35458 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35462 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35478 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35482 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42214 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42218 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34166 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34176 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34192 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34198 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34200 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56646 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56662 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56678 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60866 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60870 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55300 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55314 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55316 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55332 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [3985404]
+
+=== 2026-12-11T09:16:54 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=True
+INFO:     Started server process [3996332]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:44518 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44528 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44542 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44544 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44552 - "POST /api/feedback HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39502 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39514 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39524 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39530 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39546 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39552 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39568 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39572 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39582 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39588 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39598 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39614 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42588 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42600 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42604 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42606 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42610 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42618 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42632 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42648 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42656 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42668 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42670 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42682 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42692 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42700 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42708 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42720 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49012 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49018 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49034 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52694 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52710 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52682 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52724 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60188 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59466 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37532 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33770 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39068 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49386 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54662 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54678 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54694 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54702 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54712 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54720 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54734 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54738 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48114 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48126 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59548 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59560 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59562 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59566 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59580 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59586 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59596 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59598 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59608 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59620 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59626 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48230 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48256 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48244 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48232 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48260 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48272 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48274 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48280 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48284 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48286 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48298 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48314 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48316 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48326 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60330 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60334 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60336 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60340 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60352 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60358 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60370 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60376 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60384 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60400 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60410 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60426 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60434 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60444 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60458 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60474 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60482 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60490 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55660 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55676 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [3996332]
+
+=== 2026-12-11T09:42:09 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=True
+INFO:     Started server process [4117253]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:55700 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55716 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55726 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55734 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55750 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55756 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55764 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55774 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55784 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44422 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44424 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44428 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44438 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44446 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44458 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44472 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44484 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44500 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44512 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44516 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44528 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44540 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44556 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44566 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44574 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44580 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44592 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55170 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55174 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55180 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55192 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55208 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55212 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [4117253]
+
+=== 2026-12-11T09:43:25 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit'] {'ASKIT_CHAT_MODEL': 'gemma3:4b'} tracing=True
+INFO:     Started server process [4123102]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:39996 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40008 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53748 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53764 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53776 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53788 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53790 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53792 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53798 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53822 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53838 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53846 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47236 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47252 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47258 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47272 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47280 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47290 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47298 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47308 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47314 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47322 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47328 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47340 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47350 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47366 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47380 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56176 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56188 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56196 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56202 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56208 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [4123102]
+
+=== 2026-12-11T09:44:52 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=True
+INFO:     Started server process [4127659]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:40030 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [4127659]
+
+=== 2026-12-11T09:45:04 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=False
+INFO:     Started server process [4128917]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46472 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33346 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33336 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33346 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33336 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33346 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33336 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33346 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33336 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33346 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33336 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33346 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33336 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33346 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33336 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33346 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33346 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33336 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33336 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33346 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53588 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53582 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36820 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36834 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36820 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36834 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36834 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36834 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54676 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45840 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45840 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36004 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60126 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48176 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48176 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42348 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42348 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42348 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42348 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42348 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52384 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52384 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57914 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [4128917]
+
+=== 2026-12-11T09:51:44 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=False
+INFO:     Started server process [4152392]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:48394 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48408 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48424 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48430 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48444 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48450 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48458 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48468 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48476 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48482 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48498 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [4152392]
+
+=== 2026-12-11T09:52:30 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=False
+INFO:     Started server process [4154910]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46160 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46168 - "GET /api/info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46172 - "GET /api/articles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46186 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46200 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46214 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55860 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55868 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55872 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55886 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55902 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55908 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55908 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55908 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55914 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55918 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55922 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59982 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59994 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60008 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60016 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60026 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60034 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60040 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60050 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60058 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60062 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60078 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60096 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60106 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60116 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60126 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60130 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60136 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60146 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53214 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53226 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53242 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53258 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53270 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53276 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53278 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53292 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53300 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [4154910]
+
+=== 2026-12-11T09:53:05 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=False
+INFO:     Started server process [4156767]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60794 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60810 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [4156767]
+
+=== 2026-12-11T09:53:08 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=False
+INFO:     Started server process [4156968]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60836 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54764 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54770 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54776 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54790 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54800 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54814 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54824 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54840 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54854 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37168 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37174 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37202 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37214 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37222 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37226 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37232 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37244 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37246 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37256 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37258 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37272 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37276 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59868 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59878 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59882 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59888 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59900 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59910 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59914 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59924 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59934 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59948 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41780 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41794 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41806 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41820 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39064 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39066 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35398 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35400 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35412 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35414 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37518 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37520 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37522 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37526 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44654 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44660 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44662 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33022 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33038 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33050 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33058 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+
+=== 2026-12-11T09:55:44 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=True
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [4156968]
+INFO:     Started server process [4164915]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49930 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49938 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49942 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49956 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49962 - "POST /api/feedback HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34794 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34802 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34810 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34812 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34822 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34836 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34840 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34846 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34848 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34862 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34872 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34884 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42244 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42246 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42252 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42266 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42272 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42286 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42294 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42308 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42322 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42326 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42342 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42348 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42350 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42362 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42364 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42376 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53176 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53190 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53196 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53208 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41100 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41788 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58022 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48050 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34340 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55542 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53690 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53704 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53720 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53734 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53736 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58302 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58306 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58308 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58324 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58336 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40786 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43260 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43268 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43272 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43276 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43292 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43306 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43312 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43314 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43322 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43336 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43344 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43364 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43380 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43348 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43390 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43396 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43402 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43418 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43424 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35472 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35478 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35486 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35498 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35500 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35506 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35518 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35534 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35546 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35560 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35562 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35578 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60516 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60526 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60532 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60534 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60536 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60542 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60546 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60560 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60572 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60580 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60596 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60602 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60610 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60618 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [4164915]
+
+=== 2026-12-11T10:21:04 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=True
+INFO:     Started server process [47118]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60118 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60122 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60134 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60150 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60170 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60174 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60176 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60190 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60194 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60204 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60208 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60218 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60224 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60232 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60234 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60242 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60252 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60264 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53554 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53558 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53570 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53584 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53586 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53602 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53604 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53610 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53620 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53622 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53624 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40680 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40686 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [47118]
+
+=== 2026-12-11T10:22:16 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit'] {'ASKIT_CHAT_MODEL': 'gemma3:4b'} tracing=True
+INFO:     Started server process [50740]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:37712 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37726 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37734 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37750 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37760 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37764 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37776 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37792 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37806 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43230 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43244 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43248 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43260 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43264 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43274 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43282 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43284 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43298 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43312 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43322 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43324 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43330 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43338 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43346 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47334 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47346 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47350 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47352 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47356 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47362 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47364 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47370 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47380 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [50740]
+
+=== 2026-12-11T10:23:32 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=True
+INFO:     Started server process [54659]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:47476 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [54659]
+
+=== 2026-12-11T10:23:38 start ['/home/harvey/miniforge3/envs/softeval/bin/python', '-m', 'askit']  tracing=False
+INFO:     Started server process [55229]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:35078 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35094 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35094 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35094 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35094 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35094 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35094 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35094 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35094 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35094 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35094 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35094 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35094 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35094 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56638 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56638 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56638 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56638 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56638 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56638 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56638 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58642 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58642 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58642 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42008 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38532 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38522 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47650 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52228 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40404 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40404 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40404 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40404 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59852 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57928 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57928 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53158 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53158 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50926 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47640 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "GET /x HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:41342 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [55229]

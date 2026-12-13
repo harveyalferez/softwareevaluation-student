@@ -1,0 +1,24 @@
+{
+  "name": "usememos/memos",
+  "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
+  "homepage": "https://usememos.com",
+  "license_spdx": "MIT",
+  "created": "2021-12-08",
+  "last_push": "2026-12-10",
+  "stars": 65011,
+  "forks": 5051,
+  "open_issues_and_prs": 92,
+  "contributors": 449,
+  "releases_last_100": 87,
+  "median_days_between_releases": 8.5,
+  "latest_release": "26.12.0-rc.1",
+  "languages_bytes": {
+    "TypeScript": 4239455,
+    "Go": 4056429,
+    "JavaScript": 29624,
+    "Shell": 26572,
+    "CSS": 12340,
+    "HTML": 3004,
+    "Dockerfile": 2031
+  }
+}

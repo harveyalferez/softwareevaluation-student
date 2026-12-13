@@ -1,0 +1,19 @@
+guideline,title,rating,severity,evidence
+G1,Make clear what the system can do,applied,0,PLACEHOLDER - start screen lists the topics AskIT covers
+G2,Make clear how well the system can do what it can do,violated,3,PLACEHOLDER - nothing says that answers can be wrong
+G3,Time services based on context,n/a,0,PLACEHOLDER - the assistant only answers when asked
+G4,Show contextually relevant information,applied,0,PLACEHOLDER - answers use the retrieved articles
+G5,Match relevant social norms,applied,0,PLACEHOLDER - polite and friendly tone
+G6,Mitigate social biases,partial,1,PLACEHOLDER - not tested systematically by the user
+G7,Support efficient invocation,applied,0,PLACEHOLDER - text box and suggested questions
+G8,Support efficient dismissal,applied,0,PLACEHOLDER - New conversation button
+G9,Support efficient correction,violated,2,PLACEHOLDER - no way to edit a question or regenerate an answer
+G10,Scope services when in doubt,partial,2,PLACEHOLDER - says it does not know for some out-of-scope questions only
+G11,Make clear why the system did what it did,partial,2,PLACEHOLDER - source titles shown but not the passages used
+G12,Remember recent interactions,partial,1,PLACEHOLDER - remembers within a conversation only
+G13,Learn from user behavior,n/a,0,PLACEHOLDER - no personalization expected for a help desk
+G14,Update and adapt cautiously,n/a,0,PLACEHOLDER - does not adapt
+G15,Encourage granular feedback,partial,1,PLACEHOLDER - thumbs up/down only; no comment field
+G16,Convey the consequences of user actions,violated,2,PLACEHOLDER - feedback buttons do not explain what happens with the feedback
+G17,Provide global controls,violated,2,PLACEHOLDER - no settings (e.g. language or data retention)
+G18,Notify users about changes,violated,1,PLACEHOLDER - no notice when the articles or the model change

@@ -1,0 +1,4 @@
+test,value
+"verbosity (padded - short, mean)",-0.125
+position (% pairs judged correctly in both orders),100.0
+consistency (mean std over 5 samples),0.0

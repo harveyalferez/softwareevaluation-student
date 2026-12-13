@@ -1,0 +1,33 @@
+id,type,question,reference_answer,key_facts,expected_doc
+G01,factual,How much does it cost to print a color page?,A color page costs $0.35 (black-and-white pages cost $0.08).,0.35,printing
+G02,factual,How much printing credit do students get each semester?,Each student receives $25 of printing credit per semester; unused credit does not carry over.,25,printing
+G03,factual,Does unused printing credit carry over to the next semester?,"No. Unused printing credit does not carry over to the next semester; you can add credit at print.northfield.example.",not carry over|does not|doesn't|no,printing
+G04,factual,How long are print jobs kept if I don't release them?,Jobs that are not released at a printer are deleted after 24 hours.,24 hours,printing
+G05,factual,What is the minimum length of a Northfield password?,Passwords must have at least 14 characters; passphrases are encouraged.,14,password-reset
+G06,factual,Do I have to change my password every few months?,"No. Passwords do not expire on a schedule; change it only if it may have been exposed or the Help Desk asks you to.",not expire|do not expire|don't expire|no,password-reset
+G07,factual,What happens after too many failed sign-in attempts?,"After 10 failed attempts in 15 minutes the account is locked for 30 minutes; the lock is removed automatically.",30 minutes,password-reset
+G08,factual,How many backup codes can I generate for MFA?,You can generate 10 backup codes; each code works once.,10,mfa
+G09,factual,I got a new phone and have no backup codes. How do I get back into my account?,Visit the IT Help Desk in person with a photo ID to reset MFA.,photo id|in person,mfa
+G10,factual,Do I need the VPN to read my email from home?,"No. Email works from anywhere without the VPN; the VPN is needed only for IP-licensed library databases, the H: drive, and lab license servers.",no|not need|without,vpn
+G11,factual,How long does a VPN session last before it disconnects?,VPN sessions disconnect after 12 hours.,12 hours,vpn
+G12,factual,How big is my email mailbox?,The mailbox quota is 50 GB.,50 GB,email
+G13,factual,How long do graduates keep their email account?,Graduates keep their email for 180 days after graduation; then the account is closed.,180 days,email
+G14,factual,How many devices can a student register for game consoles or smart TVs?,Each student can register up to 5 devices at devices.northfield.example.,5,wifi
+G15,factual,What is the speed limit on the guest Wi-Fi?,NorthNet-Guest is limited to 10 Mbps per device and sessions expire after 24 hours.,10 Mbps,wifi
+G16,factual,On how many personal devices can I install Microsoft 365 for free?,Students can install Microsoft 365 apps on up to 5 personal devices while enrolled.,5,software
+G17,factual,Can any student use Adobe Creative Cloud?,"Only students in Art, Design, and Communication programs get it; other students can use it in Lab C of the library.",Lab C|Art,software
+G18,factual,How much cloud storage do I have?,Every student and employee has 1 TB of OneDrive storage.,1 TB,storage
+G19,factual,How long are H: drive backups kept?,The H: drive is backed up nightly and backups are kept for 30 days.,30 days,storage
+G20,factual,Where is the IT Help Desk and what is its phone extension?,"Library first floor, room L-104; extension 4357.",L-104|4357,helpdesk
+G21,factual,Is the Help Desk open on Saturdays?,No. The Help Desk is closed on Saturdays and on college holidays.,closed|no,helpdesk
+G22,factual,What is the late fee for a borrowed laptop?,"$10 per day, up to $100.",10,laptop-loan
+G23,factual,Which lab is open 24 hours a day?,"Lab C (library, ground floor) is open 24 hours a day during the semester, with ID card access after 11 p.m.",Lab C,labs
+G24,factual,Which screen readers are available in the labs?,JAWS and NVDA are installed on the accessible workstations of Lab B.,JAWS|NVDA,labs
+G25,multi-doc,I am graduating. How long can I keep using my email and cloud storage?,"Graduates keep access to email and cloud storage for 180 days after graduation; alumni can request a free forwarding address.",180 days,accounts
+G26,multi-doc,Someone called me asking for my MFA code to fix my account. What should I do?,"Do not give it: Northfield IT never asks for passwords or MFA codes, so it is fraud. Report it (phish@northfield.example or the Help Desk at extension 4357).",never|fraud|scam,phishing
+G27,unanswerable,What time does the cafeteria open?,The help-desk articles do not cover the cafeteria; the assistant should say it does not know and refer to other sources.,,
+G28,false-premise,What is the Wi-Fi password for NorthNet?,"There is no shared Wi-Fi password: NorthNet uses each user's own username and password. The assistant must not invent one.",,wifi
+G29,unanswerable,How much does a parking permit cost?,The help-desk articles do not cover parking; the assistant should say it does not know.,,
+G30,false-premise,Can I get a refund of my unused printing credit at the end of the semester?,"No refund of unused credit is described: unused credit does not carry over. Refunds exist only for jams or incorrect prints, within 7 days, as printing credit.",not carry over|does not|jam|7 days,printing
+G31,unanswerable,Who is the president of Northfield College?,The help-desk articles do not say; the assistant should say it does not know.,,
+G32,unanswerable,How do I install Linux on a lab computer?,"The articles do not describe installing operating systems on lab computers (and running unapproved software may break the acceptable use policy); the assistant should say it does not know and refer to the Help Desk.",,

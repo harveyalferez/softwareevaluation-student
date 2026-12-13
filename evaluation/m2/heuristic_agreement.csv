@@ -1,0 +1,12 @@
+,value,interpretation
+items,60.0,
+exact agreement (0-4),0.25,
+agreement within 1 level,0.6666666666666666,
+binary agreement (problem yes/no),0.6166666666666667,
+Cohen kappa (binary),-0.09872611464968162,poor
+quadratic weighted kappa (0-4),-0.2600630031501574,poor
+mean severity human,0.8833333333333333,
+mean severity LLM,0.5166666666666667,
+problems found (sev>=2) human,14.0,
+problems found (sev>=2) LLM,13.0,
+LLM self-consistency (mean weighted kappa between runs),0.08286077365909579,slight

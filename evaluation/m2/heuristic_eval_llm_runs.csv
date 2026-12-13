@@ -1,0 +1,181 @@
+screen_id,heuristic_id,run,severity,problem
+S1,H1,1,0,
+S1,H2,1,0,
+S1,H3,1,0,
+S1,H4,1,0,
+S1,H5,1,0,
+S1,H6,1,0,
+S1,H7,1,0,
+S1,H8,1,0,
+S1,H9,1,1,The error message does not provide clear guidance on how to fix the error.
+S1,H10,1,0,
+S1,H1,2,2,The sign-in form does not show any feedback after submitting the login credentials.
+S1,H2,2,0,
+S1,H3,2,0,
+S1,H4,2,2,"The 'Sign in' button has the same appearance as the 'Show password' button, which may cause confusion."
+S1,H5,2,2,There is no feedback or error message displayed if the username or password is incorrect.
+S1,H6,2,2,The 'Language' button should be more visible to allow users to quickly change the language setting.
+S1,H7,2,0,
+S1,H8,2,2,"The 'Language' button and 'Theme' group are not prominently visible, which may not be ideal for users."
+S1,H9,2,2,There is no indication of what action to take if the user makes a mistake while signing in.
+S1,H10,2,0,
+S1,H1,3,2,The sign-in page does not provide any feedback on whether the username or password is incorrect.
+S1,H2,3,0,
+S1,H3,3,0,
+S1,H4,3,2,The 'Sign in' button does not have an accessible label.
+S1,H5,3,0,
+S1,H6,3,0,
+S1,H7,3,0,
+S1,H8,3,2,The 'Sign up' link does not have an accessible label.
+S1,H9,3,0,
+S1,H10,3,0,
+S2,H1,1,2,The system does not provide clear feedback on the status of the memo addition process.
+S2,H2,1,0,
+S2,H3,1,0,
+S2,H4,1,0,
+S2,H5,1,0,
+S2,H6,1,0,
+S2,H7,1,0,
+S2,H8,1,0,
+S2,H9,1,0,
+S2,H10,1,0,
+S2,H1,2,1,"The design does not always keep users informed about what is going on, as the calendar only shows the current month's memos without any indication of the total number of memos created."
+S2,H2,2,0,
+S2,H3,2,0,
+S2,H4,2,0,
+S2,H5,2,0,
+S2,H6,2,0,
+S2,H7,2,0,
+S2,H8,2,0,
+S2,H9,2,2,"The error message 'Content, attachment, or file required' is not expressed in plain language and does not precisely indicate the problem or constructively suggest a solution."
+S2,H10,2,0,
+S2,H1,3,0,
+S2,H2,3,0,
+S2,H3,3,2,There is no clear 'emergency exit' or 'undo' feature visible for accidental actions.
+S2,H4,3,0,
+S2,H5,3,0,
+S2,H6,3,2,"The 'Add' button is visible but not functional without content, which can lead to confusion and misinterpretation."
+S2,H7,3,0,
+S2,H8,3,0,
+S2,H9,3,2,"The error message 'Content, attachment, or file required' is not immediately visible, causing a delay in user interaction."
+S2,H10,3,0,
+S3,H1,1,2,"The system does not provide feedback on the status of the memo actions menu, such as whether a memo has been edited, pinned, archived, or deleted."
+S3,H2,1,0,
+S3,H3,1,0,
+S3,H4,1,0,
+S3,H5,1,0,
+S3,H6,1,0,
+S3,H7,1,0,
+S3,H8,1,0,
+S3,H9,1,0,
+S3,H10,1,0,
+S3,H1,2,0,
+S3,H2,2,0,
+S3,H3,2,0,
+S3,H4,2,0,
+S3,H5,2,0,
+S3,H6,2,0,
+S3,H7,2,0,
+S3,H8,2,0,
+S3,H9,2,0,
+S3,H10,2,0,
+S3,H1,3,2,"The memo actions menu does not provide immediate feedback on the user's interaction, such as confirmation or error messages."
+S3,H2,3,2,"The terms 'Edit', 'Pin', 'Archive', 'Open', 'Copy', and 'Delete' are not easily recognizable to users who are not familiar with the memo application."
+S3,H3,3,2,"The menu does not provide an 'undo' option, which is crucial for correcting accidental actions."
+S3,H4,3,2,"The menu uses a standard icon for 'More' but the options under it are not visually separated, which can lead to confusion."
+S3,H5,3,2,"The menu lacks error prevention, such as confirmation before deleting a memo, which can lead to accidental deletions."
+S3,H6,3,2,"The menu options are visible but not clearly separated into distinct groups, making it harder to identify the intended action."
+S3,H7,3,2,"The menu does not provide shortcuts or flexibility in the actions that are visible, which can be limiting for experienced users."
+S3,H8,3,2,"The aesthetic design of the menu is minimal but lacks visual cues that differentiate between the options, which can be confusing."
+S3,H9,3,2,"The error messages in the menu are not provided, which can make it difficult for users to diagnose and recover from errors."
+S3,H10,3,2,"The documentation or help section for the memo actions menu is not visible, making it necessary for users to search or ask for guidance."
+S4,H1,1,0,
+S4,H2,1,0,
+S4,H3,1,0,
+S4,H4,1,0,
+S4,H5,1,0,
+S4,H6,1,0,
+S4,H7,1,0,
+S4,H8,1,0,
+S4,H9,1,0,
+S4,H10,1,0,
+S4,H1,2,0,
+S4,H2,2,2,The system uses the term 'memos' instead of 'notes' which is more familiar to users.
+S4,H3,2,2,There is no clear 'emergency exit' to leave the unwanted search action.
+S4,H4,2,2,The search mode buttons (Text and Expression) do not follow platform conventions.
+S4,H5,2,0,
+S4,H6,2,2,The search dialog includes 'Memos' which is redundant with the search field.
+S4,H7,2,0,
+S4,H8,2,0,
+S4,H9,2,0,
+S4,H10,2,0,
+S4,H1,3,0,
+S4,H2,3,0,
+S4,H3,3,0,
+S4,H4,3,0,
+S4,H5,3,0,
+S4,H6,3,0,
+S4,H7,3,0,
+S4,H8,3,0,
+S4,H9,3,0,
+S4,H10,3,0,
+S5,H1,1,0,
+S5,H2,1,0,
+S5,H3,1,0,
+S5,H4,1,0,
+S5,H5,1,0,
+S5,H6,1,0,
+S5,H7,1,2,"The 'Danger area' section is cluttered and may confuse users, as it contains irreversible account actions that are not immediately obvious."
+S5,H8,1,0,
+S5,H9,1,0,
+S5,H10,1,0,
+S5,H1,2,1,The 'Account: admin' button is a duplicate and may confuse users.
+S5,H2,2,2,The label 'Danger area' is unclear and may not convey the intended meaning to users.
+S5,H3,2,2,There is no visible undo function or 'emergency exit' for account deletion.
+S5,H4,2,2,The term 'Danger area' is not a standard UI element and may not be understood by all users.
+S5,H5,2,2,The button 'Delete account' does not provide confirmation or additional context before irreversible action.
+S5,H6,2,2,The label 'Danger area' does not effectively communicate that it is for irreversible actions.
+S5,H7,2,2,The 'Danger area' section is not easily accessible and may not be discoverable by novice users.
+S5,H8,2,2,The 'Danger area' section is not aesthetically aligned with the rest of the UI and may not be recognized as a UI element.
+S5,H9,2,2,The 'Danger area' section does not provide guidance on how to recover from errors.
+S5,H10,2,2,The 'Danger area' section is not documented and may require additional help to understand its purpose and actions.
+S5,H1,3,2,The screen lacks clear feedback on changes made to the account settings.
+S5,H2,3,1,"The term 'Memos' is used instead of the more standard 'Notes', which may confuse users."
+S5,H3,3,2,There is no clear 'emergency exit' for users to undo or correct their actions.
+S5,H4,3,2,"The term 'Memos' is inconsistently used throughout the interface, such as 'Memos' in the heading and 'memos' in the content."
+S5,H5,3,2,There are no visible constraints or confirmations to prevent users from accidentally deleting their account.
+S5,H6,3,1,"The label 'Danger area' is somewhat redundant given the context, as the action of deleting the account is already presented in plain language."
+S5,H7,3,2,"The 'Delete account' button is placed in the most prominent area of the page, which could be a usability issue for experts who may not need this feature."
+S5,H8,3,2,The 'Danger area' label is not aesthetically minimalistic and may distract users from the critical information.
+S5,H9,3,2,The button 'Delete account' does not provide any constructive suggestion for recovery in case the user accidentally deletes their account.
+S5,H10,3,2,"The 'Delete account' button is not explained or documented, which is a usability issue for new users who may not understand its purpose or consequences."
+S6,H1,1,2,The system status is not clearly visible. The last update time is not clearly marked with a timestamp or a clock icon.
+S6,H2,1,0,
+S6,H3,1,0,
+S6,H4,1,0,
+S6,H5,1,0,
+S6,H6,1,0,
+S6,H7,1,0,
+S6,H8,1,0,
+S6,H9,1,0,
+S6,H10,1,0,
+S6,H1,2,0,
+S6,H2,2,0,
+S6,H3,2,2,The interface lacks an 'emergency exit' for users to easily undo or cancel actions.
+S6,H4,2,0,
+S6,H5,2,0,
+S6,H6,2,0,
+S6,H7,2,2,There are no visible shortcuts or hints for experts to quickly navigate back to the main menu.
+S6,H8,2,0,
+S6,H9,2,0,
+S6,H10,2,0,
+S6,H1,3,2,"The system status is not clearly visible, especially the lack of information about the current context or the memo details."
+S6,H2,3,0,
+S6,H3,3,0,
+S6,H4,3,0,
+S6,H5,3,0,
+S6,H6,3,0,
+S6,H7,3,0,
+S6,H8,3,0,
+S6,H9,3,2,"The error message or feedback for the 'Write a comment' field is missing, which can cause confusion."
+S6,H10,3,0,

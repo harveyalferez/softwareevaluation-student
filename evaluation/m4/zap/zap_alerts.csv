@@ -1,0 +1,14 @@
+scan,plugin,alert,risk,riskcode,confidence,cwe,instances,example URL,solution,owasp
+baseline,10038,Content Security Policy (CSP) Header Not Set,Medium,2,3,693,1,http://memos:5230,"Ensure that your web server, application server, load balancer, etc. is configured to set the Content-Security-Policy header.",A02
+baseline,10020,Missing Anti-clickjacking Header,Medium,2,2,1021,1,http://memos:5230,Modern Web browsers support the Content-Security-Policy and X-Frame-Options HTTP headers. Ensure one of them is set on all web pages returned by your ,A02
+baseline,10021,X-Content-Type-Options Header Missing,Low,1,2,693,3,http://memos:5230/apple-touch-icon.png?v=celadon,"Ensure that the application/web server sets the Content-Type header appropriately, and that it sets the X-Content-Type-Options header to 'nosniff' for",A02
+baseline,10027,Information Disclosure - Suspicious Comments,Informational,0,2,615,1,http://memos:5230/assets/AuthContext-DjHlql2l.js,Remove all comments that return information that may help an attacker and fix any underlying problems they refer to.,unmapped
+baseline,10109,Modern Web Application,Informational,0,2,-1,1,http://memos:5230,This is an informational alert and so no changes are required.,unmapped
+api,100000,A Server Error response code was returned by the server,Low,1,3,388,22,http://memos-scan:5230/api/memos/memo/reactions/,,unmapped
+api,90004,Cross-Origin-Resource-Policy Header Missing or Invalid,Low,1,2,693,4,http://memos-scan:5230/api/auth/me,"Ensure that the application/web server sets the Cross-Origin-Resource-Policy header appropriately, and that it sets the Cross-Origin-Resource-Policy h",A02
+api,100001,Unexpected Content-Type was returned,Low,1,3,-1,10,http://memos-scan:5230,,unmapped
+api,10021,X-Content-Type-Options Header Missing,Low,1,2,693,4,http://memos-scan:5230/api/auth/me,"Ensure that the application/web server sets the Content-Type header appropriately, and that it sets the X-Content-Type-Options header to 'nosniff' for",A02
+api,100000,A Client Error response code was returned by the server,Informational,0,3,388,239,http://memos-scan:5230/api/attachments/attachment,,unmapped
+api,10111,Authentication Request Identified,Informational,0,1,-1,3,http://memos-scan:5230/api/instance/settings/notification:testEmail,This is an informational alert rather than a vulnerability and so there is nothing to fix.,unmapped
+api,10024,Information Disclosure - Sensitive Information in URL,Informational,0,2,598,5,http://memos-scan:5230/api/attachments?pageSize=10&pageToken=pageToken&filter=filter&orderBy=orderBy,Do not pass sensitive information in URIs.,unmapped
+api,10049,Non-Storable Content,Informational,0,2,524,5,http://memos-scan:5230/api/attachments/attachment,The content may be marked as storable by ensuring that the following conditions are satisfied:The request method must be understood by the cache and d,unmapped

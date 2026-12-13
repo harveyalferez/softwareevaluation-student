@@ -1,0 +1,6 @@
+projectKey=memos-26_11_3
+serverUrl=http://localhost:9000
+serverVersion=26.12.0.136340
+dashboardUrl=http://localhost:9000/dashboard?id=memos-26_11_3
+ceTaskId=7471b378-681f-4601-a495-a4b61dce09a8
+ceTaskUrl=http://localhost:9000/api/ce/task?id=7471b378-681f-4601-a495-a4b61dce09a8

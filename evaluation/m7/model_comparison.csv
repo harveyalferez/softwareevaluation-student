@@ -1,0 +1,3 @@
+configuration,key fact found %,judged correct % (G-Eval),abstains correctly % (6 questions),p95 latency (s),output tokens / answer
+llama3.2:3b (current),96.15,96.15,100.0,1.48,58.31
+gemma3:4b,100.0,92.31,100.0,1.23,41.34

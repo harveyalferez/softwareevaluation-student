@@ -1,0 +1,19 @@
+guideline,rating,severity,evidence
+G1,applied,0,"The start screen clearly states that AskIT can answer questions about various IT services, providing a clear indication of what the system can do."
+G2,applied,0,"The start screen provides examples of the types of questions AskIT can answer, indicating the quality of service it can provide."
+G3,n/a,0,There is no evidence in the screenshots that AskIT bases its services on context.
+G4,applied,0,"The start screen and the answer screen show relevant information about the IT services and the sources of the information, respectively."
+G5,applied,0,"The interface does not violate any social norms, as it is a standard IT help desk chat interface."
+G6,n/a,0,There is no evidence in the screenshots that AskIT mitigates social biases.
+G7,applied,0,"The interface allows users to type a question and get an answer, which supports efficient invocation."
+G8,applied,0,"The interface allows users to type a question and get an answer, which supports efficient dismissal."
+G9,n/a,0,There is no evidence in the screenshots that AskIT supports efficient correction.
+G10,applied,0,"AskIT provides a clear indication of what it can and cannot answer, and suggests contacting the IT Help Desk for assistance when it cannot provide a direct answer."
+G11,applied,0,"The interface shows the sources of the information, which explains why AskIT provided the answer it did."
+G12,n/a,0,There is no evidence in the screenshots that AskIT remembers recent interactions.
+G13,n/a,0,There is no evidence in the screenshots that AskIT learns from user behavior.
+G14,n/a,0,There is no evidence in the screenshots that AskIT updates and adapts cautiously.
+G15,applied,0,"The interface provides thumbs-up and thumbs-down buttons, allowing users to provide granular feedback."
+G16,n/a,0,There is no evidence in the screenshots that AskIT conveys the consequences of user actions.
+G17,applied,0,"The interface provides a 'New conversation' button, which serves as a global control for starting a new interaction."
+G18,applied,0,"The interface does not notify users about changes, as it is a static chat interface."

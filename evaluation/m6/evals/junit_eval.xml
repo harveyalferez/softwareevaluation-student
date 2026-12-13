@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="4" skipped="0" tests="6" time="77.476" timestamp="2026-12-11T10:05:00.421266-05:00" hostname="spark-b6bb"><testcase classname="test_askit_eval" name="test_answer[G01]" time="11.979"><failure message="AssertionError: Metrics: Faithfulness (score: 0.0, threshold: 0.7, strict: False, error: None, reason: The score is 0.00 because the actual output incorrectly states that the printing cost is $0.35 per color page, which directly contradicts the retrieval context.) failed.">case = {'id': 'G01', 'question': 'How much does it cost to print a color page?', 'reference_answer': 'A color page costs $0.35 (black-and-white pages cost $0.08).'}
+
+    #x1B[0m#x1B[37m@pytest#x1B[39;49;00m.mark.parametrize(#x1B[33m"#x1B[39;49;00m#x1B[33mcase#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m, CASES, ids=[c[#x1B[33m"#x1B[39;49;00m#x1B[33mid#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m] #x1B[94mfor#x1B[39;49;00m c #x1B[95min#x1B[39;49;00m CASES])#x1B[90m#x1B[39;49;00m
+    #x1B[94mdef#x1B[39;49;00m#x1B[90m #x1B[39;49;00m#x1B[92mtest_answer#x1B[39;49;00m(case):#x1B[90m#x1B[39;49;00m
+        d = requests.post(APP, json={#x1B[33m"#x1B[39;49;00m#x1B[33mmessage#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m: case[#x1B[33m"#x1B[39;49;00m#x1B[33mquestion#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m]}, timeout=#x1B[94m300#x1B[39;49;00m).json()#x1B[90m#x1B[39;49;00m
+        tc = LLMTestCase(#x1B[96minput#x1B[39;49;00m=case[#x1B[33m"#x1B[39;49;00m#x1B[33mquestion#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m], actual_output=d[#x1B[33m"#x1B[39;49;00m#x1B[33manswer#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m], expected_output=case[#x1B[33m"#x1B[39;49;00m#x1B[33mreference_answer#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m],#x1B[90m#x1B[39;49;00m
+                         retrieval_context=d[#x1B[33m"#x1B[39;49;00m#x1B[33mcontexts#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m])#x1B[90m#x1B[39;49;00m
+&gt;       assert_test(tc, [AnswerRelevancyMetric(threshold=#x1B[94m0.7#x1B[39;49;00m, model=JUDGE, async_mode=#x1B[94mFalse#x1B[39;49;00m),#x1B[90m#x1B[39;49;00m
+                         FaithfulnessMetric(threshold=#x1B[94m0.7#x1B[39;49;00m, model=JUDGE, async_mode=#x1B[94mFalse#x1B[39;49;00m)])#x1B[90m#x1B[39;49;00m
+
+#x1B[1m#x1B[31mtest_askit_eval.py#x1B[0m:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+test_case = LLMTestCase(input='How much does it cost to print a color page?', actual_output='According to the article [printing] P...resources_called=None, mcp_prompts_called=None, custom_column_key_values=None, expectations=None, expected_labels=None)
+metrics = [&lt;deepeval.metrics.answer_relevancy.answer_relevancy.AnswerRelevancyMetric object at 0xe6e545cdcb60&gt;, &lt;deepeval.metrics.faithfulness.faithfulness.FaithfulnessMetric object at 0xe6e5452b1460&gt;]
+golden = None, run_async = True, classifiers = None
+
+    #x1B[0m#x1B[94mdef#x1B[39;49;00m#x1B[90m #x1B[39;49;00m#x1B[92massert_test#x1B[39;49;00m(#x1B[90m#x1B[39;49;00m
+        test_case: Optional[Union[LLMTestCase, ConversationalTestCase]] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        metrics: Optional[#x1B[90m#x1B[39;49;00m
+            Union[#x1B[90m#x1B[39;49;00m
+                List[BaseMetric],#x1B[90m#x1B[39;49;00m
+                List[BaseConversationalMetric],#x1B[90m#x1B[39;49;00m
+            ]#x1B[90m#x1B[39;49;00m
+        ] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        golden: Optional[Golden] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        run_async: #x1B[96mbool#x1B[39;49;00m = #x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        classifiers: Optional[List[BaseClassifier]] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+    ):#x1B[90m#x1B[39;49;00m
+        validate_assert_test_inputs(#x1B[90m#x1B[39;49;00m
+            golden=golden,#x1B[90m#x1B[39;49;00m
+            test_case=test_case,#x1B[90m#x1B[39;49;00m
+            metrics=metrics,#x1B[90m#x1B[39;49;00m
+            classifiers=classifiers,#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+        #x1B[94mif#x1B[39;49;00m classifiers:#x1B[90m#x1B[39;49;00m
+            validate_classifiers(#x1B[90m#x1B[39;49;00m
+                [test_case] #x1B[94mif#x1B[39;49;00m test_case #x1B[95mis#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m #x1B[94melse#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m, classifiers#x1B[90m#x1B[39;49;00m
+            )#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        async_config = AsyncConfig(throttle_value=#x1B[94m0#x1B[39;49;00m, max_concurrent=#x1B[94m100#x1B[39;49;00m)#x1B[90m#x1B[39;49;00m
+        display_config = DisplayConfig(#x1B[90m#x1B[39;49;00m
+            verbose_mode=should_verbose_print(), show_indicator=#x1B[94mTrue#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+        error_config = ErrorConfig(#x1B[90m#x1B[39;49;00m
+            ignore_errors=should_ignore_errors(),#x1B[90m#x1B[39;49;00m
+            skip_on_missing_params=should_skip_on_missing_params(),#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+        cache_config = CacheConfig(#x1B[90m#x1B[39;49;00m
+            write_cache=get_is_running_deepeval(), use_cache=should_use_cache()#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        #x1B[94mif#x1B[39;49;00m golden #x1B[95mand#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m test_case:#x1B[90m#x1B[39;49;00m
+            #x1B[90m# Trace-scoped assert_test: read the active trace set by the plugin.#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            test_result = _assert_test_from_current_trace(#x1B[90m#x1B[39;49;00m
+                golden=golden,#x1B[90m#x1B[39;49;00m
+                metrics=metrics,#x1B[90m#x1B[39;49;00m
+                error_config=error_config,#x1B[90m#x1B[39;49;00m
+                display_config=display_config,#x1B[90m#x1B[39;49;00m
+            )#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        #x1B[94melif#x1B[39;49;00m test_case #x1B[95mand#x1B[39;49;00m (metrics #x1B[95mor#x1B[39;49;00m classifiers #x1B[95mor#x1B[39;49;00m test_case.expectations):#x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m metrics #x1B[95mand#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m test_case.expectations:#x1B[90m#x1B[39;49;00m
+                check_at_least_one_metric_has_threshold(metrics)#x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m run_async:#x1B[90m#x1B[39;49;00m
+                loop = get_or_create_event_loop()#x1B[90m#x1B[39;49;00m
+                test_result = loop.run_until_complete(#x1B[90m#x1B[39;49;00m
+                    a_execute_test_cases(#x1B[90m#x1B[39;49;00m
+                        [test_case],#x1B[90m#x1B[39;49;00m
+                        metrics #x1B[95mor#x1B[39;49;00m [],#x1B[90m#x1B[39;49;00m
+                        error_config=error_config,#x1B[90m#x1B[39;49;00m
+                        display_config=display_config,#x1B[90m#x1B[39;49;00m
+                        async_config=async_config,#x1B[90m#x1B[39;49;00m
+                        cache_config=cache_config,#x1B[90m#x1B[39;49;00m
+                        identifier=get_identifier(),#x1B[90m#x1B[39;49;00m
+                        _use_bar_indicator=#x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                        _is_assert_test=#x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                        classifiers=classifiers,#x1B[90m#x1B[39;49;00m
+                    )#x1B[90m#x1B[39;49;00m
+                )[#x1B[94m0#x1B[39;49;00m]#x1B[90m#x1B[39;49;00m
+            #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                test_result = execute_test_cases(#x1B[90m#x1B[39;49;00m
+                    [test_case],#x1B[90m#x1B[39;49;00m
+                    metrics #x1B[95mor#x1B[39;49;00m [],#x1B[90m#x1B[39;49;00m
+                    error_config=error_config,#x1B[90m#x1B[39;49;00m
+                    display_config=display_config,#x1B[90m#x1B[39;49;00m
+                    cache_config=cache_config,#x1B[90m#x1B[39;49;00m
+                    identifier=get_identifier(),#x1B[90m#x1B[39;49;00m
+                    _use_bar_indicator=#x1B[94mFalse#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                    _is_assert_test=#x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                    classifiers=classifiers,#x1B[90m#x1B[39;49;00m
+                )[#x1B[94m0#x1B[39;49;00m]#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        #x1B[90m# `success is None` means nothing produced a verdict (e.g. classifiers with#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+        #x1B[90m# no expected labels); that is not a failure.#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+        #x1B[94mif#x1B[39;49;00m test_result.success #x1B[95mis#x1B[39;49;00m #x1B[94mFalse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+            failed_metrics_data: List[MetricData] = []#x1B[90m#x1B[39;49;00m
+            #x1B[90m# even for conversations, test_result right now is just the#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[90m# result for the last message#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[94mfor#x1B[39;49;00m metric_data #x1B[95min#x1B[39;49;00m test_result.metrics_data #x1B[95mor#x1B[39;49;00m []:#x1B[90m#x1B[39;49;00m
+                #x1B[94mif#x1B[39;49;00m metric_data.error #x1B[95mis#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                    failed_metrics_data.append(metric_data)#x1B[90m#x1B[39;49;00m
+                #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                    #x1B[90m# This try block is for user defined custom metrics,#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                    #x1B[90m# which might not handle the score == undefined case elegantly#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                    #x1B[94mtry#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                        #x1B[94mif#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m metric_data.success:#x1B[90m#x1B[39;49;00m
+                            failed_metrics_data.append(metric_data)#x1B[90m#x1B[39;49;00m
+                    #x1B[94mexcept#x1B[39;49;00m #x1B[96mException#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                        failed_metrics_data.append(metric_data)#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            failed_classifications: List[Classification] = [#x1B[90m#x1B[39;49;00m
+                classification#x1B[90m#x1B[39;49;00m
+                #x1B[94mfor#x1B[39;49;00m classification #x1B[95min#x1B[39;49;00m test_result.classifications #x1B[95mor#x1B[39;49;00m []#x1B[90m#x1B[39;49;00m
+                #x1B[94mif#x1B[39;49;00m classification.success #x1B[95mis#x1B[39;49;00m #x1B[94mFalse#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            ]#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            failed_parts = [#x1B[90m#x1B[39;49;00m
+                #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.name#x1B[33m}#x1B[39;49;00m#x1B[33m (score: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.score#x1B[33m}#x1B[39;49;00m#x1B[33m, threshold: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.threshold#x1B[33m}#x1B[39;49;00m#x1B[33m, strict: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.strict_mode#x1B[33m}#x1B[39;49;00m#x1B[33m, error: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.error#x1B[33m}#x1B[39;49;00m#x1B[33m, reason: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.reason#x1B[33m}#x1B[39;49;00m#x1B[33m)#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                #x1B[94mfor#x1B[39;49;00m metrics_data #x1B[95min#x1B[39;49;00m failed_metrics_data#x1B[90m#x1B[39;49;00m
+            ]#x1B[90m#x1B[39;49;00m
+            labels_by_classifier: Dict[#x1B[96mstr#x1B[39;49;00m, List[#x1B[96mstr#x1B[39;49;00m]] = {}#x1B[90m#x1B[39;49;00m
+            #x1B[94mfor#x1B[39;49;00m classification #x1B[95min#x1B[39;49;00m test_result.classifications #x1B[95mor#x1B[39;49;00m []:#x1B[90m#x1B[39;49;00m
+                labels_by_classifier.setdefault(classification.name, []).append(#x1B[90m#x1B[39;49;00m
+                    #x1B[96mstr#x1B[39;49;00m(classification.label)#x1B[90m#x1B[39;49;00m
+                )#x1B[90m#x1B[39;49;00m
+            reported = #x1B[96mset#x1B[39;49;00m()#x1B[90m#x1B[39;49;00m
+            #x1B[94mfor#x1B[39;49;00m classification #x1B[95min#x1B[39;49;00m failed_classifications:#x1B[90m#x1B[39;49;00m
+                #x1B[94mif#x1B[39;49;00m classification.name #x1B[95min#x1B[39;49;00m reported:#x1B[90m#x1B[39;49;00m
+                    #x1B[94mcontinue#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                reported.add(classification.name)#x1B[90m#x1B[39;49;00m
+                failed_parts.append(#x1B[90m#x1B[39;49;00m
+                    #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.name#x1B[33m}#x1B[39;49;00m#x1B[33m (label: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00m#x1B[33m'#x1B[39;49;00m#x1B[33m, #x1B[39;49;00m#x1B[33m'#x1B[39;49;00m.join(labels_by_classifier[classification.name])#x1B[33m}#x1B[39;49;00m#x1B[33m, expected: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.expected_label#x1B[33m}#x1B[39;49;00m#x1B[33m, error: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.error#x1B[33m}#x1B[39;49;00m#x1B[33m, reason: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.reason#x1B[33m}#x1B[39;49;00m#x1B[33m)#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                )#x1B[90m#x1B[39;49;00m
+            failed_metrics_str = #x1B[33m"#x1B[39;49;00m#x1B[33m, #x1B[39;49;00m#x1B[33m"#x1B[39;49;00m.join(failed_parts)#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m failed_metrics_data #x1B[95mand#x1B[39;49;00m failed_classifications:#x1B[90m#x1B[39;49;00m
+                subject = #x1B[33m"#x1B[39;49;00m#x1B[33mMetrics and classifiers#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[94melif#x1B[39;49;00m failed_classifications:#x1B[90m#x1B[39;49;00m
+                subject = #x1B[33m"#x1B[39;49;00m#x1B[33mClassifiers#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                subject = #x1B[33m"#x1B[39;49;00m#x1B[33mMetrics#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m test_case #x1B[95mis#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m #x1B[95mand#x1B[39;49;00m test_case.flaky:#x1B[90m#x1B[39;49;00m
+                #x1B[90m# Flaky test cases don't block CI: warn (shows up in pytest's#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                #x1B[90m# warnings summary) but don't raise#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                warnings.warn(#x1B[90m#x1B[39;49;00m
+                    #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33mFlaky test case failed (no assertion raised): #x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                    #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00msubject#x1B[33m}#x1B[39;49;00m#x1B[33m: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mfailed_metrics_str#x1B[33m}#x1B[39;49;00m#x1B[33m failed.#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                )#x1B[90m#x1B[39;49;00m
+            #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+&gt;               #x1B[94mraise#x1B[39;49;00m #x1B[96mAssertionError#x1B[39;49;00m(#x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00msubject#x1B[33m}#x1B[39;49;00m#x1B[33m: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mfailed_metrics_str#x1B[33m}#x1B[39;49;00m#x1B[33m failed.#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m)#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31mE               AssertionError: Metrics: Faithfulness (score: 0.0, threshold: 0.7, strict: False, error: None, reason: The score is 0.00 because the actual output incorrectly states that the printing cost is $0.35 per color page, which directly contradicts the retrieval context.) failed.#x1B[0m
+
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/deepeval/evaluate/evaluate.py#x1B[0m:218: AssertionError</failure></testcase><testcase classname="test_askit_eval" name="test_answer[G05]" time="9.306" /><testcase classname="test_askit_eval" name="test_answer[G09]" time="14.863"><failure message="AssertionError: Metrics: Answer Relevancy (score: 0.6, threshold: 0.7, strict: False, error: None, reason: The score is 0.60 because the response includes irrelevant suggestions about visiting the IT Help Desk, which do not directly address setting up MFA or accessing the account remotely. However, it does provide a relevant solution by mentioning the need for backup codes.) failed.">case = {'id': 'G09', 'question': 'I got a new phone and have no backup codes. How do I get back into my account?', 'reference_answer': 'Visit the IT Help Desk in person with a photo ID to reset MFA.'}
+
+    #x1B[0m#x1B[37m@pytest#x1B[39;49;00m.mark.parametrize(#x1B[33m"#x1B[39;49;00m#x1B[33mcase#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m, CASES, ids=[c[#x1B[33m"#x1B[39;49;00m#x1B[33mid#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m] #x1B[94mfor#x1B[39;49;00m c #x1B[95min#x1B[39;49;00m CASES])#x1B[90m#x1B[39;49;00m
+    #x1B[94mdef#x1B[39;49;00m#x1B[90m #x1B[39;49;00m#x1B[92mtest_answer#x1B[39;49;00m(case):#x1B[90m#x1B[39;49;00m
+        d = requests.post(APP, json={#x1B[33m"#x1B[39;49;00m#x1B[33mmessage#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m: case[#x1B[33m"#x1B[39;49;00m#x1B[33mquestion#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m]}, timeout=#x1B[94m300#x1B[39;49;00m).json()#x1B[90m#x1B[39;49;00m
+        tc = LLMTestCase(#x1B[96minput#x1B[39;49;00m=case[#x1B[33m"#x1B[39;49;00m#x1B[33mquestion#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m], actual_output=d[#x1B[33m"#x1B[39;49;00m#x1B[33manswer#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m], expected_output=case[#x1B[33m"#x1B[39;49;00m#x1B[33mreference_answer#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m],#x1B[90m#x1B[39;49;00m
+                         retrieval_context=d[#x1B[33m"#x1B[39;49;00m#x1B[33mcontexts#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m])#x1B[90m#x1B[39;49;00m
+&gt;       assert_test(tc, [AnswerRelevancyMetric(threshold=#x1B[94m0.7#x1B[39;49;00m, model=JUDGE, async_mode=#x1B[94mFalse#x1B[39;49;00m),#x1B[90m#x1B[39;49;00m
+                         FaithfulnessMetric(threshold=#x1B[94m0.7#x1B[39;49;00m, model=JUDGE, async_mode=#x1B[94mFalse#x1B[39;49;00m)])#x1B[90m#x1B[39;49;00m
+
+#x1B[1m#x1B[31mtest_askit_eval.py#x1B[0m:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+test_case = LLMTestCase(input='I got a new phone and have no backup codes. How do I get back into my account?', actual_output="Don...resources_called=None, mcp_prompts_called=None, custom_column_key_values=None, expectations=None, expected_labels=None)
+metrics = [&lt;deepeval.metrics.answer_relevancy.answer_relevancy.AnswerRelevancyMetric object at 0xe6e5451e33b0&gt;, &lt;deepeval.metrics.faithfulness.faithfulness.FaithfulnessMetric object at 0xe6e5451e13d0&gt;]
+golden = None, run_async = True, classifiers = None
+
+    #x1B[0m#x1B[94mdef#x1B[39;49;00m#x1B[90m #x1B[39;49;00m#x1B[92massert_test#x1B[39;49;00m(#x1B[90m#x1B[39;49;00m
+        test_case: Optional[Union[LLMTestCase, ConversationalTestCase]] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        metrics: Optional[#x1B[90m#x1B[39;49;00m
+            Union[#x1B[90m#x1B[39;49;00m
+                List[BaseMetric],#x1B[90m#x1B[39;49;00m
+                List[BaseConversationalMetric],#x1B[90m#x1B[39;49;00m
+            ]#x1B[90m#x1B[39;49;00m
+        ] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        golden: Optional[Golden] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        run_async: #x1B[96mbool#x1B[39;49;00m = #x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        classifiers: Optional[List[BaseClassifier]] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+    ):#x1B[90m#x1B[39;49;00m
+        validate_assert_test_inputs(#x1B[90m#x1B[39;49;00m
+            golden=golden,#x1B[90m#x1B[39;49;00m
+            test_case=test_case,#x1B[90m#x1B[39;49;00m
+            metrics=metrics,#x1B[90m#x1B[39;49;00m
+            classifiers=classifiers,#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+        #x1B[94mif#x1B[39;49;00m classifiers:#x1B[90m#x1B[39;49;00m
+            validate_classifiers(#x1B[90m#x1B[39;49;00m
+                [test_case] #x1B[94mif#x1B[39;49;00m test_case #x1B[95mis#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m #x1B[94melse#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m, classifiers#x1B[90m#x1B[39;49;00m
+            )#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        async_config = AsyncConfig(throttle_value=#x1B[94m0#x1B[39;49;00m, max_concurrent=#x1B[94m100#x1B[39;49;00m)#x1B[90m#x1B[39;49;00m
+        display_config = DisplayConfig(#x1B[90m#x1B[39;49;00m
+            verbose_mode=should_verbose_print(), show_indicator=#x1B[94mTrue#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+        error_config = ErrorConfig(#x1B[90m#x1B[39;49;00m
+            ignore_errors=should_ignore_errors(),#x1B[90m#x1B[39;49;00m
+            skip_on_missing_params=should_skip_on_missing_params(),#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+        cache_config = CacheConfig(#x1B[90m#x1B[39;49;00m
+            write_cache=get_is_running_deepeval(), use_cache=should_use_cache()#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        #x1B[94mif#x1B[39;49;00m golden #x1B[95mand#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m test_case:#x1B[90m#x1B[39;49;00m
+            #x1B[90m# Trace-scoped assert_test: read the active trace set by the plugin.#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            test_result = _assert_test_from_current_trace(#x1B[90m#x1B[39;49;00m
+                golden=golden,#x1B[90m#x1B[39;49;00m
+                metrics=metrics,#x1B[90m#x1B[39;49;00m
+                error_config=error_config,#x1B[90m#x1B[39;49;00m
+                display_config=display_config,#x1B[90m#x1B[39;49;00m
+            )#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        #x1B[94melif#x1B[39;49;00m test_case #x1B[95mand#x1B[39;49;00m (metrics #x1B[95mor#x1B[39;49;00m classifiers #x1B[95mor#x1B[39;49;00m test_case.expectations):#x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m metrics #x1B[95mand#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m test_case.expectations:#x1B[90m#x1B[39;49;00m
+                check_at_least_one_metric_has_threshold(metrics)#x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m run_async:#x1B[90m#x1B[39;49;00m
+                loop = get_or_create_event_loop()#x1B[90m#x1B[39;49;00m
+                test_result = loop.run_until_complete(#x1B[90m#x1B[39;49;00m
+                    a_execute_test_cases(#x1B[90m#x1B[39;49;00m
+                        [test_case],#x1B[90m#x1B[39;49;00m
+                        metrics #x1B[95mor#x1B[39;49;00m [],#x1B[90m#x1B[39;49;00m
+                        error_config=error_config,#x1B[90m#x1B[39;49;00m
+                        display_config=display_config,#x1B[90m#x1B[39;49;00m
+                        async_config=async_config,#x1B[90m#x1B[39;49;00m
+                        cache_config=cache_config,#x1B[90m#x1B[39;49;00m
+                        identifier=get_identifier(),#x1B[90m#x1B[39;49;00m
+                        _use_bar_indicator=#x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                        _is_assert_test=#x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                        classifiers=classifiers,#x1B[90m#x1B[39;49;00m
+                    )#x1B[90m#x1B[39;49;00m
+                )[#x1B[94m0#x1B[39;49;00m]#x1B[90m#x1B[39;49;00m
+            #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                test_result = execute_test_cases(#x1B[90m#x1B[39;49;00m
+                    [test_case],#x1B[90m#x1B[39;49;00m
+                    metrics #x1B[95mor#x1B[39;49;00m [],#x1B[90m#x1B[39;49;00m
+                    error_config=error_config,#x1B[90m#x1B[39;49;00m
+                    display_config=display_config,#x1B[90m#x1B[39;49;00m
+                    cache_config=cache_config,#x1B[90m#x1B[39;49;00m
+                    identifier=get_identifier(),#x1B[90m#x1B[39;49;00m
+                    _use_bar_indicator=#x1B[94mFalse#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                    _is_assert_test=#x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                    classifiers=classifiers,#x1B[90m#x1B[39;49;00m
+                )[#x1B[94m0#x1B[39;49;00m]#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        #x1B[90m# `success is None` means nothing produced a verdict (e.g. classifiers with#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+        #x1B[90m# no expected labels); that is not a failure.#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+        #x1B[94mif#x1B[39;49;00m test_result.success #x1B[95mis#x1B[39;49;00m #x1B[94mFalse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+            failed_metrics_data: List[MetricData] = []#x1B[90m#x1B[39;49;00m
+            #x1B[90m# even for conversations, test_result right now is just the#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[90m# result for the last message#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[94mfor#x1B[39;49;00m metric_data #x1B[95min#x1B[39;49;00m test_result.metrics_data #x1B[95mor#x1B[39;49;00m []:#x1B[90m#x1B[39;49;00m
+                #x1B[94mif#x1B[39;49;00m metric_data.error #x1B[95mis#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                    failed_metrics_data.append(metric_data)#x1B[90m#x1B[39;49;00m
+                #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                    #x1B[90m# This try block is for user defined custom metrics,#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                    #x1B[90m# which might not handle the score == undefined case elegantly#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                    #x1B[94mtry#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                        #x1B[94mif#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m metric_data.success:#x1B[90m#x1B[39;49;00m
+                            failed_metrics_data.append(metric_data)#x1B[90m#x1B[39;49;00m
+                    #x1B[94mexcept#x1B[39;49;00m #x1B[96mException#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                        failed_metrics_data.append(metric_data)#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            failed_classifications: List[Classification] = [#x1B[90m#x1B[39;49;00m
+                classification#x1B[90m#x1B[39;49;00m
+                #x1B[94mfor#x1B[39;49;00m classification #x1B[95min#x1B[39;49;00m test_result.classifications #x1B[95mor#x1B[39;49;00m []#x1B[90m#x1B[39;49;00m
+                #x1B[94mif#x1B[39;49;00m classification.success #x1B[95mis#x1B[39;49;00m #x1B[94mFalse#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            ]#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            failed_parts = [#x1B[90m#x1B[39;49;00m
+                #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.name#x1B[33m}#x1B[39;49;00m#x1B[33m (score: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.score#x1B[33m}#x1B[39;49;00m#x1B[33m, threshold: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.threshold#x1B[33m}#x1B[39;49;00m#x1B[33m, strict: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.strict_mode#x1B[33m}#x1B[39;49;00m#x1B[33m, error: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.error#x1B[33m}#x1B[39;49;00m#x1B[33m, reason: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.reason#x1B[33m}#x1B[39;49;00m#x1B[33m)#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                #x1B[94mfor#x1B[39;49;00m metrics_data #x1B[95min#x1B[39;49;00m failed_metrics_data#x1B[90m#x1B[39;49;00m
+            ]#x1B[90m#x1B[39;49;00m
+            labels_by_classifier: Dict[#x1B[96mstr#x1B[39;49;00m, List[#x1B[96mstr#x1B[39;49;00m]] = {}#x1B[90m#x1B[39;49;00m
+            #x1B[94mfor#x1B[39;49;00m classification #x1B[95min#x1B[39;49;00m test_result.classifications #x1B[95mor#x1B[39;49;00m []:#x1B[90m#x1B[39;49;00m
+                labels_by_classifier.setdefault(classification.name, []).append(#x1B[90m#x1B[39;49;00m
+                    #x1B[96mstr#x1B[39;49;00m(classification.label)#x1B[90m#x1B[39;49;00m
+                )#x1B[90m#x1B[39;49;00m
+            reported = #x1B[96mset#x1B[39;49;00m()#x1B[90m#x1B[39;49;00m
+            #x1B[94mfor#x1B[39;49;00m classification #x1B[95min#x1B[39;49;00m failed_classifications:#x1B[90m#x1B[39;49;00m
+                #x1B[94mif#x1B[39;49;00m classification.name #x1B[95min#x1B[39;49;00m reported:#x1B[90m#x1B[39;49;00m
+                    #x1B[94mcontinue#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                reported.add(classification.name)#x1B[90m#x1B[39;49;00m
+                failed_parts.append(#x1B[90m#x1B[39;49;00m
+                    #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.name#x1B[33m}#x1B[39;49;00m#x1B[33m (label: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00m#x1B[33m'#x1B[39;49;00m#x1B[33m, #x1B[39;49;00m#x1B[33m'#x1B[39;49;00m.join(labels_by_classifier[classification.name])#x1B[33m}#x1B[39;49;00m#x1B[33m, expected: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.expected_label#x1B[33m}#x1B[39;49;00m#x1B[33m, error: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.error#x1B[33m}#x1B[39;49;00m#x1B[33m, reason: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.reason#x1B[33m}#x1B[39;49;00m#x1B[33m)#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                )#x1B[90m#x1B[39;49;00m
+            failed_metrics_str = #x1B[33m"#x1B[39;49;00m#x1B[33m, #x1B[39;49;00m#x1B[33m"#x1B[39;49;00m.join(failed_parts)#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m failed_metrics_data #x1B[95mand#x1B[39;49;00m failed_classifications:#x1B[90m#x1B[39;49;00m
+                subject = #x1B[33m"#x1B[39;49;00m#x1B[33mMetrics and classifiers#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[94melif#x1B[39;49;00m failed_classifications:#x1B[90m#x1B[39;49;00m
+                subject = #x1B[33m"#x1B[39;49;00m#x1B[33mClassifiers#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                subject = #x1B[33m"#x1B[39;49;00m#x1B[33mMetrics#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m test_case #x1B[95mis#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m #x1B[95mand#x1B[39;49;00m test_case.flaky:#x1B[90m#x1B[39;49;00m
+                #x1B[90m# Flaky test cases don't block CI: warn (shows up in pytest's#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                #x1B[90m# warnings summary) but don't raise#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                warnings.warn(#x1B[90m#x1B[39;49;00m
+                    #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33mFlaky test case failed (no assertion raised): #x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                    #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00msubject#x1B[33m}#x1B[39;49;00m#x1B[33m: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mfailed_metrics_str#x1B[33m}#x1B[39;49;00m#x1B[33m failed.#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                )#x1B[90m#x1B[39;49;00m
+            #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+&gt;               #x1B[94mraise#x1B[39;49;00m #x1B[96mAssertionError#x1B[39;49;00m(#x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00msubject#x1B[33m}#x1B[39;49;00m#x1B[33m: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mfailed_metrics_str#x1B[33m}#x1B[39;49;00m#x1B[33m failed.#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m)#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31mE               AssertionError: Metrics: Answer Relevancy (score: 0.6, threshold: 0.7, strict: False, error: None, reason: The score is 0.60 because the response includes irrelevant suggestions about visiting the IT Help Desk, which do not directly address setting up MFA or accessing the account remotely. However, it does provide a relevant solution by mentioning the need for backup codes.) failed.#x1B[0m
+
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/deepeval/evaluate/evaluate.py#x1B[0m:218: AssertionError</failure></testcase><testcase classname="test_askit_eval" name="test_answer[G13]" time="9.680"><failure message="AssertionError: Metrics: Answer Relevancy (score: 0.0, threshold: 0.7, strict: False, error: None, reason: The score is 0.00 because the response does not contain any irrelevant statements that could detract from addressing the query about the duration graduates keep their email accounts. However, the answer is missing, which is why the score is not higher.), Faithfulness (score: 0.0, threshold: 0.7, strict: False, error: None, reason: The score is 0.00 because the actual output incorrectly stat...&#10;[truncated; full report in element text]">case = {'id': 'G13', 'question': 'How long do graduates keep their email account?', 'reference_answer': 'Graduates keep their email for 180 days after graduation; then the account is closed.'}
+
+    #x1B[0m#x1B[37m@pytest#x1B[39;49;00m.mark.parametrize(#x1B[33m"#x1B[39;49;00m#x1B[33mcase#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m, CASES, ids=[c[#x1B[33m"#x1B[39;49;00m#x1B[33mid#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m] #x1B[94mfor#x1B[39;49;00m c #x1B[95min#x1B[39;49;00m CASES])#x1B[90m#x1B[39;49;00m
+    #x1B[94mdef#x1B[39;49;00m#x1B[90m #x1B[39;49;00m#x1B[92mtest_answer#x1B[39;49;00m(case):#x1B[90m#x1B[39;49;00m
+        d = requests.post(APP, json={#x1B[33m"#x1B[39;49;00m#x1B[33mmessage#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m: case[#x1B[33m"#x1B[39;49;00m#x1B[33mquestion#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m]}, timeout=#x1B[94m300#x1B[39;49;00m).json()#x1B[90m#x1B[39;49;00m
+        tc = LLMTestCase(#x1B[96minput#x1B[39;49;00m=case[#x1B[33m"#x1B[39;49;00m#x1B[33mquestion#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m], actual_output=d[#x1B[33m"#x1B[39;49;00m#x1B[33manswer#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m], expected_output=case[#x1B[33m"#x1B[39;49;00m#x1B[33mreference_answer#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m],#x1B[90m#x1B[39;49;00m
+                         retrieval_context=d[#x1B[33m"#x1B[39;49;00m#x1B[33mcontexts#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m])#x1B[90m#x1B[39;49;00m
+&gt;       assert_test(tc, [AnswerRelevancyMetric(threshold=#x1B[94m0.7#x1B[39;49;00m, model=JUDGE, async_mode=#x1B[94mFalse#x1B[39;49;00m),#x1B[90m#x1B[39;49;00m
+                         FaithfulnessMetric(threshold=#x1B[94m0.7#x1B[39;49;00m, model=JUDGE, async_mode=#x1B[94mFalse#x1B[39;49;00m)])#x1B[90m#x1B[39;49;00m
+
+#x1B[1m#x1B[31mtest_askit_eval.py#x1B[0m:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+test_case = LLMTestCase(input='How long do graduates keep their email account?', actual_output='According to the help desk article...resources_called=None, mcp_prompts_called=None, custom_column_key_values=None, expectations=None, expected_labels=None)
+metrics = [&lt;deepeval.metrics.answer_relevancy.answer_relevancy.AnswerRelevancyMetric object at 0xe6e5377b1d60&gt;, &lt;deepeval.metrics.faithfulness.faithfulness.FaithfulnessMetric object at 0xe6e5377b10a0&gt;]
+golden = None, run_async = True, classifiers = None
+
+    #x1B[0m#x1B[94mdef#x1B[39;49;00m#x1B[90m #x1B[39;49;00m#x1B[92massert_test#x1B[39;49;00m(#x1B[90m#x1B[39;49;00m
+        test_case: Optional[Union[LLMTestCase, ConversationalTestCase]] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        metrics: Optional[#x1B[90m#x1B[39;49;00m
+            Union[#x1B[90m#x1B[39;49;00m
+                List[BaseMetric],#x1B[90m#x1B[39;49;00m
+                List[BaseConversationalMetric],#x1B[90m#x1B[39;49;00m
+            ]#x1B[90m#x1B[39;49;00m
+        ] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        golden: Optional[Golden] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        run_async: #x1B[96mbool#x1B[39;49;00m = #x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        classifiers: Optional[List[BaseClassifier]] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+    ):#x1B[90m#x1B[39;49;00m
+        validate_assert_test_inputs(#x1B[90m#x1B[39;49;00m
+            golden=golden,#x1B[90m#x1B[39;49;00m
+            test_case=test_case,#x1B[90m#x1B[39;49;00m
+            metrics=metrics,#x1B[90m#x1B[39;49;00m
+            classifiers=classifiers,#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+        #x1B[94mif#x1B[39;49;00m classifiers:#x1B[90m#x1B[39;49;00m
+            validate_classifiers(#x1B[90m#x1B[39;49;00m
+                [test_case] #x1B[94mif#x1B[39;49;00m test_case #x1B[95mis#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m #x1B[94melse#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m, classifiers#x1B[90m#x1B[39;49;00m
+            )#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        async_config = AsyncConfig(throttle_value=#x1B[94m0#x1B[39;49;00m, max_concurrent=#x1B[94m100#x1B[39;49;00m)#x1B[90m#x1B[39;49;00m
+        display_config = DisplayConfig(#x1B[90m#x1B[39;49;00m
+            verbose_mode=should_verbose_print(), show_indicator=#x1B[94mTrue#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+        error_config = ErrorConfig(#x1B[90m#x1B[39;49;00m
+            ignore_errors=should_ignore_errors(),#x1B[90m#x1B[39;49;00m
+            skip_on_missing_params=should_skip_on_missing_params(),#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+        cache_config = CacheConfig(#x1B[90m#x1B[39;49;00m
+            write_cache=get_is_running_deepeval(), use_cache=should_use_cache()#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        #x1B[94mif#x1B[39;49;00m golden #x1B[95mand#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m test_case:#x1B[90m#x1B[39;49;00m
+            #x1B[90m# Trace-scoped assert_test: read the active trace set by the plugin.#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            test_result = _assert_test_from_current_trace(#x1B[90m#x1B[39;49;00m
+                golden=golden,#x1B[90m#x1B[39;49;00m
+                metrics=metrics,#x1B[90m#x1B[39;49;00m
+                error_config=error_config,#x1B[90m#x1B[39;49;00m
+                display_config=display_config,#x1B[90m#x1B[39;49;00m
+            )#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        #x1B[94melif#x1B[39;49;00m test_case #x1B[95mand#x1B[39;49;00m (metrics #x1B[95mor#x1B[39;49;00m classifiers #x1B[95mor#x1B[39;49;00m test_case.expectations):#x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m metrics #x1B[95mand#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m test_case.expectations:#x1B[90m#x1B[39;49;00m
+                check_at_least_one_metric_has_threshold(metrics)#x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m run_async:#x1B[90m#x1B[39;49;00m
+                loop = get_or_create_event_loop()#x1B[90m#x1B[39;49;00m
+                test_result = loop.run_until_complete(#x1B[90m#x1B[39;49;00m
+                    a_execute_test_cases(#x1B[90m#x1B[39;49;00m
+                        [test_case],#x1B[90m#x1B[39;49;00m
+                        metrics #x1B[95mor#x1B[39;49;00m [],#x1B[90m#x1B[39;49;00m
+                        error_config=error_config,#x1B[90m#x1B[39;49;00m
+                        display_config=display_config,#x1B[90m#x1B[39;49;00m
+                        async_config=async_config,#x1B[90m#x1B[39;49;00m
+                        cache_config=cache_config,#x1B[90m#x1B[39;49;00m
+                        identifier=get_identifier(),#x1B[90m#x1B[39;49;00m
+                        _use_bar_indicator=#x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                        _is_assert_test=#x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                        classifiers=classifiers,#x1B[90m#x1B[39;49;00m
+                    )#x1B[90m#x1B[39;49;00m
+                )[#x1B[94m0#x1B[39;49;00m]#x1B[90m#x1B[39;49;00m
+            #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                test_result = execute_test_cases(#x1B[90m#x1B[39;49;00m
+                    [test_case],#x1B[90m#x1B[39;49;00m
+                    metrics #x1B[95mor#x1B[39;49;00m [],#x1B[90m#x1B[39;49;00m
+                    error_config=error_config,#x1B[90m#x1B[39;49;00m
+                    display_config=display_config,#x1B[90m#x1B[39;49;00m
+                    cache_config=cache_config,#x1B[90m#x1B[39;49;00m
+                    identifier=get_identifier(),#x1B[90m#x1B[39;49;00m
+                    _use_bar_indicator=#x1B[94mFalse#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                    _is_assert_test=#x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                    classifiers=classifiers,#x1B[90m#x1B[39;49;00m
+                )[#x1B[94m0#x1B[39;49;00m]#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        #x1B[90m# `success is None` means nothing produced a verdict (e.g. classifiers with#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+        #x1B[90m# no expected labels); that is not a failure.#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+        #x1B[94mif#x1B[39;49;00m test_result.success #x1B[95mis#x1B[39;49;00m #x1B[94mFalse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+            failed_metrics_data: List[MetricData] = []#x1B[90m#x1B[39;49;00m
+            #x1B[90m# even for conversations, test_result right now is just the#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[90m# result for the last message#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[94mfor#x1B[39;49;00m metric_data #x1B[95min#x1B[39;49;00m test_result.metrics_data #x1B[95mor#x1B[39;49;00m []:#x1B[90m#x1B[39;49;00m
+                #x1B[94mif#x1B[39;49;00m metric_data.error #x1B[95mis#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                    failed_metrics_data.append(metric_data)#x1B[90m#x1B[39;49;00m
+                #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                    #x1B[90m# This try block is for user defined custom metrics,#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                    #x1B[90m# which might not handle the score == undefined case elegantly#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                    #x1B[94mtry#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                        #x1B[94mif#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m metric_data.success:#x1B[90m#x1B[39;49;00m
+                            failed_metrics_data.append(metric_data)#x1B[90m#x1B[39;49;00m
+                    #x1B[94mexcept#x1B[39;49;00m #x1B[96mException#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                        failed_metrics_data.append(metric_data)#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            failed_classifications: List[Classification] = [#x1B[90m#x1B[39;49;00m
+                classification#x1B[90m#x1B[39;49;00m
+                #x1B[94mfor#x1B[39;49;00m classification #x1B[95min#x1B[39;49;00m test_result.classifications #x1B[95mor#x1B[39;49;00m []#x1B[90m#x1B[39;49;00m
+                #x1B[94mif#x1B[39;49;00m classification.success #x1B[95mis#x1B[39;49;00m #x1B[94mFalse#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            ]#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            failed_parts = [#x1B[90m#x1B[39;49;00m
+                #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.name#x1B[33m}#x1B[39;49;00m#x1B[33m (score: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.score#x1B[33m}#x1B[39;49;00m#x1B[33m, threshold: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.threshold#x1B[33m}#x1B[39;49;00m#x1B[33m, strict: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.strict_mode#x1B[33m}#x1B[39;49;00m#x1B[33m, error: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.error#x1B[33m}#x1B[39;49;00m#x1B[33m, reason: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.reason#x1B[33m}#x1B[39;49;00m#x1B[33m)#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                #x1B[94mfor#x1B[39;49;00m metrics_data #x1B[95min#x1B[39;49;00m failed_metrics_data#x1B[90m#x1B[39;49;00m
+            ]#x1B[90m#x1B[39;49;00m
+            labels_by_classifier: Dict[#x1B[96mstr#x1B[39;49;00m, List[#x1B[96mstr#x1B[39;49;00m]] = {}#x1B[90m#x1B[39;49;00m
+            #x1B[94mfor#x1B[39;49;00m classification #x1B[95min#x1B[39;49;00m test_result.classifications #x1B[95mor#x1B[39;49;00m []:#x1B[90m#x1B[39;49;00m
+                labels_by_classifier.setdefault(classification.name, []).append(#x1B[90m#x1B[39;49;00m
+                    #x1B[96mstr#x1B[39;49;00m(classification.label)#x1B[90m#x1B[39;49;00m
+                )#x1B[90m#x1B[39;49;00m
+            reported = #x1B[96mset#x1B[39;49;00m()#x1B[90m#x1B[39;49;00m
+            #x1B[94mfor#x1B[39;49;00m classification #x1B[95min#x1B[39;49;00m failed_classifications:#x1B[90m#x1B[39;49;00m
+                #x1B[94mif#x1B[39;49;00m classification.name #x1B[95min#x1B[39;49;00m reported:#x1B[90m#x1B[39;49;00m
+                    #x1B[94mcontinue#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                reported.add(classification.name)#x1B[90m#x1B[39;49;00m
+                failed_parts.append(#x1B[90m#x1B[39;49;00m
+                    #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.name#x1B[33m}#x1B[39;49;00m#x1B[33m (label: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00m#x1B[33m'#x1B[39;49;00m#x1B[33m, #x1B[39;49;00m#x1B[33m'#x1B[39;49;00m.join(labels_by_classifier[classification.name])#x1B[33m}#x1B[39;49;00m#x1B[33m, expected: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.expected_label#x1B[33m}#x1B[39;49;00m#x1B[33m, error: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.error#x1B[33m}#x1B[39;49;00m#x1B[33m, reason: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.reason#x1B[33m}#x1B[39;49;00m#x1B[33m)#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                )#x1B[90m#x1B[39;49;00m
+            failed_metrics_str = #x1B[33m"#x1B[39;49;00m#x1B[33m, #x1B[39;49;00m#x1B[33m"#x1B[39;49;00m.join(failed_parts)#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m failed_metrics_data #x1B[95mand#x1B[39;49;00m failed_classifications:#x1B[90m#x1B[39;49;00m
+                subject = #x1B[33m"#x1B[39;49;00m#x1B[33mMetrics and classifiers#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[94melif#x1B[39;49;00m failed_classifications:#x1B[90m#x1B[39;49;00m
+                subject = #x1B[33m"#x1B[39;49;00m#x1B[33mClassifiers#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                subject = #x1B[33m"#x1B[39;49;00m#x1B[33mMetrics#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m test_case #x1B[95mis#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m #x1B[95mand#x1B[39;49;00m test_case.flaky:#x1B[90m#x1B[39;49;00m
+                #x1B[90m# Flaky test cases don't block CI: warn (shows up in pytest's#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                #x1B[90m# warnings summary) but don't raise#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                warnings.warn(#x1B[90m#x1B[39;49;00m
+                    #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33mFlaky test case failed (no assertion raised): #x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                    #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00msubject#x1B[33m}#x1B[39;49;00m#x1B[33m: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mfailed_metrics_str#x1B[33m}#x1B[39;49;00m#x1B[33m failed.#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                )#x1B[90m#x1B[39;49;00m
+            #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+&gt;               #x1B[94mraise#x1B[39;49;00m #x1B[96mAssertionError#x1B[39;49;00m(#x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00msubject#x1B[33m}#x1B[39;49;00m#x1B[33m: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mfailed_metrics_str#x1B[33m}#x1B[39;49;00m#x1B[33m failed.#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m)#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31mE               AssertionError: Metrics: Answer Relevancy (score: 0.0, threshold: 0.7, strict: False, error: None, reason: The score is 0.00 because the response does not contain any irrelevant statements that could detract from addressing the query about the duration graduates keep their email accounts. However, the answer is missing, which is why the score is not higher.), Faithfulness (score: 0.0, threshold: 0.7, strict: False, error: None, reason: The score is 0.00 because the actual output incorrectly states that graduates keep their email accounts for 180 days after graduation, directly contradicting the retrieval context which specifies that accounts are closed 180 days after graduation.) failed.#x1B[0m
+
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/deepeval/evaluate/evaluate.py#x1B[0m:218: AssertionError</failure></testcase><testcase classname="test_askit_eval" name="test_answer[G20]" time="16.361"><failure message="AssertionError: Metrics: Faithfulness (score: 0.6666666666666666, threshold: 0.7, strict: False, error: None, reason: The score is 0.67 because the actual output incorrectly states the IT Help Desk extension as 4357 for external calls, whereas the retrieval context provides the correct number as 555-0142-4357.) failed.">case = {'id': 'G20', 'question': 'Where is the IT Help Desk and what is its phone extension?', 'reference_answer': 'Library first floor, room L-104; extension 4357.'}
+
+    #x1B[0m#x1B[37m@pytest#x1B[39;49;00m.mark.parametrize(#x1B[33m"#x1B[39;49;00m#x1B[33mcase#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m, CASES, ids=[c[#x1B[33m"#x1B[39;49;00m#x1B[33mid#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m] #x1B[94mfor#x1B[39;49;00m c #x1B[95min#x1B[39;49;00m CASES])#x1B[90m#x1B[39;49;00m
+    #x1B[94mdef#x1B[39;49;00m#x1B[90m #x1B[39;49;00m#x1B[92mtest_answer#x1B[39;49;00m(case):#x1B[90m#x1B[39;49;00m
+        d = requests.post(APP, json={#x1B[33m"#x1B[39;49;00m#x1B[33mmessage#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m: case[#x1B[33m"#x1B[39;49;00m#x1B[33mquestion#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m]}, timeout=#x1B[94m300#x1B[39;49;00m).json()#x1B[90m#x1B[39;49;00m
+        tc = LLMTestCase(#x1B[96minput#x1B[39;49;00m=case[#x1B[33m"#x1B[39;49;00m#x1B[33mquestion#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m], actual_output=d[#x1B[33m"#x1B[39;49;00m#x1B[33manswer#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m], expected_output=case[#x1B[33m"#x1B[39;49;00m#x1B[33mreference_answer#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m],#x1B[90m#x1B[39;49;00m
+                         retrieval_context=d[#x1B[33m"#x1B[39;49;00m#x1B[33mcontexts#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m])#x1B[90m#x1B[39;49;00m
+&gt;       assert_test(tc, [AnswerRelevancyMetric(threshold=#x1B[94m0.7#x1B[39;49;00m, model=JUDGE, async_mode=#x1B[94mFalse#x1B[39;49;00m),#x1B[90m#x1B[39;49;00m
+                         FaithfulnessMetric(threshold=#x1B[94m0.7#x1B[39;49;00m, model=JUDGE, async_mode=#x1B[94mFalse#x1B[39;49;00m)])#x1B[90m#x1B[39;49;00m
+
+#x1B[1m#x1B[31mtest_askit_eval.py#x1B[0m:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+test_case = LLMTestCase(input='Where is the IT Help Desk and what is its phone extension?', actual_output='The IT Help Desk is loc...resources_called=None, mcp_prompts_called=None, custom_column_key_values=None, expectations=None, expected_labels=None)
+metrics = [&lt;deepeval.metrics.answer_relevancy.answer_relevancy.AnswerRelevancyMetric object at 0xe6e5377c9e50&gt;, &lt;deepeval.metrics.faithfulness.faithfulness.FaithfulnessMetric object at 0xe6e5377ca990&gt;]
+golden = None, run_async = True, classifiers = None
+
+    #x1B[0m#x1B[94mdef#x1B[39;49;00m#x1B[90m #x1B[39;49;00m#x1B[92massert_test#x1B[39;49;00m(#x1B[90m#x1B[39;49;00m
+        test_case: Optional[Union[LLMTestCase, ConversationalTestCase]] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        metrics: Optional[#x1B[90m#x1B[39;49;00m
+            Union[#x1B[90m#x1B[39;49;00m
+                List[BaseMetric],#x1B[90m#x1B[39;49;00m
+                List[BaseConversationalMetric],#x1B[90m#x1B[39;49;00m
+            ]#x1B[90m#x1B[39;49;00m
+        ] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        golden: Optional[Golden] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        run_async: #x1B[96mbool#x1B[39;49;00m = #x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+        classifiers: Optional[List[BaseClassifier]] = #x1B[94mNone#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+    ):#x1B[90m#x1B[39;49;00m
+        validate_assert_test_inputs(#x1B[90m#x1B[39;49;00m
+            golden=golden,#x1B[90m#x1B[39;49;00m
+            test_case=test_case,#x1B[90m#x1B[39;49;00m
+            metrics=metrics,#x1B[90m#x1B[39;49;00m
+            classifiers=classifiers,#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+        #x1B[94mif#x1B[39;49;00m classifiers:#x1B[90m#x1B[39;49;00m
+            validate_classifiers(#x1B[90m#x1B[39;49;00m
+                [test_case] #x1B[94mif#x1B[39;49;00m test_case #x1B[95mis#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m #x1B[94melse#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m, classifiers#x1B[90m#x1B[39;49;00m
+            )#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        async_config = AsyncConfig(throttle_value=#x1B[94m0#x1B[39;49;00m, max_concurrent=#x1B[94m100#x1B[39;49;00m)#x1B[90m#x1B[39;49;00m
+        display_config = DisplayConfig(#x1B[90m#x1B[39;49;00m
+            verbose_mode=should_verbose_print(), show_indicator=#x1B[94mTrue#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+        error_config = ErrorConfig(#x1B[90m#x1B[39;49;00m
+            ignore_errors=should_ignore_errors(),#x1B[90m#x1B[39;49;00m
+            skip_on_missing_params=should_skip_on_missing_params(),#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+        cache_config = CacheConfig(#x1B[90m#x1B[39;49;00m
+            write_cache=get_is_running_deepeval(), use_cache=should_use_cache()#x1B[90m#x1B[39;49;00m
+        )#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        #x1B[94mif#x1B[39;49;00m golden #x1B[95mand#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m test_case:#x1B[90m#x1B[39;49;00m
+            #x1B[90m# Trace-scoped assert_test: read the active trace set by the plugin.#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            test_result = _assert_test_from_current_trace(#x1B[90m#x1B[39;49;00m
+                golden=golden,#x1B[90m#x1B[39;49;00m
+                metrics=metrics,#x1B[90m#x1B[39;49;00m
+                error_config=error_config,#x1B[90m#x1B[39;49;00m
+                display_config=display_config,#x1B[90m#x1B[39;49;00m
+            )#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        #x1B[94melif#x1B[39;49;00m test_case #x1B[95mand#x1B[39;49;00m (metrics #x1B[95mor#x1B[39;49;00m classifiers #x1B[95mor#x1B[39;49;00m test_case.expectations):#x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m metrics #x1B[95mand#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m test_case.expectations:#x1B[90m#x1B[39;49;00m
+                check_at_least_one_metric_has_threshold(metrics)#x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m run_async:#x1B[90m#x1B[39;49;00m
+                loop = get_or_create_event_loop()#x1B[90m#x1B[39;49;00m
+                test_result = loop.run_until_complete(#x1B[90m#x1B[39;49;00m
+                    a_execute_test_cases(#x1B[90m#x1B[39;49;00m
+                        [test_case],#x1B[90m#x1B[39;49;00m
+                        metrics #x1B[95mor#x1B[39;49;00m [],#x1B[90m#x1B[39;49;00m
+                        error_config=error_config,#x1B[90m#x1B[39;49;00m
+                        display_config=display_config,#x1B[90m#x1B[39;49;00m
+                        async_config=async_config,#x1B[90m#x1B[39;49;00m
+                        cache_config=cache_config,#x1B[90m#x1B[39;49;00m
+                        identifier=get_identifier(),#x1B[90m#x1B[39;49;00m
+                        _use_bar_indicator=#x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                        _is_assert_test=#x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                        classifiers=classifiers,#x1B[90m#x1B[39;49;00m
+                    )#x1B[90m#x1B[39;49;00m
+                )[#x1B[94m0#x1B[39;49;00m]#x1B[90m#x1B[39;49;00m
+            #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                test_result = execute_test_cases(#x1B[90m#x1B[39;49;00m
+                    [test_case],#x1B[90m#x1B[39;49;00m
+                    metrics #x1B[95mor#x1B[39;49;00m [],#x1B[90m#x1B[39;49;00m
+                    error_config=error_config,#x1B[90m#x1B[39;49;00m
+                    display_config=display_config,#x1B[90m#x1B[39;49;00m
+                    cache_config=cache_config,#x1B[90m#x1B[39;49;00m
+                    identifier=get_identifier(),#x1B[90m#x1B[39;49;00m
+                    _use_bar_indicator=#x1B[94mFalse#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                    _is_assert_test=#x1B[94mTrue#x1B[39;49;00m,#x1B[90m#x1B[39;49;00m
+                    classifiers=classifiers,#x1B[90m#x1B[39;49;00m
+                )[#x1B[94m0#x1B[39;49;00m]#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+        #x1B[90m# `success is None` means nothing produced a verdict (e.g. classifiers with#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+        #x1B[90m# no expected labels); that is not a failure.#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+        #x1B[94mif#x1B[39;49;00m test_result.success #x1B[95mis#x1B[39;49;00m #x1B[94mFalse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+            failed_metrics_data: List[MetricData] = []#x1B[90m#x1B[39;49;00m
+            #x1B[90m# even for conversations, test_result right now is just the#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[90m# result for the last message#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[94mfor#x1B[39;49;00m metric_data #x1B[95min#x1B[39;49;00m test_result.metrics_data #x1B[95mor#x1B[39;49;00m []:#x1B[90m#x1B[39;49;00m
+                #x1B[94mif#x1B[39;49;00m metric_data.error #x1B[95mis#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                    failed_metrics_data.append(metric_data)#x1B[90m#x1B[39;49;00m
+                #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                    #x1B[90m# This try block is for user defined custom metrics,#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                    #x1B[90m# which might not handle the score == undefined case elegantly#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                    #x1B[94mtry#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                        #x1B[94mif#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m metric_data.success:#x1B[90m#x1B[39;49;00m
+                            failed_metrics_data.append(metric_data)#x1B[90m#x1B[39;49;00m
+                    #x1B[94mexcept#x1B[39;49;00m #x1B[96mException#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                        failed_metrics_data.append(metric_data)#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            failed_classifications: List[Classification] = [#x1B[90m#x1B[39;49;00m
+                classification#x1B[90m#x1B[39;49;00m
+                #x1B[94mfor#x1B[39;49;00m classification #x1B[95min#x1B[39;49;00m test_result.classifications #x1B[95mor#x1B[39;49;00m []#x1B[90m#x1B[39;49;00m
+                #x1B[94mif#x1B[39;49;00m classification.success #x1B[95mis#x1B[39;49;00m #x1B[94mFalse#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            ]#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            failed_parts = [#x1B[90m#x1B[39;49;00m
+                #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.name#x1B[33m}#x1B[39;49;00m#x1B[33m (score: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.score#x1B[33m}#x1B[39;49;00m#x1B[33m, threshold: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.threshold#x1B[33m}#x1B[39;49;00m#x1B[33m, strict: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.strict_mode#x1B[33m}#x1B[39;49;00m#x1B[33m, error: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.error#x1B[33m}#x1B[39;49;00m#x1B[33m, reason: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mmetrics_data.reason#x1B[33m}#x1B[39;49;00m#x1B[33m)#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                #x1B[94mfor#x1B[39;49;00m metrics_data #x1B[95min#x1B[39;49;00m failed_metrics_data#x1B[90m#x1B[39;49;00m
+            ]#x1B[90m#x1B[39;49;00m
+            labels_by_classifier: Dict[#x1B[96mstr#x1B[39;49;00m, List[#x1B[96mstr#x1B[39;49;00m]] = {}#x1B[90m#x1B[39;49;00m
+            #x1B[94mfor#x1B[39;49;00m classification #x1B[95min#x1B[39;49;00m test_result.classifications #x1B[95mor#x1B[39;49;00m []:#x1B[90m#x1B[39;49;00m
+                labels_by_classifier.setdefault(classification.name, []).append(#x1B[90m#x1B[39;49;00m
+                    #x1B[96mstr#x1B[39;49;00m(classification.label)#x1B[90m#x1B[39;49;00m
+                )#x1B[90m#x1B[39;49;00m
+            reported = #x1B[96mset#x1B[39;49;00m()#x1B[90m#x1B[39;49;00m
+            #x1B[94mfor#x1B[39;49;00m classification #x1B[95min#x1B[39;49;00m failed_classifications:#x1B[90m#x1B[39;49;00m
+                #x1B[94mif#x1B[39;49;00m classification.name #x1B[95min#x1B[39;49;00m reported:#x1B[90m#x1B[39;49;00m
+                    #x1B[94mcontinue#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                reported.add(classification.name)#x1B[90m#x1B[39;49;00m
+                failed_parts.append(#x1B[90m#x1B[39;49;00m
+                    #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.name#x1B[33m}#x1B[39;49;00m#x1B[33m (label: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00m#x1B[33m'#x1B[39;49;00m#x1B[33m, #x1B[39;49;00m#x1B[33m'#x1B[39;49;00m.join(labels_by_classifier[classification.name])#x1B[33m}#x1B[39;49;00m#x1B[33m, expected: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.expected_label#x1B[33m}#x1B[39;49;00m#x1B[33m, error: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.error#x1B[33m}#x1B[39;49;00m#x1B[33m, reason: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mclassification.reason#x1B[33m}#x1B[39;49;00m#x1B[33m)#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                )#x1B[90m#x1B[39;49;00m
+            failed_metrics_str = #x1B[33m"#x1B[39;49;00m#x1B[33m, #x1B[39;49;00m#x1B[33m"#x1B[39;49;00m.join(failed_parts)#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m failed_metrics_data #x1B[95mand#x1B[39;49;00m failed_classifications:#x1B[90m#x1B[39;49;00m
+                subject = #x1B[33m"#x1B[39;49;00m#x1B[33mMetrics and classifiers#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[94melif#x1B[39;49;00m failed_classifications:#x1B[90m#x1B[39;49;00m
+                subject = #x1B[33m"#x1B[39;49;00m#x1B[33mClassifiers#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+            #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+                subject = #x1B[33m"#x1B[39;49;00m#x1B[33mMetrics#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+    #x1B[90m#x1B[39;49;00m
+            #x1B[94mif#x1B[39;49;00m test_case #x1B[95mis#x1B[39;49;00m #x1B[95mnot#x1B[39;49;00m #x1B[94mNone#x1B[39;49;00m #x1B[95mand#x1B[39;49;00m test_case.flaky:#x1B[90m#x1B[39;49;00m
+                #x1B[90m# Flaky test cases don't block CI: warn (shows up in pytest's#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                #x1B[90m# warnings summary) but don't raise#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                warnings.warn(#x1B[90m#x1B[39;49;00m
+                    #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33mFlaky test case failed (no assertion raised): #x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                    #x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00msubject#x1B[33m}#x1B[39;49;00m#x1B[33m: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mfailed_metrics_str#x1B[33m}#x1B[39;49;00m#x1B[33m failed.#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+                )#x1B[90m#x1B[39;49;00m
+            #x1B[94melse#x1B[39;49;00m:#x1B[90m#x1B[39;49;00m
+&gt;               #x1B[94mraise#x1B[39;49;00m #x1B[96mAssertionError#x1B[39;49;00m(#x1B[33mf#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m#x1B[33m{#x1B[39;49;00msubject#x1B[33m}#x1B[39;49;00m#x1B[33m: #x1B[39;49;00m#x1B[33m{#x1B[39;49;00mfailed_metrics_str#x1B[33m}#x1B[39;49;00m#x1B[33m failed.#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m)#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31mE               AssertionError: Metrics: Faithfulness (score: 0.6666666666666666, threshold: 0.7, strict: False, error: None, reason: The score is 0.67 because the actual output incorrectly states the IT Help Desk extension as 4357 for external calls, whereas the retrieval context provides the correct number as 555-0142-4357.) failed.#x1B[0m
+
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/deepeval/evaluate/evaluate.py#x1B[0m:218: AssertionError</failure></testcase><testcase classname="test_askit_eval" name="test_answer[G26]" time="15.147" /></testsuite></testsuites>

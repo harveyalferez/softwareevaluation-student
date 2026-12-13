@@ -1,0 +1,6 @@
+# CPTE 343: move ClickHouse's native port off 9000 (used by SonarQube in Milestone 3)
+services:
+  clickhouse:
+    ports: !override
+      - 127.0.0.1:8123:8123
+      - 127.0.0.1:19000:9000

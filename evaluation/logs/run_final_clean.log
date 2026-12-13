@@ -1,0 +1,14 @@
+wrote /home/harvey/Projects/softwareevaluation/notebooks/05_Milestone5_AI_Quality_and_Model_Licenses.ipynb 39 cells
+wrote /home/harvey/Projects/softwareevaluation/notebooks/06_Milestone6_Tracing_and_First_Eval_Suite.ipynb 36 cells
+wrote /home/harvey/Projects/softwareevaluation/notebooks/07_Milestone7_LLM_Evaluation_Judge_Hallucination_Cost_Latency.ipynb 32 cells
+wrote /home/harvey/Projects/softwareevaluation/notebooks/08_Milestone8_Red_Teaming_and_Final_Report.ipynb 27 cells
+--- resetting the final-exam evidence (Langfuse data and the midterm results are kept)
+=== 2026-12-11 09:52:28 executing 05_Milestone5_AI_Quality_and_Model_Licenses.ipynb
+=== OK   05_Milestone5_AI_Quality_and_Model_Licenses.ipynb (194s)
+=== 2026-12-11 09:55:42 executing 06_Milestone6_Tracing_and_First_Eval_Suite.ipynb
+=== OK   06_Milestone6_Tracing_and_First_Eval_Suite.ipynb (1021s)
+=== 2026-12-11 10:12:43 executing 07_Milestone7_LLM_Evaluation_Judge_Hallucination_Cost_Latency.ipynb
+=== OK   07_Milestone7_LLM_Evaluation_Judge_Hallucination_Cost_Latency.ipynb (652s)
+=== 2026-12-11 10:23:35 executing 08_Milestone8_Red_Teaming_and_Final_Report.ipynb
+=== OK   08_Milestone8_Red_Teaming_and_Final_Report.ipynb (354s)
+=== final notebooks executed Fri Dec 11 10:29:29 AM EST 2026

@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-10T16:37:32",
+  "application": {
+    "name": "Memos",
+    "version": "26.11.3",
+    "image": "neosmemo/memos:26.11.3",
+    "git_tag": "26.11.3",
+    "commit": "09a874553a767d0b627c430b896809cf4cf8c3e6",
+    "startup_seconds": 2.2
+  },
+  "machine": {
+    "os": "Linux-6.17.0-1021-nvidia-aarch64-with-glibc2.39",
+    "arch": "aarch64",
+    "cpus": 20
+  },
+  "tools": {
+    "docker": "Docker version 29.2.1, build a5c7197",
+    "python": "3.12.16",
+    "node": "v22.23.2",
+    "lighthouse": "13.8.0",
+    "playwright": "Version 1.65.3",
+    "ollama": "ollama version is 0.40.16",
+    "scancode": "ScanCode version: 33.0.0",
+    "k6": "k6 v2.4.0 (commit/dd9395906d, go1.27.3, linux/arm64)",
+    "trivy": "Version: 0.77.0",
+    "semgrep": "1.188.0",
+    "zap": "n/a",
+    "sonarqube": "SONAR_VERSION=26.12.0.136340"
+  },
+  "models": {
+    "text": "qwen2.5-coder:7b",
+    "vision": "qwen2.5vl:7b"
+  }
+}

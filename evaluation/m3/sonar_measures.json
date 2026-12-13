@@ -1,0 +1,23 @@
+{
+  "complexity": "21157",
+  "reliability_rating": "4.0",
+  "code_smells": "34",
+  "duplicated_lines_density": "6.6",
+  "ncloc_language_distribution": "css=331;docker=33;go=52916;js=120;ts=45358;web=79;xml=63",
+  "security_rating": "4.0",
+  "software_quality_security_issues": "3",
+  "sqale_debt_ratio": "0.0",
+  "security_hotspots": "0",
+  "sqale_index": "353",
+  "sqale_rating": "1.0",
+  "bugs": "16",
+  "software_quality_reliability_issues": "50",
+  "cognitive_complexity": "13652",
+  "ncloc": "98900",
+  "software_quality_maintainability_issues": "19",
+  "vulnerabilities": "3",
+  "reliability_rating (letter)": "D",
+  "security_rating (letter)": "D",
+  "sqale_rating (letter)": "A",
+  "quality gate": "OK"
+}

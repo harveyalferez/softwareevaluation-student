@@ -1,0 +1,10 @@
+- region "Notifications"
+- dialog "Search":
+  - heading "Search" [level=2]
+  - paragraph: Search Memos
+  - text: Memos
+  - group "Search mode":
+    - button "Text" [pressed]
+    - button "Expression"
+  - textbox "Search Memos"
+  - button "Search"

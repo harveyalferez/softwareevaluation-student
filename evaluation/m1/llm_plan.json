@@ -1,0 +1,114 @@
+{
+  "characteristics": [
+    {
+      "name": "Usability",
+      "weight": 0.3,
+      "rationale": "Usability is crucial for all personas, especially the student note-taker and older occasional user who may have limited digital skills.",
+      "criteria": [
+        {
+          "subcharacteristic": "Ease of use",
+          "metric": "Time to complete key tasks",
+          "tool": "Playwright"
+        },
+        {
+          "subcharacteristic": "Accessibility",
+          "metric": "Browser zoom compatibility",
+          "tool": "Lighthouse"
+        },
+        {
+          "subcharacteristic": "User interface",
+          "metric": "Satisfaction score",
+          "tool": "SUS questionnaire"
+        }
+      ]
+    },
+    {
+      "name": "Performance",
+      "weight": 0.2,
+      "rationale": "Performance is important for the developer/self-hoster who cares about speed and keyboard use.",
+      "criteria": [
+        {
+          "subcharacteristic": "Load time",
+          "metric": "Time to first byte",
+          "tool": "Lighthouse"
+        },
+        {
+          "subcharacteristic": "Responsiveness",
+          "metric": "Time to complete key tasks",
+          "tool": "Playwright"
+        },
+        {
+          "subcharacteristic": "API performance",
+          "metric": "Latency",
+          "tool": "k6"
+        }
+      ]
+    },
+    {
+      "name": "Security",
+      "weight": 0.2,
+      "rationale": "Security is essential for all users, especially the developer/self-hoster who installs Memos on a home server.",
+      "criteria": [
+        {
+          "subcharacteristic": "Vulnerabilities",
+          "metric": "Number of security issues",
+          "tool": "Trivy"
+        },
+        {
+          "subcharacteristic": "Authentication",
+          "metric": "Time to sign in",
+          "tool": "Playwright"
+        },
+        {
+          "subcharacteristic": "Data protection",
+          "metric": "Compliance with data protection regulations",
+          "tool": "OWASP ZAP"
+        }
+      ]
+    },
+    {
+      "name": "Reliability",
+      "weight": 0.15,
+      "rationale": "Reliability is important for all users, especially the student note-taker who uses the app several times a day.",
+      "criteria": [
+        {
+          "subcharacteristic": "Stability",
+          "metric": "Number of crashes",
+          "tool": "Playwright"
+        },
+        {
+          "subcharacteristic": "Availability",
+          "metric": "Uptime",
+          "tool": "k6"
+        },
+        {
+          "subcharacteristic": "Data integrity",
+          "metric": "Consistency of data",
+          "tool": "SonarQube"
+        }
+      ]
+    },
+    {
+      "name": "Maintainability",
+      "weight": 0.1,
+      "rationale": "Maintainability is important for the developer/self-hoster who installs Memos on a home server and may need to make changes to the code.",
+      "criteria": [
+        {
+          "subcharacteristic": "Code quality",
+          "metric": "Code coverage",
+          "tool": "SonarQube"
+        },
+        {
+          "subcharacteristic": "Documentation",
+          "metric": "Completeness of documentation",
+          "tool": "Semgrep"
+        },
+        {
+          "subcharacteristic": "Community support",
+          "metric": "Number of contributors",
+          "tool": "GitHub"
+        }
+      ]
+    }
+  ]
+}

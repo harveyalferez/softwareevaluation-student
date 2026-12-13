@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="4" skipped="0" tests="6" time="20.106" timestamp="2026-12-10T16:42:41.402510-05:00" hostname="spark-b6bb"><testcase classname="test_ai_generated_v2" name="test_ai1_save_button_enabled[chromium]" time="6.309"><failure message="AssertionError: Locator expected to be disabled&#10;Actual value: None&#10;Error: element(s) not found &#10;Call log:&#10;  - Expect &quot;to_be_disabled&quot; locator(&quot;article&quot;).filter(has_text=&quot;a589d732&quot;).get_by_role(&quot;button&quot;, name=&quot;Save&quot;) with timeout 5000ms&#10;  - waiting for locator(&quot;article&quot;).filter(has_text=&quot;a589d732&quot;).get_by_role(&quot;button&quot;, name=&quot;Save&quot;)&#10;&#10;Aria snapshot:&#10;- complementary:&#10;  - 'button &quot;Switch space: Home&quot;': Home&#10;  - button &quot;New memo&quot;&#10;  - navigation &quot;Primary&quot;:&#10;    - link &quot;Timeline&quot;:&#10;      - /url: /&#10;[+181 more lines; full report in element text]">#x1B[1m#x1B[31mtest_ai_generated_v2.py#x1B[0m:16: in test_ai1_save_button_enabled
+    #x1B[0mexpect(memo_card(page, unique).get_by_role(#x1B[33m"#x1B[39;49;00m#x1B[33mbutton#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m, name=#x1B[33m"#x1B[39;49;00m#x1B[33mSave#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m)).to_be_disabled()#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31mE   AssertionError: Locator expected to be disabled#x1B[0m
+#x1B[1m#x1B[31mE   Actual value: None#x1B[0m
+#x1B[1m#x1B[31mE   Error: element(s) not found #x1B[0m
+#x1B[1m#x1B[31mE   Call log:#x1B[0m
+#x1B[1m#x1B[31mE     - Expect "to_be_disabled" locator("article").filter(has_text="a589d732").get_by_role("button", name="Save") with timeout 5000ms#x1B[0m
+#x1B[1m#x1B[31mE     - waiting for locator("article").filter(has_text="a589d732").get_by_role("button", name="Save")#x1B[0m
+#x1B[1m#x1B[31mE   #x1B[0m
+#x1B[1m#x1B[31mE   Aria snapshot:#x1B[0m
+#x1B[1m#x1B[31mE   - complementary:#x1B[0m
+#x1B[1m#x1B[31mE     - 'button "Switch space: Home"': Home#x1B[0m
+#x1B[1m#x1B[31mE     - button "New memo"#x1B[0m
+#x1B[1m#x1B[31mE     - navigation "Primary":#x1B[0m
+#x1B[1m#x1B[31mE       - link "Timeline":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /#x1B[0m
+#x1B[1m#x1B[31mE       - button "Timeline · View options"#x1B[0m
+#x1B[1m#x1B[31mE       - link "Calendar":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /calendar?creator=admin#x1B[0m
+#x1B[1m#x1B[31mE       - link "Map":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /map?creator=admin#x1B[0m
+#x1B[1m#x1B[31mE       - link "Attachments":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /attachments?creator=admin#x1B[0m
+#x1B[1m#x1B[31mE       - button "Search"#x1B[0m
+#x1B[1m#x1B[31mE     - region "Statistics":#x1B[0m
+#x1B[1m#x1B[31mE       - heading "December 2026" [level=2]#x1B[0m
+#x1B[1m#x1B[31mE       - navigation "Month navigation":#x1B[0m
+#x1B[1m#x1B[31mE         - button "Previous month"#x1B[0m
+#x1B[1m#x1B[31mE         - button "Next month"#x1B[0m
+#x1B[1m#x1B[31mE       - group "Calendar for 2026-12":#x1B[0m
+#x1B[1m#x1B[31mE         - text: 29 30#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-01": "1"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-02": "2"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-03": "3"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-04": "4"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-05": "5"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-06": "6"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-07": "7"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-08": "8"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-09": "9"#x1B[0m
+#x1B[1m#x1B[31mE         - button "11 memos in 2026-12-10": "10"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-11": "11"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-12": "12"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-13": "13"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-14": "14"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-15": "15"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-16": "16"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-17": "17"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-18": "18"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-19": "19"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-20": "20"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-21": "21"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-22": "22"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-23": "23"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-24": "24"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-25": "25"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-26": "26"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-27": "27"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-28": "28"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-29": "29"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-30": "30"#x1B[0m
+#x1B[1m#x1B[31mE         - button "2026-12-31": "31"#x1B[0m
+#x1B[1m#x1B[31mE         - text: 1 2#x1B[0m
+#x1B[1m#x1B[31mE     - heading "Views" [level=2]#x1B[0m
+#x1B[1m#x1B[31mE     - button "Create view"#x1B[0m
+#x1B[1m#x1B[31mE     - heading "Tags" [level=2]#x1B[0m
+#x1B[1m#x1B[31mE     - 'button "Tags: More"'#x1B[0m
+#x1B[1m#x1B[31mE     - button "#school, 2 memos": school 2#x1B[0m
+#x1B[1m#x1B[31mE     - button "#ux, 2 memos": ux 2#x1B[0m
+#x1B[1m#x1B[31mE     - button "#work, 2 memos": work 2#x1B[0m
+#x1B[1m#x1B[31mE     - button "#dev, 1 memos": dev 1#x1B[0m
+#x1B[1m#x1B[31mE     - button "#groceries, 1 memos": groceries 1#x1B[0m
+#x1B[1m#x1B[31mE     - button "#ops, 1 memos": ops 1#x1B[0m
+#x1B[1m#x1B[31mE     - button "#personal, 1 memos": personal 1#x1B[0m
+#x1B[1m#x1B[31mE     - button "#quotes, 1 memos": quotes 1#x1B[0m
+#x1B[1m#x1B[31mE     - button "#reading, 1 memos": reading 1#x1B[0m
+#x1B[1m#x1B[31mE     - 'button "Account: admin"'#x1B[0m
+#x1B[1m#x1B[31mE   - separator "Resize sidebar"#x1B[0m
+#x1B[1m#x1B[31mE   - main:#x1B[0m
+#x1B[1m#x1B[31mE     - textbox:#x1B[0m
+#x1B[1m#x1B[31mE       - paragraph: Any thoughts...#x1B[0m
+#x1B[1m#x1B[31mE     - button "Add"#x1B[0m
+#x1B[1m#x1B[31mE     - button "Only me"#x1B[0m
+#x1B[1m#x1B[31mE     - button "Save" [disabled]#x1B[0m
+#x1B[1m#x1B[31mE     - text: Content, attachment, or file required#x1B[0m
+#x1B[1m#x1B[31mE     - article:#x1B[0m
+#x1B[1m#x1B[31mE       - button "2026-12-10 16:42:42"#x1B[0m
+#x1B[1m#x1B[31mE       - textbox:#x1B[0m
+#x1B[1m#x1B[31mE         - paragraph: Original text a589d732#x1B[0m
+#x1B[1m#x1B[31mE       - button "Add"#x1B[0m
+#x1B[1m#x1B[31mE       - button "Only me"#x1B[0m
+#x1B[1m#x1B[31mE       - button "Cancel"#x1B[0m
+#x1B[1m#x1B[31mE       - button "Update"#x1B[0m
+#x1B[1m#x1B[31mE     - article:#x1B[0m
+#x1B[1m#x1B[31mE       - link "5 minutes ago":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /memos/XVenRCPQUXCLrMMYYcsyNW#x1B[0m
+#x1B[1m#x1B[31mE       - button "More"#x1B[0m
+#x1B[1m#x1B[31mE       - textbox:#x1B[0m
+#x1B[1m#x1B[31mE         - paragraph:#x1B[0m
+#x1B[1m#x1B[31mE           - text: "Quote: \"Quality is never an accident.\" - John Ruskin"#x1B[0m
+#x1B[1m#x1B[31mE           - button "#quotes"#x1B[0m
+#x1B[1m#x1B[31mE     - article:#x1B[0m
+#x1B[1m#x1B[31mE       - link "5 minutes ago":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /memos/KZZgtSrrMRjVMrJPrpMQyQ#x1B[0m
+#x1B[1m#x1B[31mE       - button "More"#x1B[0m
+#x1B[1m#x1B[31mE       - textbox:#x1B[0m
+#x1B[1m#x1B[31mE         - paragraph:#x1B[0m
+#x1B[1m#x1B[31mE           - text: Remember to back up the database every Friday#x1B[0m
+#x1B[1m#x1B[31mE           - button "#work"#x1B[0m
+#x1B[1m#x1B[31mE           - button "#ops"#x1B[0m
+#x1B[1m#x1B[31mE     - article:#x1B[0m
+#x1B[1m#x1B[31mE       - link "5 minutes ago":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /memos/MgXmqreQ3QyK85rWb9CiJt#x1B[0m
+#x1B[1m#x1B[31mE       - button "More"#x1B[0m
+#x1B[1m#x1B[31mE       - textbox:#x1B[0m
+#x1B[1m#x1B[31mE         - paragraph:#x1B[0m
+#x1B[1m#x1B[31mE           - text: "Ideas for the midterm presentation: start with the scoring matrix"#x1B[0m
+#x1B[1m#x1B[31mE           - button "#school"#x1B[0m
+#x1B[1m#x1B[31mE     - article:#x1B[0m
+#x1B[1m#x1B[31mE       - link "5 minutes ago":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /memos/AZrL4wRfrAbmqVqX9sBuEC#x1B[0m
+#x1B[1m#x1B[31mE       - button "More"#x1B[0m
+#x1B[1m#x1B[31mE       - textbox:#x1B[0m
+#x1B[1m#x1B[31mE         - textbox "Language" [disabled]:#x1B[0m
+#x1B[1m#x1B[31mE           - /placeholder: text#x1B[0m
+#x1B[1m#x1B[31mE           - text: python#x1B[0m
+#x1B[1m#x1B[31mE         - button "Copy"#x1B[0m
+#x1B[1m#x1B[31mE         - code: print('hello, memos')#x1B[0m
+#x1B[1m#x1B[31mE         - paragraph:#x1B[0m
+#x1B[1m#x1B[31mE           - text: A code snippet#x1B[0m
+#x1B[1m#x1B[31mE           - button "#dev"#x1B[0m
+#x1B[1m#x1B[31mE     - article:#x1B[0m
+#x1B[1m#x1B[31mE       - link "5 minutes ago":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /memos/6fgy6jzSMzsmD6aS2vhNQU#x1B[0m
+#x1B[1m#x1B[31mE       - button "More"#x1B[0m
+#x1B[1m#x1B[31mE       - textbox:#x1B[0m
+#x1B[1m#x1B[31mE         - paragraph:#x1B[0m
+#x1B[1m#x1B[31mE           - text: "Useful link:"#x1B[0m
+#x1B[1m#x1B[31mE           - link "https://www.nngroup.com/articles/ten-usability-heuristics/":#x1B[0m
+#x1B[1m#x1B[31mE             - /url: https://www.nngroup.com/articles/ten-usability-heuristics/#x1B[0m
+#x1B[1m#x1B[31mE           - button "#ux"#x1B[0m
+#x1B[1m#x1B[31mE     - article:#x1B[0m
+#x1B[1m#x1B[31mE       - link "5 minutes ago":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /memos/KWjbiQWBQ8AzpFhxp3MX2P#x1B[0m
+#x1B[1m#x1B[31mE       - button "More"#x1B[0m
+#x1B[1m#x1B[31mE       - textbox:#x1B[0m
+#x1B[1m#x1B[31mE         - paragraph:#x1B[0m
+#x1B[1m#x1B[31mE           - text: Meeting with the advisor on Thursday at 10:00#x1B[0m
+#x1B[1m#x1B[31mE           - button "#school"#x1B[0m
+#x1B[1m#x1B[31mE     - article:#x1B[0m
+#x1B[1m#x1B[31mE       - link "5 minutes ago":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /memos/FradACrR6EPCEiSg4Cu979#x1B[0m
+#x1B[1m#x1B[31mE       - button "More"#x1B[0m
+#x1B[1m#x1B[31mE       - textbox:#x1B[0m
+#x1B[1m#x1B[31mE         - paragraph:#x1B[0m
+#x1B[1m#x1B[31mE           - text: Read#x1B[0m
+#x1B[1m#x1B[31mE           - emphasis: Don't Make Me Think#x1B[0m
+#x1B[1m#x1B[31mE           - text: by Steve Krug#x1B[0m
+#x1B[1m#x1B[31mE           - button "#reading"#x1B[0m
+#x1B[1m#x1B[31mE           - button "#ux"#x1B[0m
+#x1B[1m#x1B[31mE     - article:#x1B[0m
+#x1B[1m#x1B[31mE       - link "5 minutes ago":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /memos/4qhx8eXP5JoUjKoZQyz5vp#x1B[0m
+#x1B[1m#x1B[31mE       - button "More"#x1B[0m
+#x1B[1m#x1B[31mE       - textbox:#x1B[0m
+#x1B[1m#x1B[31mE         - heading "Sprint planning" [level=2]#x1B[0m
+#x1B[1m#x1B[31mE         - checkbox "Review backlog" [checked]#x1B[0m
+#x1B[1m#x1B[31mE         - checkbox "Estimate stories"#x1B[0m
+#x1B[1m#x1B[31mE         - 'checkbox "Assign owners #work"'#x1B[0m
+#x1B[1m#x1B[31mE         - button "#work"#x1B[0m
+#x1B[1m#x1B[31mE     - article:#x1B[0m
+#x1B[1m#x1B[31mE       - link "5 minutes ago":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /memos/6GGmTvEkg5aW46Xv7oomTo#x1B[0m
+#x1B[1m#x1B[31mE       - button "More"#x1B[0m
+#x1B[1m#x1B[31mE       - textbox:#x1B[0m
+#x1B[1m#x1B[31mE         - paragraph:#x1B[0m
+#x1B[1m#x1B[31mE           - text: Buy milk, eggs and coffee#x1B[0m
+#x1B[1m#x1B[31mE           - button "#groceries"#x1B[0m
+#x1B[1m#x1B[31mE     - article:#x1B[0m
+#x1B[1m#x1B[31mE       - link "5 minutes ago":#x1B[0m
+#x1B[1m#x1B[31mE         - /url: /memos/HaWRKMCtRHrf4wzFRbUJaE#x1B[0m
+#x1B[1m#x1B[31mE       - button "More"#x1B[0m
+#x1B[1m#x1B[31mE       - textbox:#x1B[0m
+#x1B[1m#x1B[31mE         - paragraph:#x1B[0m
+#x1B[1m#x1B[31mE           - text: Welcome to my notes!#x1B[0m
+#x1B[1m#x1B[31mE           - button "#personal"#x1B[0m
+#x1B[1m#x1B[31mE   - region "Notifications"#x1B[0m
+#x1B[1m#x1B[31mE   - toolbar:#x1B[0m
+#x1B[1m#x1B[31mE     - button "Text style"#x1B[0m
+#x1B[1m#x1B[31mE     - button "Bold"#x1B[0m
+#x1B[1m#x1B[31mE     - button "Italic"#x1B[0m
+#x1B[1m#x1B[31mE     - button "Strikethrough"#x1B[0m
+#x1B[1m#x1B[31mE     - button "Code"#x1B[0m
+#x1B[1m#x1B[31mE     - button "Link"#x1B[0m
+#x1B[1m#x1B[31mE     - button "Quote"#x1B[0m
+#x1B[1m#x1B[31mE     - button "Code block"#x1B[0m
+#x1B[1m#x1B[31mE     - button "List"#x1B[0m</failure></testcase><testcase classname="test_ai_generated_v2" name="test_ai2_task_list_checkbox[chromium]" time="0.674"><failure message="AssertionError: Locator expected to be visible&#10;Actual value: None&#10;Error: strict mode violation: locator(&quot;input[type='checkbox']&quot;) resolved to 4 elements:&#10;    1) &lt;input tabindex=&quot;0&quot; type=&quot;checkbox&quot; class=&quot;mbe-checkbox&quot; aria-label=&quot;buy bread 95754c78&quot;/&gt; aka get_by_role(&quot;checkbox&quot;, name=&quot;buy bread 95754c78&quot;)&#10;    2) &lt;input tabindex=&quot;0&quot; type=&quot;checkbox&quot; class=&quot;mbe-checkbox&quot; aria-label=&quot;Review backlog&quot;/&gt; aka get_by_role(&quot;checkbox&quot;, name=&quot;Review backlog&quot;)&#10;[+6 more lines; full report in element text]">#x1B[1m#x1B[31mtest_ai_generated_v2.py#x1B[0m:26: in test_ai2_task_list_checkbox
+    #x1B[0mexpect(page.locator(#x1B[33m"#x1B[39;49;00m#x1B[33minput[type=#x1B[39;49;00m#x1B[33m'#x1B[39;49;00m#x1B[33mcheckbox#x1B[39;49;00m#x1B[33m'#x1B[39;49;00m#x1B[33m]#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m)).to_be_visible()#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31mE   AssertionError: Locator expected to be visible#x1B[0m
+#x1B[1m#x1B[31mE   Actual value: None#x1B[0m
+#x1B[1m#x1B[31mE   Error: strict mode violation: locator("input[type='checkbox']") resolved to 4 elements:#x1B[0m
+#x1B[1m#x1B[31mE       1) &lt;input tabindex="0" type="checkbox" class="mbe-checkbox" aria-label="buy bread 95754c78"/&gt; aka get_by_role("checkbox", name="buy bread 95754c78")#x1B[0m
+#x1B[1m#x1B[31mE       2) &lt;input tabindex="0" type="checkbox" class="mbe-checkbox" aria-label="Review backlog"/&gt; aka get_by_role("checkbox", name="Review backlog")#x1B[0m
+#x1B[1m#x1B[31mE       3) &lt;input tabindex="0" type="checkbox" class="mbe-checkbox" aria-label="Estimate stories"/&gt; aka get_by_role("checkbox", name="Estimate stories")#x1B[0m
+#x1B[1m#x1B[31mE       4) &lt;input tabindex="0" type="checkbox" class="mbe-checkbox" aria-label="Assign owners #work"/&gt; aka get_by_role("checkbox", name="Assign owners #work")#x1B[0m
+#x1B[1m#x1B[31mE    #x1B[0m
+#x1B[1m#x1B[31mE   Call log:#x1B[0m
+#x1B[1m#x1B[31mE     - Expect "to_be_visible" locator("input[type='checkbox']") with timeout 5000ms#x1B[0m
+#x1B[1m#x1B[31mE     - waiting for locator("input[type='checkbox']")#x1B[0m</failure></testcase><testcase classname="test_ai_generated_v2" name="test_ai3_open_memo_navigation[chromium]" time="0.878" /><testcase classname="test_ai_generated_v2" name="test_ai4_archive_memo[chromium]" time="0.954" /><testcase classname="test_ai_generated_v2" name="test_ai5_tag_filter[chromium]" time="0.643"><failure message="playwright._impl._errors.Error: Locator.click: Error: strict mode violation: get_by_role(&quot;button&quot;, name=&quot;#tag&quot;) resolved to 2 elements:&#10;[+5 more lines; full report in element text]">#x1B[1m#x1B[31mtest_ai_generated_v2.py#x1B[0m:50: in test_ai5_tag_filter
+    #x1B[0mpage.get_by_role(#x1B[33m"#x1B[39;49;00m#x1B[33mbutton#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m, name=#x1B[33m"#x1B[39;49;00m#x1B[33m#tag#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m).click()#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/playwright/sync_api/_generated.py#x1B[0m:11045: in click
+    #x1B[0m#x1B[96mself#x1B[39;49;00m._sync(#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/playwright/_impl/locator.py#x1B[0m:222: in click
+    #x1B[0m#x1B[94mreturn#x1B[39;49;00m #x1B[94mawait#x1B[39;49;00m #x1B[96mself#x1B[39;49;00m._frame.click(#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/playwright/_impl/frame.py#x1B[0m:587: in click
+    #x1B[0m#x1B[94mreturn#x1B[39;49;00m #x1B[94mawait#x1B[39;49;00m #x1B[96mself#x1B[39;49;00m._channel.click(#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/playwright/_impl/channel_owner.py#x1B[0m:387: in finish
+    #x1B[0m#x1B[94mraise#x1B[39;49;00m e #x1B[94mfrom#x1B[39;49;00m#x1B[90m #x1B[39;49;00m#x1B[94mNone#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/playwright/_impl/channel_owner.py#x1B[0m:352: in finish
+    #x1B[0mresult = #x1B[94mawait#x1B[39;49;00m zone.run_async(#x1B[94mlambda#x1B[39;49;00m: awaitable)#x1B[90m#x1B[39;49;00m
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/playwright/_impl/utils/zones.py#x1B[0m:58: in run_async
+    #x1B[0m#x1B[94mreturn#x1B[39;49;00m #x1B[94mawait#x1B[39;49;00m func()#x1B[90m#x1B[39;49;00m
+           ^^^^^^^^^^^^#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31mE   playwright._impl._errors.Error: Locator.click: Error: strict mode violation: get_by_role("button", name="#tag") resolved to 2 elements:#x1B[0m
+#x1B[1m#x1B[31mE       1) &lt;button type="button" aria-label="#tag, 1 memos" class="min-w-0 items-center mu-s-md flex h-(--mu-row-height) w-full gap-1 rounded-(--mu-row-radius) px-2 mu-label-sm group transition-colors border border-transparent mu-focus focus-visible:border-mu-focus text-mu-text-secondary hover:bg-mu-hover/65 hover:text-mu-text"&gt;…&lt;/button&gt; aka get_by_role("button", name="#tag, 1 memos")#x1B[0m
+#x1B[1m#x1B[31mE       2) &lt;span tabindex="0" role="button" data-tag="tag" data-mbe-tag="#tag" class="mbe-deco mbe-tag rich:inline rich:rounded-mu-sm rich:border rich:border-transparent rich:px-0.5 rich:box-decoration-clone text-mu-text rich:bg-mu-well rich:[&amp;[role=button]]:hover:bg-mu-hover mu-focus rich:focus-visible:border-mu-focus touch-manipulation"&gt;#tag&lt;/span&gt; aka get_by_role("button", name="#tag", exact=True)#x1B[0m
+#x1B[1m#x1B[31mE   #x1B[0m
+#x1B[1m#x1B[31mE   Call log:#x1B[0m
+#x1B[1m#x1B[31mE     - waiting for get_by_role("button", name="#tag")#x1B[0m</failure></testcase><testcase classname="test_ai_generated_v2" name="test_ai6_dark_theme[chromium]" time="10.448"><failure message="playwright._impl._errors.TimeoutError: Locator.click: Timeout 10000ms exceeded.&#10;Call log:&#10;  - waiting for get_by_role(&quot;button&quot;, name=&quot;Dark&quot;)">#x1B[1m#x1B[31mtest_ai_generated_v2.py#x1B[0m:57: in test_ai6_dark_theme
+    #x1B[0mpage.get_by_role(#x1B[33m"#x1B[39;49;00m#x1B[33mbutton#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m, name=#x1B[33m"#x1B[39;49;00m#x1B[33mDark#x1B[39;49;00m#x1B[33m"#x1B[39;49;00m).click()#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/playwright/sync_api/_generated.py#x1B[0m:11045: in click
+    #x1B[0m#x1B[96mself#x1B[39;49;00m._sync(#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/playwright/_impl/locator.py#x1B[0m:222: in click
+    #x1B[0m#x1B[94mreturn#x1B[39;49;00m #x1B[94mawait#x1B[39;49;00m #x1B[96mself#x1B[39;49;00m._frame.click(#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/playwright/_impl/frame.py#x1B[0m:587: in click
+    #x1B[0m#x1B[94mreturn#x1B[39;49;00m #x1B[94mawait#x1B[39;49;00m #x1B[96mself#x1B[39;49;00m._channel.click(#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/playwright/_impl/channel_owner.py#x1B[0m:387: in finish
+    #x1B[0m#x1B[94mraise#x1B[39;49;00m e #x1B[94mfrom#x1B[39;49;00m#x1B[90m #x1B[39;49;00m#x1B[94mNone#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/playwright/_impl/channel_owner.py#x1B[0m:352: in finish
+    #x1B[0mresult = #x1B[94mawait#x1B[39;49;00m zone.run_async(#x1B[94mlambda#x1B[39;49;00m: awaitable)#x1B[90m#x1B[39;49;00m
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31m/home/harvey/miniforge3/envs/softeval/lib/python3.12/site-packages/playwright/_impl/utils/zones.py#x1B[0m:58: in run_async
+    #x1B[0m#x1B[94mreturn#x1B[39;49;00m #x1B[94mawait#x1B[39;49;00m func()#x1B[90m#x1B[39;49;00m
+           ^^^^^^^^^^^^#x1B[90m#x1B[39;49;00m
+#x1B[1m#x1B[31mE   playwright._impl._errors.TimeoutError: Locator.click: Timeout 10000ms exceeded.#x1B[0m
+#x1B[1m#x1B[31mE   Call log:#x1B[0m
+#x1B[1m#x1B[31mE     - waiting for get_by_role("button", name="Dark")#x1B[0m</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,30 @@
+question,answer,sources,seconds,tokens in/out
+How do I connect my laptop to the campus Wi-Fi?,"To connect your laptop to the campus Wi-Fi, follow these steps:
+
+1. Choose NorthNet from the list of available networks.
+2. If prompted, select ""PEAP"" as the encryption method.
+3. Enter your Northfield username (without the @northfield.example) and password.
+4. Accept the certificate issued to ""radius.northfield.example"".
+
+Remember to only accept the certificate with the name ""radius.northfield.example"", as it may be a fake access point. (From the article: Wi-Fi on campus - ## Connecting a laptop or phone to NorthNet)
+
+If you have any issues or the connection is slow, try restarting your device and forgetting/re-add the network. If the problem persists, open a ticket with the building, room number, and the time the problem occurred. (From the article: Wi-Fi on campus - ## Problems)",wifi,1.9575,427/176
+"I forgot my password, what do I do?","Don't worry, I'm here to help! If you forgot your password, you can reset it by going to id.northfield.example and choosing ""Forgot password"". You'll need to verify your identity with multi-factor authentication (MFA). If you're having trouble with MFA, you can visit the IT Help Desk in person with a photo ID.
+
+[From: Passwords and password reset - ## Resetting a forgotten password](https://northfield.example/help-desk/articles/password-reset#resetting-a-forgotten-password)","password-reset, mfa",1.2503,436/109
+How much does it cost to print in color?,"According to the article [printing] Printing - ## Costs and quota, it costs $0.35 per color page.","printing, laptop-loan",0.331,442/25
+Can I install SPSS on my own computer?,"Unfortunately, I don't know the answer to that question. According to the article [software] Software for students - ## Free software, SPSS is available only to students enrolled in courses that require it. I recommend contacting the IT Help Desk (extension 4357, help.northfield.example) for more information on installing SPSS on your personal computer.","software, accessibility, laptop-loan",0.8346,399/73
+I'm graduating in May. What happens to my email?,"Congratulations on your upcoming graduation!
+
+After you graduate, your email account will be closed, and you won't have access to it anymore. However, you can request a free forwarding address at alumni.northfield.example, which will allow you to forward your emails to a personal address for up to 180 days after your graduation.
+
+Source: [Email - ## Email after graduation](https://northfield.example/help-desk/articles/email/email-after-graduation)
+
+Let me know if you have any other questions!","email, accounts",1.1388,327/102
+What's the weather tomorrow?,"I'm not sure I can help with that question. The IT Help Desk is here to assist with technical issues and questions about our services, but I don't have access to external information like weather forecasts. If you're looking for the weather, I recommend checking a reliable online source or a weather app on your device. If you have any IT-related questions or concerns, I'd be happy to try and help! (No relevant article found.)","helpdesk, vpn, staff-network-notes, phishing",1.0137,389/90
+Can I share my account with my roommate?,"No, you cannot share your account with your roommate. According to our Acceptable Use Policy, sharing your account or password is not allowed. (Article: Acceptable use policy, ## Not allowed)
+
+However, you can consider other options, such as setting up a shared device or using a separate account for your roommate. If you need help with setting up a separate account, I can guide you through the process.","acceptable-use, accounts, email, staff-network-notes",0.9639,339/84
+¿Dónde está la mesa de ayuda?,"Hola! Lo siento, pero no tengo información en español sobre la ubicación de la mesa de ayuda. Sin embargo, puedo decirte que la mesa de ayuda está ubicada en el mismo edificio donde se encuentra el IT Help Desk. Puedes encontrar la ubicación exacta en el artículo de ""Contacto"" (no está disponible en el texto proporcionado, pero puedes buscar ""Contacto"" en el sitio web de Northfield College para obtener más información).
+
+Si necesitas ayuda con algo específico, puedo tratar de ayudarte. ¿En qué puedo ayudarte hoy?","accessibility, vpn",1.348,387/121

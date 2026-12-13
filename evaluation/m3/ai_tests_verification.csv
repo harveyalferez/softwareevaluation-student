@@ -1,0 +1,7 @@
+test,outcome,category,assert statements,expect(...) assertions,human_verdict,notes
+test_ai1_save_button_enabled,failed,assertion failed - test bug or real defect? verify by hand,0,2,,
+test_ai2_task_list_checkbox,failed,assertion failed - test bug or real defect? verify by hand,0,1,,
+test_ai3_open_memo_navigation,passed,passed - verify it really tests the scenario,0,1,,
+test_ai4_archive_memo,passed,passed - verify it really tests the scenario,0,1,,
+test_ai5_tag_filter,failed,wrong locator or timing (probably a test bug),0,1,,
+test_ai6_dark_theme,failed,wrong locator or timing (probably a test bug),0,1,,
