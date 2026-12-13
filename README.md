@@ -44,21 +44,3 @@ stand-in for the instructor-provided application (same architecture: retrieval +
   * `m3_src/` holds the Milestone 3 test suite and k6 script embedded in notebook 03;
   * `run_notebooks.sh 00 01 …` executes notebooks in place; `run_all_clean.sh` resets the midterm app and evidence
     and runs notebooks 00–04 from scratch; `run_final_clean.sh` does the same for notebooks 05–08.
-
-## Running over SSH (keeps running when the laptop sleeps)
-```bash
-tmux new -s myjob
-bash ~/Projects/softwareevaluation/setup/run_all_clean.sh     # or: run_notebooks.sh 03
-# detach: Ctrl-b d      re-attach: tmux attach -t myjob
-```
-
-## Notes for the instructor
-* **Rate limiting:** Memos ≥ 0.31 rate-limits the API (600 req/min per user). Notebook 03 demonstrates the limiter
-  (HTTP 429) and runs the k6 capacity tests against a throw-away instance started with `MEMOS_RATE_LIMIT=false`.
-* **Real defect found:** the API accepts an empty memo (HTTP 200) although the UI forbids it
-  (`test_api_rejects_empty_memo` fails by design).
-* **Throw-away instances:** the k6 tests (nb 03) and ZAP's active API scan (nb 04) target extra containers
-  (`memos-perf`, `memos-scan`) started with `MEMOS_RATE_LIMIT=false` and deleted afterwards; the rate limiter
-  otherwise turns 70 % of the load-test requests and the scanner's probes into HTTP 429 (false "SQL injection"
-  alerts). The evaluated `memos` instance keeps its default configuration.
-* SonarQube's admin password is changed by notebook 03 to the value in `course_config.py`.
