@@ -14,7 +14,7 @@ step on the open-source application they selected; the cells to change are marke
 
 ## Final exam (Milestones 5–8): AI-based application
 The worked example is **AskIT** (`app/askit/`), a small RAG help-desk assistant for a fictional college, built as a
-stand-in for the instructor-provided application (same architecture: retrieval + local LLM via Ollama, web chat, API).
+stand-in for the provided application (same architecture: retrieval + local LLM via Ollama, web chat, API).
 
 | Notebook | Milestone | Tools |
 |---|---|---|
@@ -23,7 +23,7 @@ stand-in for the instructor-provided application (same architecture: retrieval +
 | `notebooks/07_Milestone7_LLM_Evaluation_Judge_Hallucination_Cost_Latency.ipynb` | M7 – G-Eval judge, judge vs. human/second judge, judge bias tests, abstention and claim-level hallucination, latency (traces, cold start, concurrency), energy cost vs. API prices, model comparison | DeepEval, Langfuse, nvidia-smi |
 | `notebooks/08_Milestone8_Red_Teaming_and_Final_Report.ipynb` | M8 – OWASP Top 10 for LLM Apps, application-specific Promptfoo attack suite, automated red team, XSS and input-size demos, final weighted score, sensitivity, recommendations, report outline | Promptfoo, Playwright |
 
-* `notebooks/final_config.py` — the file to edit for the instructor's application (URL, start command, models,
+* `notebooks/final_config.py` — the file to edit for the provided application (URL, start command, models,
   judge models, Langfuse keys). The final exam keeps its own plan and measurements in `evaluation/results/final/`.
 * `notebooks/examples/askit_golden.csv` — the AskIT test set (32 questions with reference answers and key facts);
   `hai_guidelines_example.csv` — **placeholder** human ratings of the Human-AI guidelines.
@@ -38,7 +38,7 @@ stand-in for the instructor-provided application (same architecture: retrieval +
   before students collect real data. Never report placeholder data.
 * `evaluation/` — all evidence produced by the notebooks (screenshots, reports, JSON, Excel); `evaluation/results/`
   holds the plan, the measurements and the final scoring matrix; `evaluation/logs/llm_calls.jsonl` logs every AI call.
-* `setup/` — how the notebooks are built and run (for the instructor):
+* `setup/` — how the notebooks are built and run:
   * `install_tools.sh` installs everything on Linux without sudo;
   * `build_nb0*.py` generate the notebooks (edit these, not the `.ipynb`, then run `python build_nb0X.py`);
   * `m3_src/` holds the Milestone 3 test suite and k6 script embedded in notebook 03;
